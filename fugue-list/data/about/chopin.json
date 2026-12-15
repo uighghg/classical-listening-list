@@ -1,0 +1,22 @@
+{
+ "ballades": {
+  "history": "Chopin was the first to use the name ‘ballade’ for a piano piece. The four were written between about 1831 and 1842 and published separately. Schumann reported that Chopin connected them with poems by his compatriot Adam Mickiewicz, though no ballade is known to follow a particular poem.",
+  "listen": "All four are in a rocking six-beat time, which gives them the feel of storytelling, and each ends somewhere quite different from where it began. No. 1 in G minor starts with a questioning introduction and ends in a furious coda marked ‘presto con fuoco’. No. 2 alternates a lullaby in F major with a storm, and ends in another key, A minor. No. 3 is the sunniest. In No. 4, listen to the hesitant main theme return more decorated each time, until five quiet chords hold everything still before the final avalanche."
+ },
+ "nocturnes": {
+  "history": "The piano nocturne was the invention of the Irish pianist John Field; Chopin took over the idea of a singing melody above a rippling left hand and deepened it. He wrote 21 between 1827 and 1846, of which 18 were published in his lifetime.",
+  "listen": "The right hand is a singer: listen for the long breaths, and for ornaments that are different each time a phrase returns, as an opera singer would vary a repeat. Most nocturnes have a contrasting middle section. In Op. 9 No. 2 in E♭, the best known, the tune simply returns more decorated each time. In Op. 27 No. 2 in D♭ two melodies alternate over one unbroken accompaniment. In Op. 48 No. 1 in C minor a hushed chorale swells into thundering octaves before the opening returns, now agitated."
+ },
+ "etudes": {
+  "history": "Chopin began them at about nineteen. The twelve studies of Op. 10, published in 1833, are dedicated to Liszt; the twelve of Op. 25, published in 1837, to Liszt's partner Marie d'Agoult. The nicknames are not Chopin's.",
+  "listen": "Each étude sets the hands one problem and makes music of it. Op. 10 No. 1 stretches the right hand in giant arpeggios over a slow bass; No. 3 in E is really a slow song; in No. 5 the right hand plays almost wholly on the black keys; No. 12, the ‘Revolutionary’, is a storm for the left hand. In Op. 25, No. 1 (‘Aeolian Harp’) hides a melody inside rippling chords, No. 6 runs in fast thirds, No. 11 (‘Winter Wind’) states a bare, slow tune before the gale breaks, and No. 12 sweeps both hands up and down the keyboard like waves."
+ },
+ "preludes": {
+  "history": "Completed in the winter of 1838–39 in the former monastery of Valldemossa on Majorca, where Chopin had gone with George Sand, taking Bach's Well-Tempered Clavier with him. They were published in 1839.",
+  "listen": "The keys follow a plan: each major key is followed by its relative minor, moving round the circle of fifths (C, A minor, G, E minor and so on). They are not preludes to anything; each fixes one mood or idea and stops. No. 4 in E minor is a single slow melody over sinking chords, and was played at Chopin's funeral. No. 7 in A is a tiny mazurka. No. 15 in D♭, the ‘Raindrop’, keeps one repeated note going from start to finish. No. 20 in C minor is a funeral march in thirteen bars, and the last, in D minor, ends on three hammered low Ds."
+ },
+ "sonata2": {
+  "history": "The Funeral March was written first, in 1837; Chopin built the other three movements around it in 1839 at George Sand's house at Nohant. Schumann, reviewing it, wrote that Chopin had simply bound together four of his most unruly children.",
+  "listen": "After four slow bars the first movement gallops on a nervous, panting rhythm. The scherzo hammers repeated chords around a calm, waltz-like centre. Then the march: a tolling bass of two chords, a consoling melody in the major in the middle, and the march again. The finale lasts about a minute and a half. Both hands race in bare octaves, quietly, with no chords and no tune, until one loud chord ends it; Anton Rubinstein is said to have heard in it the wind howling over the graves."
+ }
+}

@@ -1,0 +1,102 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working in this folder.
+
+## What this is
+
+This folder is the workspace for the **Classical Music Listening List**, a single page with three tabs: Catalogue, Ratings and Lineage. It is published as two private claude.ai artifacts:
+
+- **Main page**, with the user's marks (to hear, heard, favourite, rating, notes): https://claude.ai/artifact/9Gco4mmLKrdDH71Hm2cpwJ (artifact slug `42f75326-6587-4a55-9c64-e9b02b41b7f1`).
+- **Friend copy**, with no marks, no database and no Spotify: https://claude.ai/artifact/SnAmCd3ykpzXhBhkM7eZs5.
+
+The source is in `fugue-list/`. The folder name is historical, from when the list was called the Fugue Listening List. **Read `fugue-list/CLAUDE.md` before working there.** It has the commands, the architecture, the data formats (with `fugue-list/README.md`) and the Lineage research rules.
+
+The list is built on the `listening-list` skill (`~/.claude/skills/listening-list`), which is also used for the user's lists in other genres. `page.html`, `build.mjs` and `tools/` (apart from `tagcheck.mjs`) are copies of the skill's template. Improve the template in the skill first, then copy it into the project. The skill's `examples/` include classical genre and category files, so keep them in step when the classical setup changes.
+
+## Layout
+
+- `fugue-list/` holds the project. Its pieces are:
+  - **Data:** `genre.json`, `data/` (curated era files, `complete/`, `categories.json`, `ranking.json`), `lineage/` and `legacy-links.json`.
+  - **Code:** `page.html`, `build.mjs` and `tools/`.
+  - **Built pages:** `classical-listening-list.html` and `classical-listening-list-friends.html`.
+- `fugue-list-backup-before-skill.zip` is the project as it was before the move to the skill template.
+- `.claude/launch.json` holds preview servers for this list and for the sibling lists:
+  - `classical-preview` on :8765, with the friend copy on :8766;
+  - `classical-trial` on :8775, the trial page the new look was judged on (`fugue-list/trial/`, standalone, not part of the build; the live page has replaced it);
+  - `blues-jazz-preview` on :8785;
+  - `guitar-preview` on :8795;
+  - `bach-preview` on :8805.
+
+There is no git repository, no package.json and no test suite. Everything is plain Node (ESM).
+
+## Common commands
+
+Run these from `fugue-list/`:
+
+```bash
+node build.mjs --check --quiet   # validate only, errors only
+node build.mjs --check           # validate, with counts per category, complete-works file and Lineage
+node build.mjs                   # validate, then write both built pages
+node tools/preview.mjs           # local preview: main page on :8765, friend copy on :8766
+```
+
+`fugue-list/CLAUDE.md` lists the other tools: `curated`, `find`, `tagcheck`, `dupcheck` and `settags`.
+
+## Rules that protect the user's data
+
+- **Never rename composer ids or curated work ids.** Marks are stored in the artifact's `pieces` collection under `c.<composerId>.<workId>`.
+- **Leave the stored data alone.** Never change `RAW`, the database schema or the user's marks. Lineage only reads marks.
+- **Catalogue and Ratings must keep working exactly as before** when other parts of the page change.
+- **Small change? Patch the live page; don't rebuild.**
+  - Read the live page with `read_artifact`, change only the lines needed with `edit_version`, and make the same change in the source so a later build keeps it.
+  - Ask the user before any full `node build.mjs` plus republish. A rebuild can carry unrelated template changes onto the live page.
+- **Republishing:** leave `capabilities` out so the database and the Spotify connector carry forward. The tools are in the `claude-artifacts` MCP server:
+  - `get_artifact` and `read_artifact` to read the page;
+  - `edit_version` for patches;
+  - `publish_files` or `publish_version` for a whole page;
+  - `db_list` for the data.
+- **After publishing the main page:** list the `pieces` collection with `db_list` and confirm that no document id from before the publish is missing.
+- **Publishing the friend copy doesn't share it.** The user shares it themselves.
+- **Keep the user's email private.** Never send it to an outside service.
+
+## Lineage research, in short
+
+See `fugue-list/CLAUDE.md` for the full rules. In short:
+- Verify every link with a web search and cite its source.
+- Mark each link's confidence as documented, accepted or disputed.
+- Record honestly whether the contact was real and whether the idea was really passed on.
+- Drop what can't be verified, and report what was dropped.
+- Don't use folk or jazz as sources for classical. Resemblance alone is never a link.
+
+## State (2026-12-08)
+
+- The live main page is **v22**, published 2026-12-08: a build of this project. All 190 documents in `pieces` were there, unchanged, before and after the publish. v21, earlier the same day, brought the new look and layout.
+- The new look, in the source and in the skill template: a printed catalogue marked with a highlighter (ink for the catalogue, yellow only for the user's marks); an index rail beside one column of one-line works that open on a click; a sticky toolbar with a Filters panel; a Ratings tab built around one "against your average" chart; the Lineage legend folded into the map's corner.
+- **To hear is switched off** for this list (`"toHear": false` in `genre.json`): the user finds it redundant, since everything not heard is still to hear. The `queued` marks saved earlier are untouched in the database.
+- v21 also brought the Lineage legibility rework: quiet links and lifelines, dots that grow with the works heard, names that stay readable when zoomed out, and a reading panel that opens over the map.
+- **v22 added four things the user asked for**, which are also in the skill template:
+  - Work guides: a History and a Listening guide in the opened row for 102 works, every top work of the 21 highest-ranked composers (`data/about/`). Each was checked against the work's Wikipedia article.
+  - What next: a toolbar panel and a Ratings section that suggest unheard works from the highest scores, each with its reason. Surprise me sits beside it in the toolbar: v22 had moved it into the panel and the user asked for it back ("I dont like the hiding of the [surprise me] button"), done in v24.
+  - Idea paths in Lineage: each idea shows how many of its works are heard and which comes next.
+  - Listening log in Ratings: a count per week and a day-by-day list, from `heardAt`.
+- The user asked for these on the main page only. The friend copy and the sibling lists were not changed for them.
+- **v23 made the Spotify button choose its match**, in the source and the skill template too. The user: "Non-podcast links are massively preferred."
+  - Before, the page took the first of three answers. That was often an episode of a podcast about the piece: 19 of the 43 saved links were episodes, and 9 more were other works.
+  - Now it asks for 20 answers and takes only music (an album, a track or a playlist) whose name fits the work and does not carry another work's number or key, with the composer and the named performer. With no such answer it opens the Spotify search.
+  - Saved links in the `spotify` collection that fail the same check are ignored, not deleted. The next tap on Spotify looks the work up again and overwrites the link.
+  - The sibling lists still have the old code on their live pages. They get the check when they are rebuilt.
+  - v23 was v22 with this check patched in by `edit_version`. **v24 is the live version now** (2026-12-08): v23 with Surprise me back in the toolbar, also patched in; all 193 documents in `pieces` were there, unchanged, afterwards. The built page in `fugue-list/` matches it. All 193 documents in `pieces` were there, unchanged, before and after the patch.
+- The friend copy has not been republished since before v20, so it is still the older pre-template build. It is good as it is: don't republish it just to bring it up to date.
+- The ranking is the Charles H. Smith top 100 (`data/ranking.json`).
+- The sibling lists still show the older look. They build and render with the new template (checked in scratch copies on 2026-12-08). The user wants each rebuilt in the new style the next time they ask for anything on it; their intros still describe stars and the old buttons and need rewording then.
+
+## Sibling lists
+
+Each sibling list has its own folder in `~/Claude projects/`, with its own CLAUDE.md, and is built from the same skill:
+- `Bach list/bach-list`;
+- `Blues and jazz list/blues-jazz-list`;
+- `Guitar list/guitar-list`.
+
+Work on a sibling list from its own folder.
+
+The user asked on 2026-12-08 that the next time they ask for anything on a sibling list, it is rebuilt in the new style then. Each sibling's `CLAUDE.md` has a "New look pending" section with the steps.

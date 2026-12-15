@@ -1,0 +1,809 @@
+{"links": [
+{
+ "id": "bruckner-mahler-third",
+ "from": "bruckner",
+ "to": "mahler",
+ "type": "studied",
+ "year": 1878,
+ "idea": "The student Mahler arranges Bruckner's Third for piano duet, his first publication, and learns the older man's symphonic scale.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "bruckner",
+  "work": "sym3"
+ },
+ "toPiece": {
+  "title": "Bruckner: Symphony No. 3, piano duet arrangement by Mahler and Krzyzanowski",
+  "year": 1880,
+  "external": true,
+  "q": "Bruckner Symphony 3 Mahler piano duet arrangement"
+ },
+ "listenFor": "Bruckner's Third builds huge blocks of sound, brass chorales and long crescendos over pulsing strings. In the duet version the four hands must carry all of it, a lesson in how the architecture works without the orchestra's colour.",
+ "context": "After the Third's disastrous premiere in 1877, the publisher Theodor Rättig took it on and asked the 17-year-old Mahler, with his friend Rudolf Krzyzanowski, to make the duet arrangement; Mahler did most of it. It appeared around 1880 and was Mahler's first published work.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Bruckner Symphony No. 3, piano duet arrangement by Mahler (Rättig, c. 1880).",
+  "url": "https://mahlerfoundation.org/mahler/transcriptions/"
+ }
+},
+
+{
+ "id": "mahler-schoenberg-prague",
+ "from": "mahler",
+ "to": "schoenberg",
+ "type": "championed",
+ "year": 1912,
+ "idea": "The older master defends the young radical, and the radical makes him the hero of the new Viennese school.",
+ "tags": [
+  "symphony",
+  "twelve-tone"
+ ],
+ "fromPiece": {
+  "composer": "mahler",
+  "work": "sym8"
+ },
+ "listenFor": "Listen to the Eighth, the work Schoenberg's Prague lecture introduced in March 1912, for what Schoenberg admired: a vast design held together by the constant transformation of a few motifs, the craft he later called developing variation.",
+ "context": "Mahler championed Schoenberg in Vienna, supporting him with money and defending him at the riotous premiere of his First String Quartet in 1907, even after he could no longer follow Schoenberg's music. After Mahler's death Schoenberg called him a saint, and on 25 March 1912 he lectured on him in Prague before performances of the Eighth.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Schoenberg's Mahler lecture, Prague, 25 March 1912; Gresham College, “Mahler and Schoenberg”.",
+  "url": "https://www.gresham.ac.uk/node/12226"
+ }
+},
+
+{
+ "id": "mahler-berg-op6",
+ "from": "mahler",
+ "to": "berg",
+ "type": "studied",
+ "year": 1914,
+ "idea": "Mahler's march and his Ninth Symphony, pushed to catastrophe in Berg's orchestral pieces.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "mahler",
+  "work": "sym9"
+ },
+ "toPiece": {
+  "composer": "berg",
+  "work": "op6"
+ },
+ "listenFor": "Mahler's Ninth opens with a halting, irregular heartbeat rhythm and moves through dances that turn grotesque. Berg's Three Pieces end with a huge, collapsing March, and echoes of the Ninth's faltering heartbeat run through all three.",
+ "context": "Berg revered Mahler and wrote the pieces in 1913–14 as a gift for Schoenberg, who had them by August 1915. Adorno linked the March to Mahler's Ninth and Schoenberg's Five Orchestral Pieces.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Three Pieces for Orchestra, Op. 6 (1913–15).",
+  "url": "https://en.wikipedia.org/wiki/Three_Pieces_for_Orchestra_(Berg)"
+ }
+},
+
+{
+ "id": "mahler-shostakovich-fourth",
+ "from": "mahler",
+ "to": "shostakovich",
+ "type": "studied",
+ "year": 1936,
+ "idea": "Mahler's scale, irony and distorted marches enter Soviet symphonism through Shostakovich's Fourth.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "mahler",
+  "work": "sym1"
+ },
+ "toPiece": {
+  "composer": "shostakovich",
+  "work": "sym4"
+ },
+ "listenFor": "Mahler's First turns a children's round into a funeral march in the minor, interrupted by a vulgar village band. Shostakovich's Fourth is full of the same distorted marches and waltzes, its finale opens with a funeral march, and it ends, like many Mahler movements, fading into silence.",
+ "context": "Shostakovich's friend Ivan Sollertinsky, who wrote a book on Mahler, introduced him to the music, and the two studied it together through the late 1920s and early 1930s. The Fourth (1935–36) was withdrawn in rehearsal in December 1936 and not performed until 1961.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Symphony No. 4 (1935–36); Fairclough, A Soviet Credo (2006).",
+  "url": "https://en.wikipedia.org/wiki/Symphony_No._4_(Shostakovich)"
+ }
+},
+
+{
+ "id": "mahler-britten-wildflowers",
+ "from": "mahler",
+ "to": "britten",
+ "type": "championed",
+ "year": 1941,
+ "idea": "Britten, a lifelong Mahlerian, rescores a Mahler movement for small orchestra.",
+ "tags": [
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "mahler",
+  "work": "sym3",
+  "movement": "II. Tempo di menuetto (“What the wild flowers tell me”)"
+ },
+ "toPiece": {
+  "title": "Mahler, arr. Britten: What the Wild Flowers Tell Me (reduced orchestra)",
+  "year": 1941,
+  "external": true,
+  "q": "Mahler Britten What the Wild Flowers Tell Me"
+ },
+ "listenFor": "Mahler's flower minuet is delicate and airy even in his huge orchestra. Britten's version for reduced forces keeps the essence and shows how transparent and chamber-like Mahler's writing is within the mass.",
+ "context": "Britten admired Mahler at a time when he was rarely played in Britain. He made this arrangement of the second movement of the Third Symphony in 1941, while living in the United States.",
+ "confidence": "documented",
+ "source": {
+  "note": "Mahler, arr. Britten: What the Wild Flowers Tell Me (1941).",
+  "url": "https://brahms.ircam.fr/en/works/work/23085"
+ }
+},
+
+{
+ "id": "mahler-bernstein-cycle",
+ "from": "mahler",
+ "to": "bernstein",
+ "type": "championed",
+ "year": 1960,
+ "idea": "Bernstein's crusade puts Mahler at the centre of the repertoire.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "mahler",
+  "work": "sym2"
+ },
+ "listenFor": "Listen to the Resurrection Symphony's finale as Bernstein's audiences heard it in the 1960s, when Mahler was still a rarity: a long build from apocalyptic chaos to a hushed choir and an overwhelming affirmation.",
+ "context": "With the blessing of Alma Mahler, Bernstein recorded the first complete stereo Mahler cycle in 1960–67, mostly with the New York Philharmonic, the orchestra Mahler had led in 1909–11. His advocacy drove the Mahler boom of the 1960s.",
+ "confidence": "documented",
+ "source": {
+  "note": "Bernstein–Mahler cycle (CBS, 1960–67).",
+  "url": "https://en.wikipedia.org/wiki/Bernstein%E2%80%93Mahler_cycle"
+ }
+},
+
+{
+ "id": "liszt-rstrauss-donjuan",
+ "from": "liszt",
+ "to": "rstrauss",
+ "type": "modelled",
+ "year": 1888,
+ "idea": "Liszt's one-movement symphonic poem as the form for the young Strauss's orchestral dramas.",
+ "tags": [
+  "programme-music"
+ ],
+ "fromPiece": {
+  "composer": "liszt",
+  "work": "preludes"
+ },
+ "toPiece": {
+  "composer": "rstrauss",
+  "work": "donjuan"
+ },
+ "listenFor": "Les préludes transforms one motif through contrasting moods in a single continuous movement. Don Juan also runs in one span, following a story and transforming its themes, but with a virtuoso orchestra and a dramatic, sudden ending.",
+ "context": "Alexander Ritter, a violinist at Meiningen and Wagner's nephew by marriage, persuaded Strauss to abandon classical forms for the symphonic poem as Liszt had done; Strauss's memoirs credit him with his “conversion” to Wagner and the music of the future. Don Juan, premiered in Weimar in November 1889, made Strauss famous.",
+ "confidence": "documented",
+ "source": {
+  "note": "Strauss's memoirs on Ritter; Don Juan, Op. 20 (Weimar, 1889).",
+  "url": "https://en.wikipedia.org/wiki/Alexander_Ritter"
+ }
+},
+
+{
+ "id": "beethoven-rstrauss-metamorphosen",
+ "from": "beethoven",
+ "to": "rstrauss",
+ "type": "modelled",
+ "year": 1945,
+ "idea": "A lament for German culture that ends by quoting the Eroica's funeral march.",
+ "tags": [
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "beethoven",
+  "work": "sym3",
+  "movement": "II. Marcia funebre"
+ },
+ "toPiece": {
+  "composer": "rstrauss",
+  "work": "metamorphosen"
+ },
+ "listenFor": "For 25 minutes Strauss's 23 solo strings weave a theme that resembles the Eroica's funeral march without quite stating it. In the last bars the basses play Beethoven's march itself, and Strauss wrote “In memoriam!” beneath it.",
+ "context": "Finished on 12 April 1945, weeks after the destruction of Germany's opera houses. Strauss said the quotation emerged only while he was writing; Willi Schuh insisted the “In memoriam” referred to Beethoven, not Hitler.",
+ "confidence": "documented",
+ "source": {
+  "note": "Metamorphosen (1945).",
+  "url": "https://en.wikipedia.org/wiki/Metamorphosen"
+ }
+},
+
+{
+ "id": "wagner-wolf-1875",
+ "from": "wagner",
+ "to": "wolf",
+ "type": "met",
+ "year": 1875,
+ "idea": "The young Wolf meets his idol, and brings Wagner's declamation and orchestral piano into the song.",
+ "tags": [
+  "art-song",
+  "music-drama"
+ ],
+ "fromPiece": {
+  "composer": "wagner",
+  "work": "lohengrin"
+ },
+ "toPiece": {
+  "composer": "wolf",
+  "work": "morike"
+ },
+ "listenFor": "Wagner sets words so the vocal line follows natural speech while the orchestra carries the musical argument. In Wolf's Mörike songs the voice declaims the poem closely, and the piano is a miniature orchestra with its own motifs, often more important than the tune.",
+ "context": "During Wagner's visit to Vienna in December 1875, for performances of Tannhäuser and Lohengrin, the 15-year-old Wolf followed his carriage and waited in his hotel until Wagner looked at his songs and briefly encouraged him. Wolf became known as “the Wagner of the lied”.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Wolf's meeting with Wagner, Vienna, December 1875.",
+  "url": "https://en.wikipedia.org/wiki/Hugo_Wolf"
+ }
+},
+
+{
+ "id": "brahms-wolf-reaction",
+ "from": "brahms",
+ "to": "wolf",
+ "type": "reacted",
+ "year": 1884,
+ "idea": "Wolf the critic attacks Brahms as a backward epigone, and writes songs that follow the poem rather than the tune.",
+ "tags": [
+  "art-song"
+ ],
+ "fromPiece": {
+  "composer": "brahms",
+  "work": "sym4"
+ },
+ "toPiece": {
+  "composer": "wolf",
+  "work": "morike"
+ },
+ "listenFor": "Brahms's Fourth is a supreme example of classical form, ending in a [[passacaglia]]. Wolf's answer was in song: in the Mörike-Lieder each setting is shaped by its poem, [[through-composed]], the piano depicting rather than accompanying.",
+ "context": "As music critic of the Wiener Salonblatt from 1884 to 1887, Wolf sided with the Wagnerians in the Brahms–Wagner war and called Brahms an epigone of Mendelssohn and Schumann; Brahms reportedly read the attacks aloud to friends with relish. In 1888, freed from journalism, Wolf poured out the Mörike songs, his manifesto of a song that serves the poem.",
+ "confidence": "documented",
+ "source": {
+  "note": "Wolf's criticism in the Wiener Salonblatt (1884–87).",
+  "url": "https://en.wikipedia.org/wiki/Hugo_Wolf"
+ }
+},
+
+{
+ "id": "brahms-schoenberg-progressive",
+ "from": "brahms",
+ "to": "schoenberg",
+ "type": "studied",
+ "year": 1937,
+ "idea": "Brahms the progressive: constant motivic development as the root of Schoenberg's own method.",
+ "tags": [
+  "twelve-tone"
+ ],
+ "fromPiece": {
+  "composer": "brahms",
+  "work": "sym4"
+ },
+ "toPiece": {
+  "composer": "schoenberg",
+  "work": "brahmsop25"
+ },
+ "listenFor": "Brahms's Fourth spins whole movements out of small cells, the opening a chain of falling thirds, varied without literal repeats. Schoenberg orchestrated Brahms's G minor Piano Quartet to hear “everything”, as he put it; listen for how he spotlights each inner line and motif in bright, almost Mahlerian colours.",
+ "context": "In radio lectures of 1931–33, published in 1947 as “Brahms the Progressive”, Schoenberg argued that Brahms, then seen as a conservative, had pioneered [[developing variation]], the continuous transformation of motifs that led to his own music. His orchestration of the Piano Quartet, Op. 25, dates from 1937.",
+ "confidence": "documented",
+ "source": {
+  "note": "“Brahms the Progressive” (Style and Idea, 1947); Piano Quartet Op. 25, orch. Schoenberg (1937).",
+  "url": "https://en.wikipedia.org/wiki/Developing_variation"
+ }
+},
+
+{
+ "id": "wagner-schoenberg-verklarte",
+ "from": "wagner",
+ "to": "schoenberg",
+ "type": "studied",
+ "year": 1899,
+ "idea": "Tristan's chromaticism, stretched further in a string sextet.",
+ "tags": [
+  "chromatic-harmony",
+  "twelve-tone"
+ ],
+ "fromPiece": {
+  "composer": "wagner",
+  "work": "tristan"
+ },
+ "toPiece": {
+  "composer": "schoenberg",
+  "work": "verklarte"
+ },
+ "listenFor": "Tristan's harmony slides by half steps from one unresolved chord to the next. Verklärte Nacht, a programme piece for six strings after Dehmel's poem, uses the same restless chromatic harmony and long, yearning lines, yet builds them from Brahmsian motif work.",
+ "context": "Schoenberg was largely self-taught and grew up on both Wagner and Brahms. Verklärte Nacht (1899) was rejected by a Vienna concert society for using a chord not in the textbooks.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Verklärte Nacht, Op. 4 (1899).",
+  "url": "https://en.wikipedia.org/wiki/Verkl%C3%A4rte_Nacht"
+ }
+},
+
+{
+ "id": "bach-schoenberg-stanne",
+ "from": "bach",
+ "to": "schoenberg",
+ "type": "studied",
+ "year": 1928,
+ "idea": "Bach's organ counterpoint redrawn in orchestral colours so every voice is heard.",
+ "tags": [
+  "bach-revival",
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "bach",
+  "work": "bwv552"
+ },
+ "toPiece": {
+  "composer": "schoenberg",
+  "work": "bwv552"
+ },
+ "listenFor": "On the organ the St Anne fugue is a single, even sound. Schoenberg's orchestra gives each entry of the subject its own instrument or colour, so the triple fugue's structure becomes audible, with blazing brass for the final section.",
+ "context": "Schoenberg orchestrated BWV 552 in 1928, after two chorale preludes in 1922. Furtwängler conducted the premiere with the Berlin Philharmonic in November 1929.",
+ "confidence": "documented",
+ "source": {
+  "note": "Bach, Prelude and Fugue in E♭, BWV 552, orch. Schoenberg (1928).",
+  "url": "https://schoenberg.at/en/schoenberg/kompositionen/johann-sebastian-bach-praeludium-und-fuge"
+ }
+},
+
+{
+ "id": "schoenberg-berg-teacher",
+ "from": "schoenberg",
+ "to": "berg",
+ "type": "taught",
+ "year": 1904,
+ "idea": "Schoenberg teaches counterpoint, harmony and form, and his pupils follow him beyond the key.",
+ "tags": [
+  "twelve-tone",
+  "sonata"
+ ],
+ "fromPiece": {
+  "composer": "schoenberg",
+  "work": "chamber1"
+ },
+ "toPiece": {
+  "composer": "berg",
+  "work": "sonata"
+ },
+ "listenFor": "Schoenberg's First Chamber Symphony compresses a whole symphony into one movement and grows everything from a few motifs. Berg's Piano Sonata, Op. 1, written in his last years of study, is also one dense, single movement, every bar built from its opening cells.",
+ "context": "Berg became Schoenberg's pupil in October 1904 and studied with him until 1911, beginning with counterpoint and harmony. He became one of the leaders of the second Viennese school, using the [[twelve-tone method]] in his own, more lyrical way.",
+ "confidence": "documented",
+ "source": {
+  "note": "Berg's studies with Schoenberg, 1904–11.",
+  "url": "https://en.wikipedia.org/wiki/Alban_Berg"
+ }
+},
+
+{
+ "id": "schoenberg-webern-teacher",
+ "from": "schoenberg",
+ "to": "webern",
+ "type": "taught",
+ "year": 1904,
+ "idea": "Schoenberg's first private pupil, who would take his method to its most concentrated form.",
+ "tags": [
+  "twelve-tone",
+  "ostinato"
+ ],
+ "fromPiece": {
+  "composer": "schoenberg",
+  "work": "chamber1"
+ },
+ "toPiece": {
+  "composer": "webern",
+  "work": "passacaglia"
+ },
+ "listenFor": "Webern's Passacaglia, Op. 1, his graduation piece of 1908, builds variations over an eight-note bass in the old way, but its harmony is already stretched to breaking point. Within a year he was writing atonal miniatures lasting under a minute.",
+ "context": "Webern, who had studied musicology with Guido Adler, began lessons with Schoenberg in autumn 1904, probably as his first private pupil in Vienna, and studied with him until 1908.",
+ "confidence": "documented",
+ "source": {
+  "note": "Webern's studies with Schoenberg, 1904–08.",
+  "url": "https://en.wikipedia.org/wiki/Anton_Webern"
+ }
+},
+
+{
+ "id": "schoenberg-cage-lessons",
+ "from": "schoenberg",
+ "to": "cage",
+ "type": "taught",
+ "year": 1935,
+ "idea": "Cage studies with Schoenberg, finds he has no feeling for harmony, and builds music on time instead.",
+ "tags": [
+  "twelve-tone"
+ ],
+ "fromPiece": {
+  "composer": "schoenberg",
+  "work": "op25"
+ },
+ "toPiece": {
+  "composer": "cage",
+  "work": "sonatas"
+ },
+ "listenFor": "Schoenberg's Piano Suite builds everything from a single twelve-note row. Cage's Sonatas and Interludes for prepared piano have no harmonic plan at all: their structure is a scheme of rhythmic proportions, and the sounds are bolts and rubbers placed between the strings.",
+ "context": "Schoenberg agreed to teach Cage free if he would devote his life to music. Cage later recalled telling him he had no feeling for harmony, and Schoenberg replying that he would always come up against a wall; Cage said he would beat his head against that wall. Sources date the lessons between 1933 and 1937.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Cage's studies with Schoenberg in Los Angeles (Cage's own account).",
+  "url": "https://en.wikipedia.org/wiki/John_Cage"
+ }
+},
+
+{
+ "id": "schoenberg-stravinsky-pierrot",
+ "from": "schoenberg",
+ "to": "stravinsky",
+ "type": "met",
+ "year": 1912,
+ "idea": "Pierrot lunaire's small mixed ensemble becomes a new sound for Stravinsky's songs.",
+ "tags": [
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "schoenberg",
+  "work": "pierrot"
+ },
+ "toPiece": {
+  "composer": "stravinsky",
+  "work": "japanese"
+ },
+ "listenFor": "Pierrot lunaire uses a voice and five players (flute, clarinet, violin, cello, piano) changing combinations from song to song. Stravinsky's Three Japanese Lyrics use a similar small ensemble of flutes, clarinets, piano and string quartet, sparse and glittering.",
+ "context": "In Berlin with the Ballets Russes, Stravinsky heard Schoenberg conduct Pierrot on 8 December 1912 and met him afterwards. The first Japanese Lyric was already written; he scored the set for a Pierrot-like ensemble afterwards, finishing it in January 1913. Forty years later, after Schoenberg's death, Stravinsky himself took up twelve-tone writing.",
+ "confidence": "documented",
+ "source": {
+  "note": "Three Japanese Lyrics (1912–13); Stravinsky at Pierrot lunaire, Berlin, 8 December 1912.",
+  "url": "https://www.hollywoodbowl.com/musicdb/pieces/4242/three-japanese-lyrics"
+ }
+},
+
+{
+ "id": "bach-berg-esistgenug",
+ "from": "bach",
+ "to": "berg",
+ "type": "modelled",
+ "year": 1935,
+ "idea": "A Bach chorale harmonisation woven into a twelve-tone requiem for a young girl.",
+ "tags": [
+  "quotation",
+  "chorale"
+ ],
+ "fromPiece": {
+  "title": "Bach: Cantata “O Ewigkeit, du Donnerwort”, BWV 60 – chorale “Es ist genug”",
+  "year": 1723,
+  "external": true,
+  "q": "Bach BWV 60 Es ist genug chorale"
+ },
+ "toPiece": {
+  "composer": "berg",
+  "work": "vc",
+  "movement": "II. Adagio"
+ },
+ "listenFor": "The chorale's melody opens with three rising whole tones, an unusual, almost dissonant shape. Berg built his twelve-tone row so that it ends with those same notes; in the last movement the clarinets play Bach's harmonisation exactly, then the violin and orchestra vary it.",
+ "context": "Written in 1935 in memory of Manon Gropius, Alma Mahler's 18-year-old daughter, who died of polio. The tune is by Johann Rudolf Ahle; Berg used Bach's harmonisation from Cantata 60. Berg died that December, before the premiere.",
+ "confidence": "documented",
+ "source": {
+  "note": "Violin Concerto, “To the memory of an angel” (1935).",
+  "url": "https://en.wikipedia.org/wiki/Violin_Concerto_(Berg)"
+ }
+},
+
+{
+ "id": "wagner-berg-lyric",
+ "from": "wagner",
+ "to": "berg",
+ "type": "modelled",
+ "year": 1926,
+ "idea": "Tristan's opening quoted inside a twelve-tone string quartet with a secret love story.",
+ "tags": [
+  "quotation",
+  "chromatic-harmony"
+ ],
+ "fromPiece": {
+  "composer": "wagner",
+  "work": "tristan"
+ },
+ "toPiece": {
+  "composer": "berg",
+  "work": "lyric",
+  "movement": "VI. Largo desolato"
+ },
+ "listenFor": "Listen in the desolate last movement for the opening of the Tristan Prelude, the rising cello phrase and the famous unresolved chord, surfacing for a moment from Berg's twelve-tone texture.",
+ "context": "The Lyric Suite is openly dedicated to Zemlinsky, whose Lyric Symphony it also quotes, but an annotated score found later revealed a secret programme about Berg's love for Hanna Fuchs. The Tristan quotation is the first of several in Berg's late works.",
+ "confidence": "documented",
+ "source": {
+  "note": "Lyric Suite (1925–26); “Tristan Quotations in Berg's Lulu and Berg's Late Style”.",
+  "url": "https://en.wikipedia.org/wiki/Lyric_Suite_(Berg)"
+ }
+},
+
+{
+ "id": "bach-webern-ricercar",
+ "from": "bach",
+ "to": "webern",
+ "type": "studied",
+ "year": 1935,
+ "idea": "Bach's six-voice ricercar broken into fragments of instrumental colour.",
+ "tags": [
+  "bach-revival",
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "bach",
+  "work": "offering",
+  "movement": "Ricercar a 6"
+ },
+ "toPiece": {
+  "composer": "webern",
+  "work": "ricercar"
+ },
+ "listenFor": "Bach gave no instruments for the Musical Offering's six-voice ricercar. Webern splits each line between instruments, a few notes on trombone, then horn, then trumpet, so the royal theme becomes a chain of changing colours, a technique called [[Klangfarbenmelodie]].",
+ "context": "Webern made the orchestration in November 1934–January 1935, and Universal Edition published it in 1935. He said he wanted to reveal the motivic connections in Bach's line.",
+ "confidence": "documented",
+ "source": {
+  "note": "Fuga (Ricercata) a 6 voci, orch. Webern (1935).",
+  "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A4139212/view"
+ }
+},
+
+{
+ "id": "busoni-weill-masterclass",
+ "from": "busoni",
+ "to": "weill",
+ "type": "taught",
+ "year": 1921,
+ "idea": "Busoni's master class and his “young classicality”: clear forms and closed numbers instead of Wagnerian flow.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "fromPiece": {
+  "composer": "busoni",
+  "work": "faust"
+ },
+ "toPiece": {
+  "composer": "weill",
+  "work": "dreigroschen"
+ },
+ "listenFor": "Busoni's Doktor Faust is built from separate, closed musical forms rather than continuous Wagnerian drama. The Threepenny Opera goes further, in separate songs, ensembles and finales, each a self-contained number, though now in the language of dance bands and cabaret.",
+ "context": "Busoni accepted Weill as one of five master students in composition at the Prussian Academy of Arts in Berlin, and Weill studied with him from 1921 until he received his diploma in December 1923, months before Busoni's death.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Weill in Busoni's master class, Prussian Academy of Arts, 1921–23.",
+  "url": "https://www.kwf.org/timelines/portrait-of-the-composer-as-a-young-man/"
+ }
+},
+
+{
+ "id": "strauss2-ravel-valse",
+ "from": "strauss2",
+ "to": "ravel",
+ "type": "modelled",
+ "year": 1920,
+ "idea": "A homage to Johann Strauss that becomes an apotheosis, and destruction, of the Viennese waltz.",
+ "tags": [
+  "viennese-waltz"
+ ],
+ "fromPiece": {
+  "composer": "strauss2",
+  "work": "danube"
+ },
+ "toPiece": {
+  "composer": "ravel",
+  "work": "valse"
+ },
+ "listenFor": "Strauss's Blue Danube rises out of a hushed shimmer into a chain of waltzes. La valse also emerges from murmuring darkness, fragments of waltz tunes forming into a glittering ballroom, then whirls faster and more distorted until it breaks apart.",
+ "context": "Ravel planned an orchestral piece called Wien as early as 1906, “a sort of homage to the memory of the great Strauss, not Richard, the other, Johann”. He took it up again after the war for a ballet commission and finished it in 1920; in 1928 he called it an apotheosis of the Viennese waltz.",
+ "confidence": "documented",
+ "source": {
+  "note": "La valse (1919–20), conceived as Wien in 1906.",
+  "url": "https://en.wikipedia.org/wiki/La_valse"
+ }
+},
+
+{
+ "id": "strauss2-brahms-waltz",
+ "from": "strauss2",
+ "to": "brahms",
+ "type": "circle",
+ "year": 1889,
+ "idea": "Brahms's love of the Viennese waltz, and of Strauss's above all.",
+ "tags": [
+  "viennese-waltz"
+ ],
+ "fromPiece": {
+  "composer": "strauss2",
+  "work": "danube"
+ },
+ "toPiece": {
+  "composer": "brahms",
+  "work": "op52"
+ },
+ "listenFor": "The Blue Danube's waltzes are for dancing. Brahms's Liebeslieder waltzes keep the swing and the Viennese lilt but are written for singers and piano duet at home, with Brahms's dense, contrapuntal inner parts.",
+ "context": "On a fan belonging to the Strauss family Brahms wrote the opening bars of the Blue Danube and the words “Leider nicht von Johannes Brahms” (unfortunately not by Johannes Brahms). The two became close friends in Brahms's last years, from around 1889.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "The Blue Danube: Brahms's inscription on the Strauss fan.",
+  "url": "https://en.wikipedia.org/wiki/The_Blue_Danube"
+ }
+},
+
+{
+ "id": "liszt-smetana-poems",
+ "from": "liszt",
+ "to": "smetana",
+ "type": "modelled",
+ "year": 1858,
+ "idea": "Liszt's symphonic poem as the form for a Czech composer's orchestral dramas.",
+ "tags": [
+  "programme-music",
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "liszt",
+  "work": "preludes"
+ },
+ "toPiece": {
+  "composer": "smetana",
+  "work": "richard3"
+ },
+ "listenFor": "Like Les préludes, Richard III is a single orchestral movement that follows a story and transforms its themes, here Shakespeare's murderous king, with brass fanfares and a terrifying climax.",
+ "context": "In 1848 the young Smetana sent Liszt his Six Characteristic Pieces, Op. 1; Liszt accepted the dedication, praised them and got them published in Leipzig. Smetana was drawn to Liszt's symphonic poem, which led to Richard III, Wallenstein's Camp and Hakon Jarl, and later to Má vlast.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Smetana's Op. 1 and Liszt (1848); the symphonic poems of 1857–61.",
+  "url": "https://bedrichsmetana.nm.cz/en/work/detail/six-morceaux-caracteristiques/55"
+ }
+},
+
+{
+ "id": "smetana-dvorak-theatre",
+ "from": "smetana",
+ "to": "dvorak",
+ "type": "studied",
+ "year": 1866,
+ "idea": "Dvořák learns Czech opera and orchestral writing from inside the orchestra, playing under Smetana.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "smetana",
+  "work": "bride"
+ },
+ "toPiece": {
+  "composer": "dvorak",
+  "work": "slavonic"
+ },
+ "listenFor": "The Bartered Bride's polka and furiant turn Czech dance rhythms into brilliant orchestral music for the stage. Dvořák's Slavonic Dances, including several furiants, do the same in the concert hall, with the cross-rhythms and bright orchestral colour he had played from the inside.",
+ "context": "Dvořák played viola in the Provisional Theatre orchestra in Prague from 1862 to 1871; Smetana became its chief conductor in 1866, the year of The Bartered Bride. Dvořák played under him in Smetana's own premieres and signed a declaration in his defence in 1872.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Dvořák in the Provisional Theatre orchestra under Smetana.",
+  "url": "https://www.antonin-dvorak.cz/en/bedrich-smetana-1824-1884/"
+ }
+},
+
+{
+ "id": "brahms-dvorak-slavonic",
+ "from": "brahms",
+ "to": "dvorak",
+ "type": "modelled",
+ "year": 1878,
+ "idea": "Brahms launches Dvořák, and his Hungarian Dances become the model for the Slavonic Dances.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "brahms",
+  "work": "hungarian"
+ },
+ "toPiece": {
+  "composer": "dvorak",
+  "work": "slavonic"
+ },
+ "listenFor": "Brahms's Hungarian Dances are piano duets, later orchestrated, full of fiery tempo changes. Dvořák's Slavonic Dances follow the same plan, first for piano four hands, then orchestrated, but with Czech and Slavonic dances instead of Hungarian ones.",
+ "context": "Brahms sat on the Austrian state stipend jury that gave Dvořák awards in 1874, 1876 and 1877, and recommended him to his publisher Fritz Simrock, who issued the Moravian Duets and then asked for dances on the model of Brahms's Hungarian Dances. The Slavonic Dances (1878) made Dvořák internationally famous.",
+ "confidence": "documented",
+ "source": {
+  "note": "Brahms, Simrock and Dvořák (1877–78).",
+  "url": "https://en.wikipedia.org/wiki/Slavonic_Dances"
+ }
+},
+
+{
+ "id": "dvorak-janacek-brno",
+ "from": "dvorak",
+ "to": "janacek",
+ "type": "circle",
+ "year": 1877,
+ "idea": "Friendship with Dvořák and a Dvořák cult in Brno, the young Janáček's school of Czech music.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "dvorak",
+  "work": "serenade"
+ },
+ "toPiece": {
+  "title": "Janáček: Suite for String Orchestra",
+  "year": 1877,
+  "external": true,
+  "q": "Janacek Suite for String Orchestra 1877"
+ },
+ "listenFor": "Dvořák's Serenade for Strings (1875) is lyrical and dance-like, in five movements. Janáček's early Suite for Strings, written in the year of their walking tour, is in the same tradition: a string-orchestra suite of song-like and dance movements, long before his own wild late style.",
+ "context": "Janáček met Dvořák in Prague in the mid-1870s, and in 1877 they went on a walking tour of Bohemia together. Back in Brno, Janáček often conducted Dvořák's music with the Beseda society, establishing a Dvořák cult in the city.",
+ "confidence": "accepted",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Janáček and Dvořák: friendship from 1874–77; Dvořák performances at the Brno Beseda.",
+  "url": "https://www.antonin-dvorak.cz/en/index-of-names/janacek-leos-1854-1928/"
+ }
+},
+
+{
+ "id": "debussy-kodaly-meditation",
+ "from": "debussy",
+ "to": "kodaly",
+ "type": "studied",
+ "year": 1907,
+ "idea": "Kodály discovers Debussy in Paris and shares him with Bartók.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "debussy",
+  "work": "quartet"
+ },
+ "toPiece": {
+  "composer": "kodaly",
+  "work": "meditation"
+ },
+ "listenFor": "Debussy's String Quartet grows from one flexible, modal motif. Kodály's piano Méditation quotes that motif and surrounds it with Debussy's parallel chords and soft, veiled sonorities, his first major Debussy-inspired piece.",
+ "context": "Kodály spent three months in Paris in 1907, studying with Widor and discovering Debussy's music. He and Bartók took up Debussy together that year, a turning point for both.",
+ "confidence": "documented",
+ "source": {
+  "note": "Méditation sur un motif de Claude Debussy (1907).",
+  "url": "https://www.universalis.fr/encyclopedie/zoltan-kodaly/2-impressionnisme-et-polyphonie-vocale/"
+ }
+},
+
+{
+ "id": "stravinsky-martinu-grosso",
+ "from": "stravinsky",
+ "to": "martinu",
+ "type": "studied",
+ "year": 1937,
+ "idea": "Stravinsky's neoclassicism shows Martinů in Paris how to write a modern concerto grosso.",
+ "tags": [
+  "neoclassicism",
+  "concerto-grosso"
+ ],
+ "fromPiece": {
+  "composer": "stravinsky",
+  "work": "octet"
+ },
+ "toPiece": {
+  "composer": "martinu",
+  "work": "grosso"
+ },
+ "listenFor": "Stravinsky's Octet revives Baroque motor rhythms and clear counterpoint for a small wind group. Martinů's Concerto grosso sets a small group of soloists against the orchestra in Baroque fashion, with the same driving rhythms but his own syncopations and rich, Czech-sounding harmony.",
+ "context": "Martinů moved to Paris in 1923 and took informal lessons with Albert Roussel. He found in Stravinsky the answers to his questions about new technique and wrote articles on his music; he later called himself “a concerto grosso man”.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Martinů in Paris; Concerto grosso (1937).",
+  "url": "https://en.wikipedia.org/wiki/Bohuslav_Martin%C5%AF"
+ }
+}
+]}

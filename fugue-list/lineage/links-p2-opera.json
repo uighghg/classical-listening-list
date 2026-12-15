@@ -1,0 +1,991 @@
+{"links": [
+{
+ "id": "mozart-rossini-tedeschino",
+ "from": "mozart",
+ "to": "rossini",
+ "type": "studied",
+ "year": 1806,
+ "idea": "The orchestra of Haydn and Mozart, learned from their scores, behind the sparkle of Rossini's comic operas.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "mozart",
+  "work": "figaro"
+ },
+ "toPiece": {
+  "composer": "rossini",
+  "work": "barbiere"
+ },
+ "listenFor": "Rossini's Barber tells the story that comes before Mozart's Figaro, with some of the same characters. Listen to how busy and witty his orchestra is under the voices, the woodwinds chattering and commenting, a texture Italian opera of his youth rarely had and that he learned from scoring Haydn and Mozart.",
+ "context": "As a student at the Liceo Musicale in Bologna, where he entered in 1806, Rossini studied Haydn's and Mozart's quartets and symphonies so closely that he was nicknamed “il Tedeschino”, the little German. In 1811 he conducted Haydn's The Seasons in Bologna.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Rossini's Bologna studies and the nickname “il Tedeschino”.",
+  "url": "https://en.wikipedia.org/wiki/Gioachino_Rossini"
+ }
+},
+
+{
+ "id": "rossini-donizetti-stabat",
+ "from": "rossini",
+ "to": "donizetti",
+ "type": "circle",
+ "year": 1842,
+ "idea": "Rossini hands the younger master the stage, and Donizetti carries Rossini's comic manner into its last great example.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "rossini",
+  "work": "barbiere"
+ },
+ "toPiece": {
+  "composer": "donizetti",
+  "work": "pasquale"
+ },
+ "listenFor": "Don Pasquale, written a year after the Bologna Stabat Mater, uses Rossini's comic machinery, patter, ensembles that speed up into a whirl, a comic intrigue against a foolish old man, but with a tenderer, more sentimental melody.",
+ "context": "Rossini persuaded Donizetti to conduct the first Italian performance of his Stabat Mater in Bologna on 18 March 1842, and was deeply moved that he did. Rossini had retired from opera in 1829; by then Donizetti was the leading composer in Italy.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Rossini's Stabat Mater, Bologna, March 1842, conducted by Donizetti.",
+  "url": "https://en.wikipedia.org/wiki/Stabat_Mater_(Rossini)"
+ }
+},
+
+{
+ "id": "rossini-bellini-puritani",
+ "from": "rossini",
+ "to": "bellini",
+ "type": "circle",
+ "year": 1835,
+ "idea": "Rossini, settled in Paris, gets Bellini his commission and advises him on shaping I puritani for a Paris audience.",
+ "tags": [
+  "bel-canto"
+ ],
+ "fromPiece": {
+  "composer": "rossini",
+  "work": "tell"
+ },
+ "toPiece": {
+  "composer": "bellini",
+  "work": "puritani"
+ },
+ "listenFor": "Guillaume Tell was Rossini's last opera, written for Paris on a grand scale. I puritani, for the Théâtre-Italien, keeps Bellini's long-breathed melody but has a richer orchestra, bigger ensembles and a martial duet, “Suoni la tromba”, built for a Paris audience.",
+ "context": "Rossini's influence secured Bellini the commission from the Théâtre-Italien, and on his advice the opera was reshaped from two acts into three. It opened on 24 January 1835; Bellini died that September.",
+ "confidence": "documented",
+ "source": {
+  "note": "I puritani (1835): commission and three-act revision on Rossini's advice.",
+  "url": "https://en.wikipedia.org/wiki/I_puritani"
+ }
+},
+
+{
+ "id": "rossini-verdi-liberame",
+ "from": "rossini",
+ "to": "verdi",
+ "type": "championed",
+ "year": 1869,
+ "idea": "Verdi's homage to Rossini grows into the Requiem.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "rossini",
+  "work": "stabat"
+ },
+ "toPiece": {
+  "composer": "verdi",
+  "work": "liberame"
+ },
+ "listenFor": "Rossini's Stabat Mater brought operatic melody into sacred music. Verdi's Libera me, his share of the collective Mass for Rossini, is a dramatic scene for soprano and choir, and it already contains the music that would open the Dies irae of his Requiem five years later.",
+ "context": "When Rossini died in 1868, Verdi proposed a Requiem by thirteen Italian composers for the first anniversary of his death; it was never performed in Verdi's lifetime and had its premiere only in 1988. Verdi revised his Libera me as the final movement of the Messa da Requiem (1874).",
+ "confidence": "documented",
+ "source": {
+  "note": "Messa per Rossini (1869); Verdi's Libera me reused in the Requiem (1874).",
+  "url": "https://en.wikipedia.org/wiki/Messa_per_Rossini"
+ }
+},
+
+{
+ "id": "bellini-chopin-cantilena",
+ "from": "bellini",
+ "to": "chopin",
+ "type": "circle",
+ "year": 1833,
+ "idea": "The long, ornamented line of Bellini's [[bel canto]] arias, sung by the piano.",
+ "tags": [
+  "bel-canto",
+  "nocturne"
+ ],
+ "fromPiece": {
+  "composer": "bellini",
+  "work": "norma",
+  "movement": "“Casta diva”"
+ },
+ "toPiece": {
+  "composer": "chopin",
+  "work": "nocturnes"
+ },
+ "listenFor": "Casta diva floats a very long melody over a gently rocking accompaniment, decorating it more with each return. Chopin's nocturnes do the same at the piano: a singing right-hand line over a wide left-hand accompaniment, with ornaments and [[fioritura]] that copy a great singer's breath and rubato.",
+ "context": "Bellini arrived in Paris in 1833 and became a close friend of Chopin. Liszt insisted that Chopin's nocturnes were shaped by Bellini's arias, a view widely repeated; the influence is accepted rather than documented by Chopin himself. Chopin also wrote the Largo variation of Hexaméron, on a march from I puritani.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Bellini in Paris (1833–35); Liszt on Bellini and Chopin's nocturnes.",
+  "url": "https://en.wikipedia.org/wiki/Nocturnes_(Chopin)"
+ }
+},
+
+{
+ "id": "bellini-liszt-hexameron",
+ "from": "bellini",
+ "to": "liszt",
+ "type": "modelled",
+ "year": 1837,
+ "idea": "Bellini's opera tunes turned into virtuoso piano showpieces.",
+ "tags": [
+  "bel-canto",
+  "transcription",
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "bellini",
+  "work": "puritani"
+ },
+ "toPiece": {
+  "composer": "liszt",
+  "work": "hexameron"
+ },
+ "listenFor": "Hexaméron takes the march “Suoni la tromba” from I puritani and gives a variation each to six pianists of the day, Liszt, Thalberg, Pixis, Herz, Czerny and Chopin, with Liszt's introduction, links and finale holding them together. Listen for Chopin's slow, inward variation among the fireworks.",
+ "context": "Organised in 1837 by Princess Belgiojoso for a charity concert in Paris. Liszt also wrote Réminiscences des Puritains (1836–37) and Réminiscences de Norma (1841), opera fantasies that kept Bellini's tunes in the concert hall.",
+ "confidence": "documented",
+ "source": {
+  "note": "Hexaméron, S. 392 (1837).",
+  "url": "https://en.wikipedia.org/wiki/Hexam%C3%A9ron"
+ }
+},
+
+{
+ "id": "bellini-wagner-norma",
+ "from": "bellini",
+ "to": "wagner",
+ "type": "championed",
+ "year": 1839,
+ "idea": "The young Wagner praises Bellini's melody and conducts Norma, adding an aria of his own.",
+ "tags": [
+  "bel-canto"
+ ],
+ "fromPiece": {
+  "composer": "bellini",
+  "work": "norma"
+ },
+ "toPiece": {
+  "composer": "wagner",
+  "work": "wwv52"
+ },
+ "listenFor": "Wagner's aria for bass and men's chorus, “Norma il predisse, o Druidi”, imitates Bellini closely: a broad Italian melody over a simple accompaniment, with the chorus joining. It shows how well the future revolutionary had learned the style he would later reject.",
+ "context": "In an essay of 1837 Wagner praised Bellini's melody and called Norma his best work. As music director in Riga he staged Norma and wrote this extra aria, intended for the great bass Luigi Lablache, who never sang it; it was not published or performed until 1914.",
+ "confidence": "documented",
+ "source": {
+  "note": "Wagner's essay “Bellini” (1837); aria for Norma, WWV 52.",
+  "url": "https://en.wikipedia.org/wiki/Norma_(opera)"
+ }
+},
+
+{
+ "id": "donizetti-liszt-lucia",
+ "from": "donizetti",
+ "to": "liszt",
+ "type": "modelled",
+ "year": 1836,
+ "idea": "The great sextet from Lucia, rebuilt for one pianist.",
+ "tags": [
+  "bel-canto",
+  "transcription"
+ ],
+ "fromPiece": {
+  "composer": "donizetti",
+  "work": "lucia"
+ },
+ "toPiece": {
+  "composer": "liszt",
+  "work": "lucia"
+ },
+ "listenFor": "Donizetti's sextet “Chi mi frena” piles six voices over one long, rising tune. Liszt's Réminiscences keep the tune singing in the middle of the keyboard while the hands surround it with the other parts and climbing figuration, then let it swell to a full-keyboard climax.",
+ "context": "Written in 1835–36, the year after Lucia's premiere in Naples, and one of Liszt's most-played opera fantasies.",
+ "confidence": "documented",
+ "source": {
+  "note": "Réminiscences de Lucia di Lammermoor, S. 397.",
+  "url": "https://imslp.org/wiki/R%C3%A9miniscences_de_Lucia_di_Lammermoor%2C_S.397_(Liszt%2C_Franz)"
+ }
+},
+
+{
+ "id": "verdi-puccini-aida",
+ "from": "verdi",
+ "to": "puccini",
+ "type": "met",
+ "year": 1876,
+ "idea": "Hearing Aida turns the young church organist from Lucca towards opera.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "verdi",
+  "work": "aida"
+ },
+ "toPiece": {
+  "composer": "puccini",
+  "work": "lescaut"
+ },
+ "listenFor": "Aida joins Verdi's big public scenes to intimate duets and an orchestra that paints place and colour. Manon Lescaut, Puccini's first great success, has the same pairing of public spectacle and private passion, with a lush orchestra carrying the melody under and between the voices.",
+ "context": "Puccini said that in 1876, aged 17, he walked from Lucca to Pisa to hear Aida, and that it opened a “musical window” for him. The story comes from his own account; a Cambridge Opera Journal study notes it cannot be checked.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Puccini's account of hearing Aida in Pisa, 1876.",
+  "url": "https://www.britannica.com/biography/Giacomo-Puccini"
+ }
+},
+
+{
+ "id": "palestrina-verdi-laudi",
+ "from": "palestrina",
+ "to": "verdi",
+ "type": "studied",
+ "year": 1888,
+ "idea": "Late Verdi turns to Palestrina's pure vocal polyphony.",
+ "tags": [
+  "stile-antico"
+ ],
+ "fromPiece": {
+  "composer": "palestrina",
+  "work": "marcelli"
+ },
+ "toPiece": {
+  "composer": "verdi",
+  "work": "pezzilaudi"
+ },
+ "listenFor": "Palestrina's Missa Papae Marcelli moves in smooth, overlapping vocal lines with every word clear. Verdi's Laudi alla Vergine Maria, on Dante's prayer, is for unaccompanied women's voices in the same serene, flowing manner, with harmonies only a 19th-century composer would add.",
+ "context": "In old age Verdi studied Palestrina and the Italian polyphonists and urged young Italians to do the same; in a letter to Boito of 5 October 1887 he praised Palestrina above all sacred composers. The Laudi date from 1886–88 and became one of the Four Sacred Pieces.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Quattro pezzi sacri: Laudi alla Vergine Maria (1886–88); Verdi's letters to Boito.",
+  "url": "https://en.wikipedia.org/wiki/Quattro_pezzi_sacri"
+ }
+},
+
+{
+ "id": "debussy-puccini-fanciulla",
+ "from": "debussy",
+ "to": "puccini",
+ "type": "studied",
+ "year": 1910,
+ "idea": "Debussy's harmony, whole-tone colour and open chords, enter Puccini's orchestra.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "debussy",
+  "work": "pelleas"
+ },
+ "toPiece": {
+  "composer": "puccini",
+  "work": "fanciulla"
+ },
+ "listenFor": "Pelléas floats on whole-tone and modal harmonies that never quite resolve. In La fanciulla del West Puccini uses whole-tone scales and unresolved dissonances for the bleak mountain setting, colours that are new in his music.",
+ "context": "Puccini followed new music closely and kept scores by Debussy, Dukas and Strauss at Torre del Lago; asked about Debussy, he once answered with the single word “Pelléas”. Scholars hear Debussy in Fanciulla (1910) and Il tabarro (1918).",
+ "confidence": "accepted",
+ "source": {
+  "note": "Puccini and Debussy: Cambridge, Puccini in Context, “Musical influences, parallels and borrowings”.",
+  "url": "https://www.cambridge.org/core/books/puccini-in-context/musical-influences-parallels-and-borrowings/33D8F575E5032B06B70BDC3802D90F81"
+ }
+},
+
+{
+ "id": "massenet-puccini-manon",
+ "from": "massenet",
+ "to": "puccini",
+ "type": "modelled",
+ "year": 1893,
+ "idea": "The same heroine as Massenet's, set as an Italian, “with desperate passion”.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "massenet",
+  "work": "manon"
+ },
+ "toPiece": {
+  "composer": "puccini",
+  "work": "lescaut"
+ },
+ "listenFor": "Massenet's Manon is elegant and full of 18th-century period touches, gavottes and minuets. Puccini's Manon Lescaut tells the same story with bigger, surging melodies and an orchestra that swells with the lovers, ending in a desperate death in the wilderness.",
+ "context": "Massenet's Manon (1884) was a recent success, and Puccini's publisher worried about a rival setting. Puccini answered that Massenet felt the story as a Frenchman, “with powder and minuets”, while he would feel it as an Italian, “with desperate passion”.",
+ "confidence": "documented",
+ "source": {
+  "note": "Puccini's remark on Massenet's Manon, reported by Marco Praga.",
+  "url": "https://en.wikipedia.org/wiki/Manon_Lescaut_(Puccini)"
+ }
+},
+
+{
+ "id": "mascagni-puccini-milan",
+ "from": "mascagni",
+ "to": "puccini",
+ "type": "circle",
+ "year": 1890,
+ "idea": "Roommates in Milan, then rivals: Cavalleria rusticana sets the pace for the young Italian school.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "mascagni",
+  "work": "cavalleria"
+ },
+ "toPiece": {
+  "composer": "puccini",
+  "work": "tosca"
+ },
+ "listenFor": "Cavalleria rusticana is short and violent: everyday Sicilian villagers, jealousy and a fatal duel, with a famous orchestral intermezzo before the end. Tosca is Puccini's most brutal drama, swift, with orchestral outbursts that hit like stage action.",
+ "context": "Puccini and Mascagni shared a room as students at the Milan Conservatory, where both studied with Ponchielli. Mascagni's one-act Cavalleria (1890) was an overnight sensation and launched the fashion for [[verismo]].",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Puccini and Mascagni as roommates at the Milan Conservatory.",
+  "url": "https://en.wikipedia.org/wiki/Pietro_Mascagni"
+ }
+},
+
+{
+ "id": "weber-meyerbeer-vogler",
+ "from": "weber",
+ "to": "meyerbeer",
+ "type": "circle",
+ "year": 1810,
+ "idea": "Fellow pupils of Abbé Vogler who called each other brother, and went on to remake opera in Germany and in Paris.",
+ "tags": [
+  "romantic-opera",
+  "grand-opera"
+ ],
+ "fromPiece": {
+  "composer": "weber",
+  "work": "freischutz"
+ },
+ "toPiece": {
+  "composer": "meyerbeer",
+  "work": "huguenots"
+ },
+ "listenFor": "Weber's Freischütz builds its drama from orchestral colour, dark clarinets, horns and the eerie Wolf's Glen. Meyerbeer's Huguenots uses the orchestra just as theatrically on a vaster scale, with unusual solo instruments and huge massed scenes.",
+ "context": "Weber and Meyerbeer (then Jakob Beer) studied together with Georg Joseph Vogler in Darmstadt from April 1810 and stayed close friends, addressing each other as “brother” in their letters.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Weber and Meyerbeer with Vogler in Darmstadt, 1810–11.",
+  "url": "https://en.wikipedia.org/wiki/Georg_Joseph_Vogler"
+ }
+},
+
+{
+ "id": "meyerbeer-wagner-rienzi",
+ "from": "meyerbeer",
+ "to": "wagner",
+ "type": "modelled",
+ "year": 1842,
+ "idea": "Wagner's first success, a five-act grand opera in Meyerbeer's manner, staged with Meyerbeer's help.",
+ "tags": [
+  "grand-opera"
+ ],
+ "fromPiece": {
+  "composer": "meyerbeer",
+  "work": "huguenots"
+ },
+ "toPiece": {
+  "composer": "wagner",
+  "work": "rienzi"
+ },
+ "listenFor": "Les Huguenots is Paris [[grand opera]]: five acts, historical crowds, processions, ballet and a massacre. Rienzi copies the formula, with marches, battle hymns, a ballet and a burning Capitol, all six hours of it at the premiere.",
+ "context": "Wagner showed Meyerbeer a draft of Rienzi in Boulogne in 1839; Meyerbeer encouraged him, gave him introductions in Paris and helped get the opera accepted in Dresden, where it opened on 20 October 1842.",
+ "confidence": "documented",
+ "source": {
+  "note": "Rienzi (Dresden, 1842) and Meyerbeer's support.",
+  "url": "https://en.wikipedia.org/wiki/Rienzi"
+ }
+},
+
+{
+ "id": "meyerbeer-wagner-reaction",
+ "from": "meyerbeer",
+ "to": "wagner",
+ "type": "reacted",
+ "year": 1850,
+ "idea": "Wagner turns on his benefactor and defines his music drama against grand opera.",
+ "tags": [
+  "grand-opera",
+  "music-drama"
+ ],
+ "fromPiece": {
+  "composer": "meyerbeer",
+  "work": "prophete"
+ },
+ "toPiece": {
+  "composer": "wagner",
+  "work": "rheingold"
+ },
+ "listenFor": "Le prophète is built from big set pieces, a coronation march, a skating ballet, an explosion, each a spectacle in itself. Das Rheingold, begun a few years later, has no set numbers at all: one continuous span of music in which every orchestral idea carries meaning through [[leitmotif]].",
+ "context": "Meyerbeer had helped Wagner in Paris and Dresden, but after his own failure in Paris Wagner came to resent the older man's success. In 1850 he published Das Judenthum in der Musik under a pseudonym, an antisemitic attack in which Meyerbeer is a main target, blaming him for his Paris failure. In the years that followed he worked out his theory of music drama and began the Ring, an opera built against everything grand opera stood for.",
+ "confidence": "documented",
+ "source": {
+  "note": "Das Judenthum in der Musik (Neue Zeitschrift für Musik, September 1850).",
+  "url": "https://en.wikipedia.org/wiki/Das_Judenthum_in_der_Musik"
+ }
+},
+
+{
+ "id": "meyerbeer-verdi-doncarlos",
+ "from": "meyerbeer",
+ "to": "verdi",
+ "type": "modelled",
+ "year": 1867,
+ "idea": "Verdi takes on Paris grand opera on its own terms and gives it new seriousness.",
+ "tags": [
+  "grand-opera"
+ ],
+ "fromPiece": {
+  "composer": "meyerbeer",
+  "work": "huguenots"
+ },
+ "toPiece": {
+  "composer": "verdi",
+  "work": "carlo"
+ },
+ "listenFor": "Like Les Huguenots, Don Carlos sets private love against religious and political power, in five acts with a huge public scene: here the auto-da-fé, with processions, chorus and the heretics' burning. Verdi keeps the spectacle but gives each of his six main characters a real inner life.",
+ "context": "Written for the Paris Opéra and first performed on 11 March 1867. Verdi asked his librettists for a great crowd scene from the start, aiming to rival Meyerbeer, who had died in 1864 and whose Robert le diable and Le prophète he admired.",
+ "confidence": "documented",
+ "source": {
+  "note": "Don Carlos (Paris Opéra, 1867) and the grand-opéra model.",
+  "url": "https://en.wikipedia.org/wiki/Don_Carlos"
+ }
+},
+
+{
+ "id": "weber-wagner-euryanthe",
+ "from": "weber",
+ "to": "wagner",
+ "type": "championed",
+ "year": 1844,
+ "idea": "Wagner brings Weber home to Dresden and honours the German romantic opera he grew up with.",
+ "tags": [
+  "romantic-opera"
+ ],
+ "fromPiece": {
+  "title": "Weber: Euryanthe",
+  "year": 1823,
+  "external": true,
+  "q": "Weber Euryanthe opera"
+ },
+ "toPiece": {
+  "composer": "wagner",
+  "work": "wwv73"
+ },
+ "listenFor": "Euryanthe is sung throughout, with no spoken dialogue, and uses the orchestra to tell the drama. Wagner's funeral music for wind band weaves themes from it into a slow processional march, played as Weber's coffin was carried through Dresden.",
+ "context": "As a boy Wagner knew Weber, who visited his family's home in Dresden, and Der Freischütz was a formative experience. As Dresden Kapellmeister he campaigned to bring Weber's remains back from London; they were reburied on 15 December 1844, with Wagner's funeral music, his chorus An Webers Grabe and his graveside speech.",
+ "confidence": "documented",
+ "source": {
+  "note": "Weber's reburial in Dresden, December 1844; WWV 72 and 73.",
+  "url": "https://www.visit-dresden-elbland.de/en/weber/"
+ }
+},
+
+{
+ "id": "weber-berlioz-freischutz",
+ "from": "weber",
+ "to": "berlioz",
+ "type": "championed",
+ "year": 1841,
+ "idea": "Berlioz dresses Weber for the Paris Opéra and turns a piano rondo into an orchestral classic.",
+ "tags": [
+  "romantic-opera",
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "weber",
+  "work": "invitation"
+ },
+ "toPiece": {
+  "composer": "berlioz",
+  "work": "invitation"
+ },
+ "listenFor": "Weber's Invitation to the Dance is a piano rondo framed by a dialogue: a gentleman asks, a lady answers, they waltz, then thank each other. Berlioz gives the dialogue to cello and woodwind and scores the waltz with sparkle and lightness, keeping every note of Weber's.",
+ "context": "The Paris Opéra forbade spoken dialogue and insisted on a ballet, so for its Freischütz of 7 June 1841 Berlioz composed recitatives and orchestrated Invitation to the Dance as the ballet music. He worshipped Weber and fought to keep the rest of the score intact.",
+ "confidence": "documented",
+ "source": {
+  "note": "Le Freischütz (Paris Opéra, 1841): recitatives and ballet by Berlioz.",
+  "url": "https://en.wikipedia.org/wiki/Invitation_to_the_Dance_(Weber)"
+ }
+},
+
+{
+ "id": "weber-mahler-pintos",
+ "from": "weber",
+ "to": "mahler",
+ "type": "championed",
+ "year": 1888,
+ "idea": "Mahler completes Weber's unfinished comic opera from his sketches.",
+ "tags": [
+  "romantic-opera"
+ ],
+ "toPiece": {
+  "composer": "mahler",
+  "work": "pintos"
+ },
+ "listenFor": "Listen for two hands in one score: Weber's sketched melodies and numbers, filled out with pieces from his lesser-known works, and Mahler's orchestration and linking music, already recognisably his own in places.",
+ "context": "Weber left Die drei Pintos unfinished at his death in 1826. Mahler completed it in 1886–87 and conducted the premiere in Leipzig on 20 January 1888; Richard Strauss and Tchaikovsky were in the audience.",
+ "confidence": "documented",
+ "source": {
+  "note": "Die drei Pintos, Leipzig, 20 January 1888.",
+  "url": "https://en.wikipedia.org/wiki/Die_drei_Pintos"
+ }
+},
+
+{
+ "id": "offenbach-strauss2-operetta",
+ "from": "offenbach",
+ "to": "strauss2",
+ "type": "modelled",
+ "year": 1871,
+ "idea": "Offenbach's Parisian operetta, a Viennese hit, prompts the waltz king to write for the stage.",
+ "tags": [
+  "operetta"
+ ],
+ "fromPiece": {
+  "composer": "offenbach",
+  "work": "orphee"
+ },
+ "toPiece": {
+  "composer": "strauss2",
+  "work": "fledermaus"
+ },
+ "listenFor": "Orphée aux enfers mocks gods and society to dance tunes, ending in the can-can. Die Fledermaus has the same comic world of disguises, parties and mild satire, but its dances are Viennese waltzes and polkas.",
+ "context": "Offenbach's [[operetta|operettas]] were huge successes in Vienna in the 1860s, and Strauss, piqued by them, began writing for the stage; his first operetta, Indigo und die vierzig Räuber, opened in 1871. The story that Offenbach personally urged him to do so is legend rather than documented.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Indigo und die vierzig Räuber (1871) and Offenbach's Viennese success.",
+  "url": "https://en.wikipedia.org/wiki/Indigo_und_die_vierzig_R%C3%A4uber"
+ }
+},
+
+{
+ "id": "offenbach-sullivan-coxandbox",
+ "from": "offenbach",
+ "to": "sullivan",
+ "type": "modelled",
+ "year": 1866,
+ "idea": "A two-man Offenbach farce inspires Sullivan's first comic opera.",
+ "tags": [
+  "operetta"
+ ],
+ "fromPiece": {
+  "composer": "offenbach",
+  "work": "deuxaveugles"
+ },
+ "toPiece": {
+  "composer": "sullivan",
+  "work": "coxandbox"
+ },
+ "listenFor": "Les deux aveugles is a one-act farce for two singers, two fake blind beggars quarrelling over a pitch on a bridge. Cox and Box is also a short farce for a tiny cast, two lodgers unknowingly renting the same room, with brisk patter songs.",
+ "context": "Sullivan and F. C. Burnand heard Les deux aveugles performed by the amateur Moray Minstrels in London; Burnand then suggested they turn Morton's farce Box and Cox into an operetta. It was first performed privately on 26 May 1866, years before Sullivan met Gilbert.",
+ "confidence": "documented",
+ "source": {
+  "note": "Cox and Box (1866), after Offenbach's Les deux aveugles (1855).",
+  "url": "https://en.wikipedia.org/wiki/Cox_and_Box"
+ }
+},
+
+{
+ "id": "schubert-sullivan-rosamunde",
+ "from": "schubert",
+ "to": "sullivan",
+ "type": "championed",
+ "year": 1867,
+ "idea": "Sullivan and George Grove find Schubert's lost Rosamunde music in Vienna.",
+ "tags": [
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "schubert",
+  "work": "d797"
+ },
+ "listenFor": "Listen to the Rosamunde entr'actes and ballet music as music that was missing for over 40 years after the play closed in 1823: the B-flat entr'acte melody also appears in Schubert's A minor quartet and B-flat Impromptu.",
+ "context": "In 1867 Grove and the young Sullivan travelled to Vienna looking for unpublished Schubert and found the Rosamunde music in a cupboard at the home of a friend of the Schubert family. Accounts differ on whether it was parts or a score.",
+ "confidence": "documented",
+ "source": {
+  "note": "Grove and Sullivan in Vienna, 1867.",
+  "url": "https://en.wikipedia.org/wiki/George_Grove"
+ }
+},
+
+{
+ "id": "bach-gounod-avemaria",
+ "from": "bach",
+ "to": "gounod",
+ "type": "modelled",
+ "year": 1853,
+ "idea": "A new melody laid over Bach's first prelude, unchanged.",
+ "tags": [
+  "bach-revival",
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "bach",
+  "work": "wtc1",
+  "movement": "Prelude No. 1 in C, BWV 846"
+ },
+ "toPiece": {
+  "composer": "gounod",
+  "work": "avemaria"
+ },
+ "listenFor": "Bach's C major prelude is a chain of broken chords with no tune at all. Gounod keeps it note for note as an accompaniment and floats a long, rising melody over it, so the harmony Bach implies becomes the song's support.",
+ "context": "Gounod improvised the melody; his future father-in-law Pierre Zimmerman wrote it down and arranged it, and it was published in 1853 as Méditation sur le premier prélude de piano de S. Bach. The Latin Ave Maria text was added in 1859.",
+ "confidence": "documented",
+ "source": {
+  "note": "Méditation sur le 1er prélude de S. Bach (1853); Ave Maria (1859).",
+  "url": "https://en.wikipedia.org/wiki/Ave_Maria_(Bach/Gounod)"
+ }
+},
+
+{
+ "id": "palestrina-gounod-rome",
+ "from": "palestrina",
+ "to": "gounod",
+ "type": "studied",
+ "year": 1841,
+ "idea": "The Sistine Chapel's polyphony as Gounod's model for church music.",
+ "tags": [
+  "stile-antico"
+ ],
+ "fromPiece": {
+  "composer": "palestrina",
+  "work": "marcelli"
+ },
+ "toPiece": {
+  "composer": "gounod",
+  "work": "tedeum1841"
+ },
+ "listenFor": "Palestrina's mass moves in calm, overlapping lines for unaccompanied voices. Gounod's Te Deum, sent from Rome, is for unaccompanied voices too, ten soloists and two choirs, in the same pure style, at a time when Palestrina was almost unknown in France.",
+ "context": "After winning the Prix de Rome in 1839, Gounod heard Palestrina in the Sistine Chapel and was overwhelmed; he called it a musical counterpart to Michelangelo. His first envoi from Rome was this Te Deum in Palestrina's style.",
+ "confidence": "documented",
+ "source": {
+  "note": "Gounod in Rome (1840–42) and his Palestrina-style Te Deum.",
+  "url": "https://en.wikipedia.org/wiki/Charles_Gounod"
+ }
+},
+
+{
+ "id": "gounod-bizet-symphony",
+ "from": "gounod",
+ "to": "bizet",
+ "type": "modelled",
+ "year": 1855,
+ "idea": "A 17-year-old's symphony on the model of his teacher's, which he had just arranged for piano.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "gounod",
+  "work": "sym1"
+ },
+ "toPiece": {
+  "composer": "bizet",
+  "work": "symphony"
+ },
+ "listenFor": "Gounod's First Symphony is light and classical, Haydn and Mozart in French dress. Bizet's Symphony in C follows the same plan and spirit, so closely that the two are often compared side by side, with a singing oboe solo in the slow movement and a racing finale.",
+ "context": "Bizet arranged Gounod's symphony for piano duet in 1855 and began his own on 29 October that year, finishing it in about a month. It was never played in his lifetime; the premiere came in Basel in 1935 under Felix Weingartner.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Symphony in C (1855) and Gounod's Symphony No. 1.",
+  "url": "https://en.wikipedia.org/wiki/Symphony_in_C_(Bizet)"
+ }
+},
+
+{
+ "id": "paganini-liszt-etudes",
+ "from": "paganini",
+ "to": "liszt",
+ "type": "studied",
+ "year": 1838,
+ "idea": "Paganini's violin wizardry translated to the piano.",
+ "tags": [
+  "paganini-caprice",
+  "concert-etude"
+ ],
+ "fromPiece": {
+  "composer": "paganini",
+  "work": "caprices"
+ },
+ "toPiece": {
+  "composer": "liszt",
+  "work": "pag1838"
+ },
+ "listenFor": "Paganini's caprices each solve one violin problem in public, leaps, harmonics, double stops. Liszt's studies give each problem a piano equivalent: tremolo, octaves, wide leaps, and in the last, the theme and variations of Caprice No. 24 as a virtuoso set of its own.",
+ "context": "Liszt heard Paganini at a benefit concert for cholera victims in Paris in April 1832 and resolved to become a Paganini of the piano. He published the studies in 1838 and revised them as the Grandes études de Paganini in 1851, which include La campanella.",
+ "confidence": "documented",
+ "source": {
+  "note": "Études d'exécution transcendante d'après Paganini (1838); Grandes études de Paganini (1851).",
+  "url": "https://www.themorgan.org/music-manuscripts-and-printed-music"
+ }
+},
+
+{
+ "id": "paganini-schumann-op3",
+ "from": "paganini",
+ "to": "schumann",
+ "type": "studied",
+ "year": 1832,
+ "idea": "A young pianist hears Paganini and sets his caprices for the keyboard.",
+ "tags": [
+  "paganini-caprice",
+  "concert-etude"
+ ],
+ "fromPiece": {
+  "composer": "paganini",
+  "work": "caprices"
+ },
+ "toPiece": {
+  "composer": "schumann",
+  "work": "op3"
+ },
+ "listenFor": "Schumann keeps Paganini's melodies but writes them as piano studies, with a Romantic's ear for harmony and a preface of practice exercises. Compare them with Liszt's versions, which aim at brilliance where Schumann aims at character.",
+ "context": "Schumann heard Paganini in Frankfurt on 11 April 1830, a turning point that confirmed his choice of music over law. The Op. 3 studies were published by Hofmeister in 1832, followed by the more ambitious Op. 10 in 1833.",
+ "confidence": "documented",
+ "source": {
+  "note": "Studies after Caprices by Paganini, Op. 3 (1832); Henle preface.",
+  "url": "https://imslp.org/wiki/Etudes_after_Paganini_Caprices%2C_Op.3_%28Schumann%2C_Robert%29"
+ }
+},
+
+{
+ "id": "paganini-brahms-op35",
+ "from": "paganini",
+ "to": "brahms",
+ "type": "modelled",
+ "year": 1863,
+ "idea": "The 24th Caprice as the theme for two books of piano studies in variation form.",
+ "tags": [
+  "paganini-caprice",
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "paganini",
+  "work": "cap24"
+ },
+ "toPiece": {
+  "composer": "brahms",
+  "work": "paganini"
+ },
+ "listenFor": "Paganini's theme is a nervous A minor tune of 12 bars, followed by his own violin variations. Brahms writes 28 variations in two books, each a piano problem: sixths, octaves, leaps, cross-rhythms, glissandos, while the theme's harmony stays fixed underneath.",
+ "context": "Written in 1862–63 in Vienna and published as Studies for Piano. The Paganini theme went on to be varied by Liszt, Rachmaninoff, Lutosławski and many others.",
+ "confidence": "documented",
+ "source": {
+  "note": "Variations on a Theme of Paganini, Op. 35 (1863).",
+  "url": "https://en.wikipedia.org/wiki/Variations_on_a_Theme_of_Paganini_(Brahms)"
+ }
+},
+
+{
+ "id": "paganini-rachmaninoff-rhapsody",
+ "from": "paganini",
+ "to": "rachmaninoff",
+ "type": "modelled",
+ "year": 1934,
+ "idea": "The same caprice as a concerto-like set of variations, with the theme turned upside down for its most famous tune.",
+ "tags": [
+  "paganini-caprice",
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "paganini",
+  "work": "cap24"
+ },
+ "toPiece": {
+  "composer": "rachmaninoff",
+  "work": "rhapsody"
+ },
+ "listenFor": "Rachmaninoff starts with a variation before the theme, then runs 24 variations for piano and orchestra, bringing in the Dies irae chant. The famous 18th variation is Paganini's tune turned upside down ([[inversion]]) and slowed, in D-flat major.",
+ "context": "Written in the summer of 1934 at his villa in Switzerland and first performed that November in Baltimore, with Rachmaninoff as soloist.",
+ "confidence": "documented",
+ "source": {
+  "note": "Rhapsody on a Theme of Paganini, Op. 43 (1934).",
+  "url": "https://en.wikipedia.org/wiki/Rhapsody_on_a_Theme_of_Paganini"
+ }
+},
+
+{
+ "id": "paganini-chopin-souvenir",
+ "from": "paganini",
+ "to": "chopin",
+ "type": "met",
+ "year": 1829,
+ "idea": "Paganini's Warsaw concerts and the Carnival of Venice, remembered at the piano.",
+ "tags": [
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "paganini",
+  "work": "ms59"
+ },
+ "toPiece": {
+  "composer": "chopin",
+  "work": "b37"
+ },
+ "listenFor": "Paganini's Carnival of Venice spins a simple Venetian tune into ever more fantastic violin variations. Chopin's Souvenir de Paganini takes the same tune over a rocking left hand and decorates it in delicate pianistic filigree, closer to a [[nocturne]] than to a violin showpiece.",
+ "context": "Paganini gave ten concerts at the National Theatre in Warsaw between 23 May and 14 June 1829, which the 19-year-old Chopin attended; he wrote the Souvenir that year. That he heard the Carnival of Venice there is likely but not documented.",
+ "confidence": "documented",
+ "source": {
+  "note": "Souvenir de Paganini, B. 37 (1829); Paganini in Warsaw, 1829.",
+  "url": "https://www.pianolibrary.org/composers/chopin/souvenir-de-paganini-kk-iva10/"
+ }
+},
+
+{
+ "id": "paganini-berlioz-harold",
+ "from": "paganini",
+ "to": "berlioz",
+ "type": "championed",
+ "year": 1834,
+ "idea": "Paganini commissions a viola piece and gets a symphony instead, then rewards it with a fortune.",
+ "tags": [
+  "programme-music"
+ ],
+ "fromPiece": {
+  "composer": "paganini",
+  "work": "caprices"
+ },
+ "toPiece": {
+  "composer": "berlioz",
+  "work": "harold"
+ },
+ "listenFor": "Paganini wanted a showpiece. Harold en Italie is a symphony in which the solo viola is a dreaming observer, Byron's Harold, wandering through scenes of Italy while the orchestra carries the action, often leaving the soloist silent.",
+ "context": "Paganini, who had a new Stradivarius viola, asked Berlioz for a piece in 1834, found the solo part too full of rests and never played it. After hearing it on 16 December 1838 he knelt to Berlioz on stage and soon sent him 20,000 francs, which helped Berlioz write Roméo et Juliette.",
+ "confidence": "documented",
+ "source": {
+  "note": "Harold en Italie (1834); Paganini's gift of 20,000 francs (1838).",
+  "url": "https://en.wikipedia.org/wiki/Harold_en_Italie"
+ }
+},
+
+{
+ "id": "beethoven-berlioz-fantastique",
+ "from": "beethoven",
+ "to": "berlioz",
+ "type": "studied",
+ "year": 1828,
+ "idea": "Beethoven's symphonies, newly heard in Paris, open a new world for Berlioz.",
+ "tags": [
+  "programme-music",
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "beethoven",
+  "work": "sym6"
+ },
+ "toPiece": {
+  "composer": "berlioz",
+  "work": "fantastique"
+ },
+ "listenFor": "The Pastoral is a symphony in five movements with a story: a country scene, a storm, a shepherd's song. The Fantastique is also in five movements with a written programme, including a pastoral Scène aux champs with distant shepherd pipes and far-off thunder, but its hero is an opium-dreaming artist.",
+ "context": "Habeneck's new Société des Concerts du Conservatoire played Beethoven's Third and Fifth in 1828 and the Pastoral in 1829. Berlioz later called the experience a thunderclap that opened “a new world in music”; by the end of 1828 the future Fantastique was taking shape.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Berlioz and the Société des Concerts' Beethoven performances, 1828–29.",
+  "url": "https://www.royalholloway.ac.uk/research-and-education/subjects/music/about-us/teacherhubmusic/hector-berlioz-symphonie-fantastique-romanticism-and-programmatic-music"
+ }
+},
+
+{
+ "id": "berlioz-liszt-fantastique",
+ "from": "berlioz",
+ "to": "liszt",
+ "type": "studied",
+ "year": 1833,
+ "idea": "A whole symphony carried to the piano, which spread the Fantastique before its score was printed.",
+ "tags": [
+  "transcription",
+  "programme-music"
+ ],
+ "fromPiece": {
+  "composer": "berlioz",
+  "work": "fantastique"
+ },
+ "toPiece": {
+  "composer": "liszt",
+  "work": "fantastique"
+ },
+ "listenFor": "Liszt tries to keep every orchestral effect: the obsessive [[idée fixe]], the ball's waltz, the distant thunder, the guillotine and the witches' sabbath with its tolling Dies irae. Listen for the piano imitating timpani rolls and bells.",
+ "context": "Liszt finished the transcription in 1833; letters show the two worked on it together. Schumann wrote his famous 1835 review of the symphony from Liszt's piano score, since the orchestral score was not yet published.",
+ "confidence": "documented",
+ "source": {
+  "note": "Symphonie fantastique, piano transcription S. 470 (1833); Kregor, Journal of Musicology (2007).",
+  "url": "https://imslp.org/wiki/Symphonie_fantastique,_S.470_(Liszt,_Franz)"
+ }
+},
+
+{
+ "id": "berlioz-wagner-romeo",
+ "from": "berlioz",
+ "to": "wagner",
+ "type": "studied",
+ "year": 1839,
+ "idea": "Berlioz's love music in Roméo et Juliette as a forerunner of Tristan's longing chromatic line.",
+ "tags": [
+  "chromatic-harmony",
+  "music-drama"
+ ],
+ "fromPiece": {
+  "composer": "berlioz",
+  "work": "romeo",
+  "movement": "Roméo seul; Scène d'amour"
+ },
+ "toPiece": {
+  "composer": "wagner",
+  "work": "tristan"
+ },
+ "listenFor": "In “Roméo seul” a lonely, searching melody wanders through unstable harmony, and the love scene is sung by the orchestra alone. Tristan's Prelude also builds on a rising, unresolved line of longing and leaves the love drama mostly to the orchestra.",
+ "context": "Wagner heard the first performances of Roméo et Juliette in Paris in 1839, the first Berlioz work he knew. In January 1860 he sent Berlioz the full score of Tristan inscribed “to the great and dear author of Roméo et Juliette, from the grateful author of Tristan und Isolde”.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Wagner's inscribed Tristan score (1860); Cambridge Companion to Berlioz, “Berlioz and Wagner”.",
+  "url": "https://en.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette_(Berlioz)"
+ }
+},
+
+{
+ "id": "berlioz-rstrauss-treatise",
+ "from": "berlioz",
+ "to": "rstrauss",
+ "type": "treatise",
+ "year": 1905,
+ "idea": "Berlioz's treatise on orchestration, updated by Strauss for the Wagnerian orchestra.",
+ "tags": [
+  "orchestration"
+ ],
+ "fromPiece": {
+  "title": "Berlioz: Grand traité d'instrumentation et d'orchestration modernes",
+  "year": 1844,
+  "external": true,
+  "q": "Berlioz Treatise on Instrumentation"
+ },
+ "toPiece": {
+  "composer": "rstrauss",
+  "work": "salome"
+ },
+ "listenFor": "Berlioz's treatise describes what each instrument can do and the effects of combining them, with examples from Gluck to his own works. Strauss's Salome, finished the year his edition appeared, is a showcase of that knowledge: a huge orchestra used with precise, often startling colours, from the shimmering opening clarinet to the eerie high double bass note under Salome's waiting.",
+ "context": "Asked in 1904 to update Berlioz's Traité (1844), Strauss added modern instruments and examples from Wagner; the German edition with his preface appeared in 1905. Mahler, Rimsky-Korsakov and Mussorgsky were among the composers who studied the original closely.",
+ "confidence": "documented",
+ "source": {
+  "note": "Instrumentationslehre, ed. Richard Strauss (Peters, 1905).",
+  "url": "https://en.wikipedia.org/wiki/Treatise_on_Instrumentation"
+ }
+}
+]}

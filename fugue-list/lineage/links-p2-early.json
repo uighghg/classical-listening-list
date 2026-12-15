@@ -1,0 +1,582 @@
+{"links": [
+{
+ "id": "lassus-gabrieli-munich",
+ "from": "lassus",
+ "to": "gabrieli",
+ "type": "taught",
+ "year": 1575,
+ "idea": "The young Gabrieli learns motet craft and word-painting at Lassus's Munich court, before taking it to St Mark's in Venice.",
+ "tags": [
+  "venetian"
+ ],
+ "fromPiece": {
+  "composer": "lassus",
+  "work": "tristis"
+ },
+ "toPiece": {
+  "composer": "gabrieli",
+  "work": "inecclesiis"
+ },
+ "listenFor": "Lassus's Tristis est anima mea paints its words inside five-part imitation: a sinking, sorrowful opening, then restless motion at “vigilate” (watch). Gabrieli's In ecclesiis keeps that care for the text but spreads it across solo voices, choir, cornetts, trombones and organ, answering one another across the space of St Mark's.",
+ "context": "Giovanni Gabrieli spent about 1575–79 at the Bavarian court of Duke Albrecht V in Munich, where Lassus directed the chapel; his uncle Andrea had met Lassus there in 1562. Most sources call him Lassus's pupil; some describe him as an assistant.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Giovanni Gabrieli: Munich years with Lassus, c. 1575–79.",
+  "url": "https://en.wikipedia.org/wiki/Giovanni_Gabrieli"
+ }
+},
+
+{
+ "id": "gabrieli-schutz-venice",
+ "from": "gabrieli",
+ "to": "schutz",
+ "type": "taught",
+ "year": 1609,
+ "idea": "The Venetian art of choirs in dialogue carried north into German psalm settings.",
+ "tags": [
+  "venetian"
+ ],
+ "fromPiece": {
+  "composer": "gabrieli",
+  "work": "inecclesiis"
+ },
+ "toPiece": {
+  "composer": "schutz",
+  "work": "psalmen"
+ },
+ "listenFor": "Gabrieli's [[polychoral]] writing sets groups of singers and instruments against each other, trading phrases and then joining in full splendour. Schütz's Psalmen Davids does the same in German: two or more choirs with instruments throw short phrases back and forth before uniting for the big cadences.",
+ "context": "Sent to Venice in 1609 by Landgrave Moritz of Hesse-Kassel, Schütz studied with Gabrieli until the older man's death in 1612. Gabrieli gave him a thorough grounding in strict polyphony; the polychoral manner shows in the Psalmen Davids, printed in Dresden in 1619 as his Opus 2.",
+ "confidence": "documented",
+ "source": {
+  "note": "Psalmen Davids (1619); Schütz's Venetian study with Gabrieli, 1609–12.",
+  "url": "https://en.wikipedia.org/wiki/Psalmen_Davids"
+ }
+},
+
+{
+ "id": "monteverdi-schutz-esstehgott",
+ "from": "monteverdi",
+ "to": "schutz",
+ "type": "modelled",
+ "year": 1647,
+ "idea": "Monteverdi's new Italian duet style, taken almost note for note and given a German psalm text.",
+ "tags": [
+  "venetian"
+ ],
+ "fromPiece": {
+  "composer": "monteverdi",
+  "work": "zefiro"
+ },
+ "toPiece": {
+  "composer": "schutz",
+  "work": "swv356"
+ },
+ "listenFor": "Zefiro torna is a duet for two tenors over a repeating dance bass, the voices chasing each other in quick, bright imitation. In Es steh Gott auf Schütz takes Monteverdi's duets almost unchanged, fits Psalm 68 (“Let God arise”) to them and adds two violins.",
+ "context": "Schütz went back to Venice in 1628–29, when Monteverdi was maestro at St Mark's, and came home with the newer [[concertato]] manner. Es steh Gott auf draws on two duets from Monteverdi's Scherzi musicali of 1632, Armato il cor and Zefiro torna, and Schütz acknowledged Monteverdi in the preface of Symphoniae sacrae II (1647).",
+ "confidence": "documented",
+ "source": {
+  "note": "Symphoniae sacrae II (1647), SWV 356, after Monteverdi's Scherzi musicali (1632).",
+  "url": "https://www.emmanuelmusic.org/other-notes/swv-356"
+ }
+},
+
+{
+ "id": "monteverdi-hindemith-orfeo",
+ "from": "monteverdi",
+ "to": "hindemith",
+ "type": "championed",
+ "year": 1954,
+ "idea": "Rebuilding Orfeo with old instruments: an early step in the period-performance movement.",
+ "tags": [
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "monteverdi",
+  "work": "orfeo"
+ },
+ "toPiece": {
+  "title": "Monteverdi: L'Orfeo in Hindemith's performing version (Vienna, 1954)",
+  "year": 1954,
+  "external": true,
+  "q": "Monteverdi Orfeo Hindemith 1954 Vienna"
+ },
+ "listenFor": "Hindemith's version tries to recover the sound Monteverdi specified, with borrowed early instruments, at a time when Orfeo was normally heard in lush modern orchestrations. Listen for the plucked continuo and the bright, reedy colours behind the singers.",
+ "context": "Hindemith made his edition in 1943 for the Yale Collegium Musicum and gave its European premiere in Vienna in June 1954. Among the young Vienna Symphony players he gathered was Nikolaus Harnoncourt, whose Concentus Musicus Wien grew out of this circle.",
+ "confidence": "documented",
+ "source": {
+  "note": "Hindemith's Orfeo, Yale 1943–44 and Vienna Konzerthaus, June 1954; Early Music 39/4 (2011).",
+  "url": "https://academic.oup.com/em/article/39/4/636/530015"
+ }
+},
+
+{
+ "id": "tallis-byrd-chapel",
+ "from": "tallis",
+ "to": "byrd",
+ "type": "taught",
+ "year": 1575,
+ "idea": "The Chapel Royal master and his best pupil: Latin polyphony handed on, published together and mourned.",
+ "tags": [
+  "english-heritage"
+ ],
+ "fromPiece": {
+  "composer": "tallis",
+  "work": "miserere"
+ },
+ "toPiece": {
+  "composer": "byrd",
+  "work": "muses"
+ },
+ "listenFor": "Tallis's Miserere nostri, printed in their joint Cantiones sacrae of 1575, hides a strict seven-voice [[canon]] under a calm, glowing surface. Byrd's Ye sacred Muses, written ten years later on Tallis's death, is a consort song for voice and viols whose last line, “Tallis is dead, and music dies”, is repeated in grieving imitation.",
+ "context": "In 1575 Elizabeth I granted Tallis and Byrd a joint monopoly on printing music, and they published the Cantiones sacrae together, 17 motets each. Prefatory verses in that volume are the main evidence that Byrd was Tallis's pupil; no document states it outright.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Cantiones sacrae (1575) and the 1575 printing patent; Ye Sacred Muses (1585).",
+  "url": "https://en.wikipedia.org/wiki/William_Byrd"
+ }
+},
+
+{
+ "id": "tallis-vaughanwilliams-fantasia",
+ "from": "tallis",
+ "to": "vaughanwilliams",
+ "type": "modelled",
+ "year": 1910,
+ "idea": "A Tudor psalm tune in the Phrygian mode becomes the seed of a modern English string sound.",
+ "tags": [
+  "english-heritage",
+  "modal-harmony"
+ ],
+ "fromPiece": {
+  "composer": "tallis",
+  "work": "third"
+ },
+ "toPiece": {
+  "composer": "vaughanwilliams",
+  "work": "tallis"
+ },
+ "listenFor": "Tallis's tune is a plain four-part psalm setting in the Phrygian mode, with its dark, half-step fall to the final. Vaughan Williams divides his strings into a full orchestra, a smaller distant orchestra and a solo quartet, so the old melody sounds through echoing layers, like voices in a cathedral.",
+ "context": "Tallis wrote nine tunes for Archbishop Parker's Psalter (1567). Vaughan Williams met the third while music-editing The English Hymnal (1906), and wrote the Fantasia for the Three Choirs Festival at Gloucester Cathedral in 1910.",
+ "confidence": "documented",
+ "source": {
+  "note": "Fantasia on a Theme by Thomas Tallis (1910); Tunes for Archbishop Parker's Psalter (1567).",
+  "url": "https://en.wikipedia.org/wiki/Fantasia_on_a_Theme_by_Thomas_Tallis"
+ }
+},
+
+{
+ "id": "byrd-vaughanwilliams-mass",
+ "from": "byrd",
+ "to": "vaughanwilliams",
+ "type": "modelled",
+ "year": 1921,
+ "idea": "A Latin Mass for unaccompanied voices in the Tudor manner, written for the Westminster Cathedral revival of Byrd.",
+ "tags": [
+  "english-heritage",
+  "stile-antico"
+ ],
+ "fromPiece": {
+  "composer": "byrd",
+  "work": "mass5"
+ },
+ "toPiece": {
+  "composer": "vaughanwilliams",
+  "work": "mass"
+ },
+ "listenFor": "Byrd's Mass for five voices grows each movement from overlapping points of imitation. Vaughan Williams writes for unaccompanied double choir and four soloists, with the same imitative openings and modal colour, but his chords move with a freedom no Tudor composer would have used.",
+ "context": "Richard Terry, director of music at Westminster Cathedral, had built its repertoire on Byrd, Tallis and the English Renaissance. Vaughan Williams wrote the Mass in 1920–21 in response to that revival; the concert premiere was in Birmingham in December 1922, and Terry directed its first liturgical performance at the cathedral in 1923.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Mass in G minor (1920–21) and the Westminster Cathedral polyphony revival.",
+  "url": "https://en.wikipedia.org/wiki/Mass_in_G_minor_(Vaughan_Williams)"
+ }
+},
+
+{
+ "id": "dowland-sweelinck-lachrimae",
+ "from": "dowland",
+ "to": "sweelinck",
+ "type": "modelled",
+ "year": 1615,
+ "idea": "The most famous English tune of its day, turned into keyboard variations in Amsterdam.",
+ "tags": [
+  "english-heritage",
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "dowland",
+  "work": "flow"
+ },
+ "toPiece": {
+  "title": "Sweelinck: Pavana Lachrimae, SwWV 328",
+  "year": 1615,
+  "external": true,
+  "q": "Sweelinck Pavana Lachrimae SwWV 328"
+ },
+ "listenFor": "Dowland's song falls through a descending “tear” figure in three repeated strains. Sweelinck keeps the strains and Dowland's harmony, then answers each with a decorated repeat full of running [[diminution]]s.",
+ "context": "Dowland's Lachrimae pavan, published as the song Flow, my tears in 1600, was copied and arranged all over Europe. Sweelinck's keyboard setting dates from about 1615 and was not printed in his lifetime.",
+ "confidence": "documented",
+ "source": {
+  "note": "Pavana Lachrimae, SwWV 328 (c. 1615), after Dowland.",
+  "url": "https://imslp.org/wiki/Pavana_Lachrimae_(Sweelinck,_Jan_Pieterszoon)"
+ }
+},
+
+{
+ "id": "dowland-britten-lachrymae",
+ "from": "dowland",
+ "to": "britten",
+ "type": "modelled",
+ "year": 1950,
+ "idea": "Variations that circle a Dowland song and reveal it only at the end.",
+ "tags": [
+  "english-heritage",
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "dowland",
+  "work": "complaints"
+ },
+ "toPiece": {
+  "composer": "britten",
+  "work": "lachrymae"
+ },
+ "listenFor": "Britten calls his ten variations “reflections”. They hint at Dowland's If my complaints without stating it; Flow, my tears surfaces briefly in the sixth, and only at the very end does the viola play Dowland's song plainly, as if the music had been remembering it all along.",
+ "context": "Written for the violist William Primrose and first played by Primrose and Britten at the 1950 Aldeburgh Festival. Britten returned to Dowland in the Nocturnal for guitar (1963) and arranged Lachrymae for viola and strings in 1976.",
+ "confidence": "documented",
+ "source": {
+  "note": "Lachrymae: Reflections on a song of John Dowland, Op. 48 (1950).",
+  "url": "https://brittenpearsarts.org/news/work-of-the-week-19-lachrymae"
+ }
+},
+
+{
+ "id": "purcell-handel-tedeum",
+ "from": "purcell",
+ "to": "handel",
+ "type": "modelled",
+ "year": 1713,
+ "idea": "Handel learns the English ceremonial style from Purcell's festive Te Deum.",
+ "tags": [
+  "english-heritage"
+ ],
+ "fromPiece": {
+  "composer": "purcell",
+  "work": "z232"
+ },
+ "toPiece": {
+  "composer": "handel",
+  "work": "hwv278"
+ },
+ "listenFor": "Purcell's Te Deum of 1694 sets the hymn for choir, soloists, trumpets and strings in sections that alternate splendour and intimacy. Handel's Utrecht Te Deum uses the same scoring and a choir mostly in five parts, with the trumpets playing a similar ceremonial role.",
+ "context": "Handel wrote the Utrecht Te Deum and Jubilate for the thanksgiving for the Peace of Utrecht in 1713. It then alternated with Purcell's setting at the annual Festival of the Sons of the Clergy in St Paul's until his Dettingen Te Deum replaced it in 1743.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Utrecht Te Deum and Jubilate (1713), after Purcell's Te Deum and Jubilate in D (1694).",
+  "url": "https://en.wikipedia.org/wiki/Utrecht_Te_Deum_and_Jubilate"
+ }
+},
+
+{
+ "id": "purcell-britten-chacony",
+ "from": "purcell",
+ "to": "britten",
+ "type": "modelled",
+ "year": 1945,
+ "idea": "Purcell's ground-bass chacony as the finale of a modern string quartet.",
+ "tags": [
+  "english-heritage",
+  "ostinato"
+ ],
+ "fromPiece": {
+  "composer": "purcell",
+  "work": "chacony"
+ },
+ "toPiece": {
+  "composer": "britten",
+  "work": "sq2",
+  "movement": "III. Chacony"
+ },
+ "listenFor": "Purcell's Chacony repeats a short bass line again and again while the upper strings vary above it. Britten's finale, given Purcell's own spelling, is a long set of variations on a ground theme, its groups separated by solo cadenzas for cello, viola and first violin.",
+ "context": "Britten wrote the quartet for the 250th anniversary of Purcell's death, and the Zorian Quartet first played it at Wigmore Hall on 21 November 1945. The same year he and Peter Pears began a series of Purcell song realisations, and in 1946 he used a Purcell tune from Abdelazer for The Young Person's Guide to the Orchestra.",
+ "confidence": "documented",
+ "source": {
+  "note": "String Quartet No. 2 in C, Op. 36 (1945).",
+  "url": "https://en.wikipedia.org/wiki/String_Quartet_No._2_(Britten)"
+ }
+},
+
+{
+ "id": "purcell-britten-guide",
+ "from": "purcell",
+ "to": "britten",
+ "type": "modelled",
+ "year": 1946,
+ "idea": "A Purcell rondeau as the theme for a tour of the orchestra, ending in a fugue.",
+ "tags": [
+  "english-heritage",
+  "variation"
+ ],
+ "fromPiece": {
+  "composer": "purcell",
+  "work": "abdelazer"
+ },
+ "toPiece": {
+  "composer": "britten",
+  "work": "guide"
+ },
+ "listenFor": "Purcell's Rondeau from Abdelazer is a stately minor-key dance tune. Britten states it in full orchestra, then gives a variation to each section and instrument, and ends with a [[fugue]] that runs through them all before the brass bring back Purcell's tune on top.",
+ "context": "Written in 1946 for an educational film, Instruments of the Orchestra, with the subtitle Variations and Fugue on a Theme of Purcell.",
+ "confidence": "documented",
+ "source": {
+  "note": "The Young Person's Guide to the Orchestra, Op. 34 (1946).",
+  "url": "https://en.wikipedia.org/wiki/The_Young_Person%27s_Guide_to_the_Orchestra"
+ }
+},
+
+{
+ "id": "purcell-holst-fairyqueen",
+ "from": "purcell",
+ "to": "holst",
+ "type": "championed",
+ "year": 1911,
+ "idea": "A forgotten Purcell score brought back to life by Holst and his students.",
+ "tags": [
+  "english-heritage",
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "purcell",
+  "work": "fairy"
+ },
+ "listenFor": "Listen to The Fairy Queen's masques as the 1911 audience heard them after two centuries of silence: dances, songs and choruses in Purcell's freshest theatre style, from the drunken poet's scene to the Chinese garden.",
+ "context": "After sixteen weeks of rehearsal, Holst and his students at Morley College gave a concert performance at the Old Vic on 10 June 1911. Vaughan Williams called it the first in concert form since Purcell's time, though a selection had been heard in 1901.",
+ "confidence": "documented",
+ "source": {
+  "note": "Holst's Morley College performance of The Fairy Queen, Old Vic, 10 June 1911.",
+  "url": "https://www.semibrevity.com/2011/11/gustav-holsts-1911-revival-of-purcells-fairy-queen/"
+ }
+},
+
+{
+ "id": "ascarlatti-scarlatti-eagle",
+ "from": "ascarlatti",
+ "to": "scarlatti",
+ "type": "family",
+ "year": 1705,
+ "idea": "Domenico starts out in his father's world of Italian opera and church music before finding the keyboard.",
+ "tags": [
+  "italian-opera"
+ ],
+ "fromPiece": {
+  "composer": "ascarlatti",
+  "work": "omicidio"
+ },
+ "toPiece": {
+  "composer": "scarlatti",
+  "work": "tetide"
+ },
+ "listenFor": "Alessandro's oratorio Il primo omicidio is built from recitative and expressive [[arioso]] and arias in the Neapolitan manner. Domenico's opera Tetide in Sciro, written for Queen Maria Casimira of Poland in Rome, speaks the same language, with little yet of the wild keyboard writer he became in Spain.",
+ "context": "In 1705 Alessandro sent the 20-year-old Domenico to Venice with a letter to Prince Ferdinando de' Medici calling him “an eagle whose wings are grown”, who should not be held back. That Domenico first studied with his father is natural to assume but not documented.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Alessandro Scarlatti to Ferdinando de' Medici, 1705.",
+  "url": "https://en.wikipedia.org/wiki/Domenico_Scarlatti"
+ }
+},
+
+{
+ "id": "telemann-bach-concerto",
+ "from": "telemann",
+ "to": "bach",
+ "type": "studied",
+ "year": 1713,
+ "idea": "A Telemann violin concerto rewritten for solo keyboard in Bach's Weimar concerto studies.",
+ "tags": [
+  "keyboard-concerto",
+  "transcription"
+ ],
+ "fromPiece": {
+  "title": "Telemann: Violin Concerto in G minor, TWV 51:g1",
+  "year": 1712,
+  "external": true,
+  "q": "Telemann violin concerto G minor TWV 51:g1"
+ },
+ "toPiece": {
+  "composer": "bach",
+  "work": "bwv972",
+  "movement": "Concerto in G minor, BWV 985"
+ },
+ "listenFor": "Bach keeps Telemann's movements and the alternation of orchestra and soloist, but fills out the violin line and the string parts so that one keyboard player can play both, adding inner voices Telemann left to the band.",
+ "context": "BWV 985 belongs to the set of keyboard arrangements Bach made in Weimar around 1713–14, mostly after Vivaldi. Catalogues disagree on whether the model is TWV 51:g1 or TWV 51:g21. Telemann was a family friend and in 1714 stood godfather to C.P.E. Bach.",
+ "confidence": "documented",
+ "source": {
+  "note": "Keyboard concerto in G minor, BWV 985, after Telemann.",
+  "url": "https://en.wikipedia.org/wiki/Weimar_concerto_transcriptions_(Bach)"
+ }
+},
+
+{
+ "id": "telemann-handel-solomon",
+ "from": "telemann",
+ "to": "handel",
+ "type": "studied",
+ "year": 1749,
+ "idea": "Handel mines Telemann's printed music for ideas and rebuilds them in his English oratorios.",
+ "tags": [
+  "oratorio"
+ ],
+ "fromPiece": {
+  "title": "Telemann: Harmonischer Gottes-Dienst (cantata cycle)",
+  "year": 1726,
+  "external": true,
+  "q": "Telemann Harmonischer Gottes-Dienst"
+ },
+ "toPiece": {
+  "composer": "handel",
+  "work": "solomon"
+ },
+ "listenFor": "Telemann's cantatas for solo voice, obbligato instrument and continuo were sold across Germany. Handel took melodic openings from them and spun them out in his own broader way; listen to Solomon's airs as Telemann's ideas grown to the scale of an English oratorio.",
+ "context": "The two were lifelong friends from their student years in Halle and Leipzig; Handel sent Telemann rare plants from England in 1750. Scholars have traced borrowings from three Telemann collections, including the Harmonischer Gottes-Dienst and the Musique de table, and Telemann seems to have known and not minded.",
+ "confidence": "documented",
+ "source": {
+  "note": "Ellwood Derr and John H. Roberts on Handel's Telemann borrowings (1984); Telemann Briefwechsel.",
+  "url": "https://tempestadimare.org/the-sincerest-form-of-flatteryand-flowers-handel-telemann-and-a-lifelong-relationships/"
+ }
+},
+
+{
+ "id": "rameau-debussy-hommage",
+ "from": "rameau",
+ "to": "debussy",
+ "type": "championed",
+ "year": 1905,
+ "idea": "Rameau rediscovered as the model of a clear, French music free of German weight.",
+ "tags": [
+  "bach-revival",
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "rameau",
+  "work": "castor"
+ },
+ "toPiece": {
+  "composer": "debussy",
+  "work": "img1n2"
+ },
+ "listenFor": "Rameau's Castor et Pollux moves in grave, noble dances and laments. Debussy's Hommage à Rameau is a slow sarabande in that spirit, marked to be played in the style of a sarabande but without rigour, with modal harmonies that sound both ancient and new.",
+ "context": "Debussy heard Castor et Pollux at the Schola Cantorum in 1903 and praised Rameau in Gil Blas as the voice of a French tradition. In 1905 he edited Les fêtes de Polymnie for Durand's complete Rameau edition, begun in 1895 under Saint-Saëns, the same year Hommage à Rameau was published.",
+ "confidence": "documented",
+ "source": {
+  "note": "Images, Book I (Durand, 1905); Debussy's Rameau edition and 1903 Gil Blas article.",
+  "url": "https://en.wikipedia.org/wiki/Images_(Debussy)"
+ }
+},
+
+{
+ "id": "rameau-saintsaens-edition",
+ "from": "rameau",
+ "to": "saintsaens",
+ "type": "championed",
+ "year": 1895,
+ "idea": "Saint-Saëns leads the first complete edition of Rameau.",
+ "tags": [
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "rameau",
+  "work": "clavecin"
+ },
+ "listenFor": "Saint-Saëns edited the harpsichord pieces himself for the edition's first volume. Listen for what drew him: Rameau's clear dance forms, bold harmonies and pictorial titles, close to Saint-Saëns's own ideal of clarity and craft.",
+ "context": "Durand began Rameau's Œuvres complètes in 1895 with Saint-Saëns as general editor; d'Indy, Dukas and Debussy edited operas for it, and the edition was never finished.",
+ "confidence": "documented",
+ "source": {
+  "note": "Rameau, Œuvres complètes (Durand, 1895–1924), vol. 1: Pièces de clavecin, ed. Saint-Saëns.",
+  "url": "https://imslp.org/wiki/Pi%C3%A8ces_de_clavecin_attribu%C3%A9es_%C3%A0_Rameau_(Saint-Sa%C3%ABns,_Camille)"
+ }
+},
+
+{
+ "id": "gluck-mozart-idomeneo",
+ "from": "gluck",
+ "to": "mozart",
+ "type": "studied",
+ "year": 1781,
+ "idea": "Gluck's reformed opera, with chorus and orchestra carrying the drama, behind Mozart's Idomeneo.",
+ "tags": [
+  "opera-reform"
+ ],
+ "fromPiece": {
+  "composer": "gluck",
+  "work": "aulide"
+ },
+ "toPiece": {
+  "composer": "mozart",
+  "work": "k367",
+  "movement": "Chaconne"
+ },
+ "listenFor": "The Chaconne of Mozart's ballet music for Idomeneo opens with a quotation from Gluck's ballet music in Iphigénie en Aulide. In the opera itself, the sacrifice and oracle scenes follow Gluck: chorus and orchestra drive the action, and an unseen oracle speaks over solemn trombones.",
+ "context": "Mozart had seen the Gluck–Piccinni quarrel in Paris in 1778. In Vienna Gluck asked for a special performance of Die Entführung on 6 August 1782 and complimented Mozart, though no close friendship followed.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Idomeneo (1781), sacrifice and oracle scenes after Gluck; Die Entführung performed at Gluck's request, 1782.",
+  "url": "https://en.wikipedia.org/wiki/Idomeneo"
+ }
+},
+
+{
+ "id": "gluck-berlioz-orphee",
+ "from": "gluck",
+ "to": "berlioz",
+ "type": "championed",
+ "year": 1859,
+ "idea": "Berlioz, Gluck's most devoted heir, restores Orphée for the Paris stage.",
+ "tags": [
+  "opera-reform",
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "gluck",
+  "work": "orphee"
+ },
+ "toPiece": {
+  "composer": "berlioz",
+  "work": "orpheegluck"
+ },
+ "listenFor": "Berlioz combined Gluck's Vienna and Paris versions and gave Orpheus to a contralto, Pauline Viardot, whose cadenzas went into the score. Listen for Gluck's directness in the lament “J'ai perdu mon Eurydice”, a plain melody over a simple accompaniment.",
+ "context": "Berlioz worshipped Gluck from his student years. His version opened at the Théâtre-Lyrique on 18 November 1859 and was a triumph; he went on to prepare Alceste for the Opéra in 1861.",
+ "confidence": "documented",
+ "source": {
+  "note": "Gluck/Berlioz, Orphée (Théâtre-Lyrique, 1859); New Berlioz Edition vol. 22a.",
+  "url": "https://www.cambridge.org/core/journals/cambridge-opera-journal/article/classic-staging-pauline-viardot-and-the-1859-orphee-revival/EB3D4B14C13425F4C8A9C2132369B85B"
+ }
+},
+
+{
+ "id": "gluck-wagner-iphigenie",
+ "from": "gluck",
+ "to": "wagner",
+ "type": "championed",
+ "year": 1847,
+ "idea": "Wagner reworks Gluck's Iphigénie for Dresden, the reformer of one century adapting the reformer of the last.",
+ "tags": [
+  "opera-reform"
+ ],
+ "fromPiece": {
+  "composer": "gluck",
+  "work": "aulide"
+ },
+ "toPiece": {
+  "composer": "wagner",
+  "work": "wwv77"
+ },
+ "listenFor": "Wagner translated Gluck's opera into German, retouched the orchestration and rewrote the ending so that Iphigenia is sent to Tauris, linking it to Gluck's sequel. His concert ending for the overture, which lets it close instead of running into Act 1, is still played.",
+ "context": "Wagner, Kapellmeister at Dresden, conducted his version at the court theatre on 24 February 1847. It became the standard version in German-speaking theatres.",
+ "confidence": "documented",
+ "source": {
+  "note": "Iphigenia in Aulis, arr. Wagner, WWV 77 (Dresden, 1847).",
+  "url": "https://en.wikipedia.org/wiki/Iphig%C3%A9nie_en_Aulide"
+ }
+}
+]}

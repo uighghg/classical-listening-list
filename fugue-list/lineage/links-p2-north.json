@@ -1,0 +1,540 @@
+{"links": [
+{
+ "id": "dvorak-elgar-worcester",
+ "from": "dvorak",
+ "to": "elgar",
+ "type": "met",
+ "year": 1884,
+ "idea": "A young provincial violinist plays Dvořák under the composer and hears what a modern symphony orchestra can do.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "dvorak",
+  "work": "sym6"
+ },
+ "toPiece": {
+  "composer": "elgar",
+  "work": "serenade"
+ },
+ "listenFor": "Dvořák's Sixth is sunny, songful and brilliantly scored, its strings singing in warm, divided textures. Elgar's early Serenade for Strings has the same warm, lyrical string writing that he would develop into his own sound.",
+ "context": "Elgar played in the violins at the Worcester festival of 1884 when Dvořák conducted his Sixth Symphony and Stabat Mater, and recalled it as one of the great experiences of his life. He was then a self-taught local musician of 27, years from fame.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Elgar in the orchestra under Dvořák, Worcester, 1884.",
+  "url": "https://en.wikipedia.org/wiki/Edward_Elgar"
+ }
+},
+
+{
+ "id": "wagner-elgar-gerontius",
+ "from": "wagner",
+ "to": "elgar",
+ "type": "studied",
+ "year": 1900,
+ "idea": "Parsifal's leitmotifs and spiritual tone in an English Catholic oratorio.",
+ "tags": [
+  "music-drama",
+  "oratorio"
+ ],
+ "fromPiece": {
+  "composer": "wagner",
+  "work": "parsifal"
+ },
+ "toPiece": {
+  "composer": "elgar",
+  "work": "gerontius"
+ },
+ "listenFor": "Parsifal's Prelude unfolds its sacred motifs slowly over a hushed orchestra. Gerontius opens the same way, and its whole score is built from a network of [[leitmotif]]s, for judgement, fear, prayer and sleep, transformed as the soul journeys towards God.",
+ "context": "Elgar made pilgrimages to Bayreuth and studied Parsifal closely, motif by motif. The link between Parsifal and Gerontius (1900) has long been recognised, though most specific echoes are probably unconscious.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Wagner and The Dream of Gerontius; Meadows, Durham thesis (2008).",
+  "url": "https://www.lso.co.uk/five-reasons-to-love-elgars-the-dream-of-gerontius/"
+ }
+},
+
+{
+ "id": "elgar-rstrauss-gerontius",
+ "from": "elgar",
+ "to": "rstrauss",
+ "type": "championed",
+ "year": 1902,
+ "idea": "Germany's leading modernist toasts “the first English progressive musician” and opens Europe to Elgar.",
+ "tags": [
+  "oratorio"
+ ],
+ "fromPiece": {
+  "composer": "elgar",
+  "work": "gerontius"
+ },
+ "listenFor": "Listen to Gerontius as the Düsseldorf audience heard it in 1902, after its botched Birmingham premiere: a continuous, Wagnerian score, sung in German, that made German musicians take English music seriously.",
+ "context": "After the Düsseldorf performance at the Lower Rhine Festival in May 1902, Strauss raised his glass to “the success and welfare of the first English progressive musician, Meister Elgar”. Elgar, who considered Strauss the greatest genius of the age, was delighted, and the tribute drew English attention to him.",
+ "confidence": "documented",
+ "source": {
+  "note": "Strauss's toast, Düsseldorf, May 1902.",
+  "url": "https://en.wikipedia.org/wiki/The_Dream_of_Gerontius"
+ }
+},
+
+{
+ "id": "elgar-vaughanwilliams-enigma",
+ "from": "elgar",
+ "to": "vaughanwilliams",
+ "type": "met",
+ "year": 1899,
+ "idea": "Enigma shows a young English composer that a native symphonic voice is possible; Elgar is too busy to teach him.",
+ "tags": [
+  "english-heritage"
+ ],
+ "fromPiece": {
+  "composer": "elgar",
+  "work": "enigma"
+ },
+ "listenFor": "Listen to Enigma as Vaughan Williams first heard it shortly before 1900: an English composer writing orchestral music of European stature, with a theme transformed into fourteen portraits of friends.",
+ "context": "Vaughan Williams later recalled that hearing the Enigma Variations was his first encounter with Elgar's music, and that around 1900 he wrote asking Elgar for lessons; Lady Elgar replied that her husband was too busy. He went on to study with Max Bruch and, in 1908, with Ravel.",
+ "confidence": "documented",
+ "ideaStatus": "unproven",
+ "source": {
+  "note": "Vaughan Williams's Elgar centenary broadcast, “The Fifteenth Variation” (1957).",
+  "url": "https://vaughanwilliamsfoundation.org/letter/vwl3505"
+ }
+},
+
+{
+ "id": "elgar-walton-crown",
+ "from": "elgar",
+ "to": "walton",
+ "type": "modelled",
+ "year": 1937,
+ "idea": "A coronation march written to fill Elgar's shoes.",
+ "tags": [
+  "english-heritage"
+ ],
+ "fromPiece": {
+  "composer": "elgar",
+  "work": "pomp"
+ },
+ "toPiece": {
+  "composer": "walton",
+  "work": "crown"
+ },
+ "listenFor": "Pomp and Circumstance No. 1 sets a brisk, ceremonial march against a broad, noble trio tune that returns at the end in full splendour. Crown Imperial follows exactly that plan, so closely that some called it Pomp and Circumstance No. 6, but with Walton's spikier rhythms and harmony.",
+ "context": "With Elgar dead since 1934, the BBC wanted a coronation march in the manner of his Pomp and Circumstance marches and commissioned Walton. Written for Edward VIII's coronation, it was played at George VI's in May 1937 and again at Elizabeth II's in 1953.",
+ "confidence": "documented",
+ "source": {
+  "note": "Crown Imperial (1937).",
+  "url": "https://en.wikipedia.org/wiki/Crown_Imperial_(march)"
+ }
+},
+
+{
+ "id": "ravel-vaughanwilliams-paris",
+ "from": "ravel",
+ "to": "vaughanwilliams",
+ "type": "taught",
+ "year": 1908,
+ "idea": "A little French polish: Ravel teaches the 35-year-old Englishman to orchestrate with colour rather than weight.",
+ "tags": [
+  "orchestration",
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "ravel",
+  "work": "valses"
+ },
+ "toPiece": {
+  "composer": "vaughanwilliams",
+  "work": "tallis"
+ },
+ "listenFor": "Ravel's orchestra is light and exact, each colour placed with care. In the Tallis Fantasia, written two years after his Paris lessons, Vaughan Williams thinks in spaced, transparent layers of string sound rather than the thick doubled textures of his earlier training.",
+ "context": "Feeling “lumpy and stodgy” after his German-style training with Stanford and Parry, Vaughan Williams spent several months of 1908 in Paris studying orchestration with Ravel, three years his junior. He resisted Ravel's exercises at first, but credited the lessons, and the two became friends.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Vaughan Williams's lessons with Ravel, Paris, 1908.",
+  "url": "https://www.rcm.ac.uk/upbeat/articles/vaughanwilliamsanotherperspective.aspx"
+ }
+},
+
+{
+ "id": "holst-vaughanwilliams-critics",
+ "from": "holst",
+ "to": "vaughanwilliams",
+ "type": "circle",
+ "year": 1895,
+ "idea": "Two lifelong friends play each other every new sketch and are each other's chief critics, and borrow from each other.",
+ "tags": [
+  "english-heritage"
+ ],
+ "fromPiece": {
+  "composer": "holst",
+  "work": "stpaul"
+ },
+ "toPiece": {
+  "composer": "vaughanwilliams",
+  "work": "london"
+ },
+ "listenFor": "Holst's St Paul's Suite and Vaughan Williams's London Symphony both mix English tunes into their own modern style, Holst ending with a jig that combines with Greensleeves, Vaughan Williams evoking street cries and Westminster chimes.",
+ "context": "They met as students at the Royal College of Music in the 1890s and until Holst's death in 1934 played each other sketches of every new work. Vaughan Williams wrote in 1954 that Holst used to say he cribbed from him, and that he was not ashamed but proud of it.",
+ "confidence": "documented",
+ "source": {
+  "note": "Holst and Vaughan Williams's friendship and mutual criticism.",
+  "url": "https://en.wikipedia.org/wiki/Ralph_Vaughan_Williams"
+ }
+},
+
+{
+ "id": "schoenberg-holst-planets",
+ "from": "schoenberg",
+ "to": "holst",
+ "type": "studied",
+ "year": 1914,
+ "idea": "Schoenberg's Five Orchestral Pieces as a spur to a suite for very large orchestra.",
+ "tags": [
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "schoenberg",
+  "work": "op16"
+ },
+ "toPiece": {
+  "composer": "holst",
+  "work": "planets"
+ },
+ "listenFor": "Schoenberg's Five Pieces are short character studies for a huge orchestra, each with its own colour. The Planets is also a set of orchestral character pieces, seven of them, for an enormous orchestra, with Mars's relentless five-beat ostinato and Neptune's fading women's choir.",
+ "context": "Schoenberg's pieces had their premiere in London in 1912, and Holst obtained the score, the only Schoenberg score he ever owned. Holst's biographers think it likely they inspired him; his working title was Seven Pieces for Large Orchestra.",
+ "confidence": "accepted",
+ "source": {
+  "note": "The Planets (1914–16) and Schoenberg's Five Pieces for Orchestra.",
+  "url": "https://en.wikipedia.org/wiki/Five_Pieces_for_Orchestra"
+ }
+},
+
+{
+ "id": "britten-shostakovich-fourteenth",
+ "from": "britten",
+ "to": "shostakovich",
+ "type": "circle",
+ "year": 1969,
+ "idea": "Kindred spirits across the Iron Curtain exchange dedications; a song-symphony about death goes to Britten.",
+ "tags": [
+  "art-song"
+ ],
+ "fromPiece": {
+  "composer": "britten",
+  "work": "warrequiem"
+ },
+ "toPiece": {
+  "composer": "shostakovich",
+  "work": "sym14"
+ },
+ "listenFor": "Britten's War Requiem sets poems by Wilfred Owen beside the Latin Mass for the dead. Shostakovich's Fourteenth, dedicated to Britten, is a symphony of eleven poems about death, by Lorca, Apollinaire, Küchelbecker and Rilke, sung by soprano and bass with strings and percussion.",
+ "context": "The two met in 1960 and became close friends. Britten dedicated his church parable The Prodigal Son (1968) to Shostakovich, who dedicated the Fourteenth (1969) to Britten; Britten conducted its first performance outside Russia at Aldeburgh on 14 June 1970.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Symphony No. 14, Op. 135 (1969), dedicated to Britten.",
+  "url": "https://en.wikipedia.org/wiki/Symphony_No._14_(Shostakovich)"
+ }
+},
+
+{
+ "id": "hindemith-walton-viola",
+ "from": "hindemith",
+ "to": "walton",
+ "type": "circle",
+ "year": 1929,
+ "idea": "The violist-composer premieres Walton's concerto when the English soloist refuses it, and becomes a friend for life.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "fromPiece": {
+  "composer": "hindemith",
+  "work": "km5"
+ },
+ "toPiece": {
+  "composer": "walton",
+  "work": "viola"
+ },
+ "listenFor": "Hindemith's viola Kammermusik is brisk and contrapuntal, Baroque energy in modern harmony. Walton's Viola Concerto is more lyrical and bittersweet, but its fast middle movement and its counterpoint show what the two men shared.",
+ "context": "Lionel Tertis rejected the concerto as too modern in 1929, and Hindemith gave the premiere at a Prom on 3 October, with Walton conducting; Tertis soon took it up himself. In 1962 Walton wrote Variations on a Theme by Hindemith, dedicated to Paul and Gertrud Hindemith.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Walton's Viola Concerto, premiered by Hindemith, 3 October 1929.",
+  "url": "https://en.wikipedia.org/wiki/Viola_Concerto_(Walton)"
+ }
+},
+
+{
+ "id": "schumann-grieg-concerto",
+ "from": "schumann",
+ "to": "grieg",
+ "type": "modelled",
+ "year": 1868,
+ "idea": "Schumann's A minor concerto, heard as a student in Leipzig, as the model for Grieg's.",
+ "tags": [
+  "keyboard-concerto"
+ ],
+ "fromPiece": {
+  "composer": "schumann",
+  "work": "pc"
+ },
+ "toPiece": {
+  "composer": "grieg",
+  "work": "pc"
+ },
+ "listenFor": "Schumann's concerto opens with an orchestral chord and a cascade of falling piano chords, then a gentle oboe theme. Grieg's, in the same key, opens almost the same way, a timpani roll and a plunging piano cascade, before the woodwinds bring a quiet theme; he takes the gesture further and makes it his own.",
+ "context": "As a student at the Leipzig Conservatory from 1858, Grieg heard Clara Schumann play her husband's concerto at the Gewandhaus. He wrote his own in 1868, aged 24; it was first performed in Copenhagen in 1869.",
+ "confidence": "documented",
+ "source": {
+  "note": "Grieg Piano Concerto in A minor, Op. 16 (1868).",
+  "url": "https://en.wikipedia.org/wiki/Piano_Concerto_(Grieg)"
+ }
+},
+
+{
+ "id": "liszt-grieg-rome",
+ "from": "liszt",
+ "to": "grieg",
+ "type": "met",
+ "year": 1870,
+ "idea": "Liszt sight-reads Grieg's concerto in Rome and tells him to keep on.",
+ "tags": [
+  "keyboard-concerto"
+ ],
+ "toPiece": {
+  "composer": "grieg",
+  "work": "pc"
+ },
+ "listenFor": "The concerto's finale is a Norwegian halling dance; its lyrical second theme, first played by the flute, returns at the end transformed into a broad, triumphant major-key apotheosis. Liszt played the whole score, orchestra and piano together, at sight from the manuscript.",
+ "context": "In Rome in February 1870 Liszt played through Grieg's violin sonata and then the whole concerto from the manuscript, solo and orchestral parts at once, with growing enthusiasm. Grieg described the scene in a letter home of 17 February 1870, quoting Liszt: “Keep on, I tell you.”",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Grieg's letter from Rome, 17 February 1870.",
+  "url": "https://wpr.org/culture/grieg-plays-liszt"
+ }
+},
+
+{
+ "id": "grieg-delius-leipzig",
+ "from": "grieg",
+ "to": "delius",
+ "type": "circle",
+ "year": 1888,
+ "idea": "Grieg befriends the young Delius, persuades his father to let him compose, and gives him Norway.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "grieg",
+  "work": "peergynt"
+ },
+ "toPiece": {
+  "composer": "delius",
+  "work": "cuckoo"
+ },
+ "listenFor": "Grieg's Morning Mood paints a Norwegian dawn with a simple pastoral tune passed between flute and oboe. Delius's On Hearing the First Cuckoo in Spring is built on a Norwegian folk tune Grieg had arranged, In Ola Valley, and floats it in the same soft, nature-painting orchestra.",
+ "context": "Delius met Grieg in Leipzig in 1887, introduced by Christian Sinding. At a dinner in London in April 1888 Grieg persuaded Delius's father that his son's future lay in music. Delius loved Norway, and Grieg and Sinding became his warm supporters.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Grieg and Delius (Leipzig, 1887; London, 1888).",
+  "url": "https://en.wikipedia.org/wiki/Frederick_Delius"
+ }
+},
+
+{
+ "id": "grieg-grainger-troldhaugen",
+ "from": "grieg",
+ "to": "grainger",
+ "type": "met",
+ "year": 1907,
+ "idea": "Grieg's last guest at Troldhaugen becomes the greatest interpreter of his piano music.",
+ "tags": [
+  "national-voice",
+  "keyboard-concerto"
+ ],
+ "fromPiece": {
+  "composer": "grieg",
+  "work": "pc"
+ },
+ "toPiece": {
+  "composer": "grainger",
+  "work": "posy"
+ },
+ "listenFor": "Grieg's concerto treats Norwegian dance rhythms and modal touches with Romantic grandeur. Grainger, who studied it with Grieg, brought the same respect for the character of folk tunes to his own settings, such as the Lincolnshire Posy, each a portrait of the singer it came from.",
+ "context": "Grieg invited Grainger to Troldhaugen in the summer of 1907 after hearing his folksong settings; they prepared the concerto together for that year's Leeds Festival, with Grieg to conduct. Grieg died weeks later, and Grainger became known as the greatest living exponent of his piano music.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Grainger at Troldhaugen, 1907.",
+  "url": "https://adb.anu.edu.au/biography/grainger-george-percy-6448"
+ }
+},
+
+{
+ "id": "delius-grainger-friends",
+ "from": "delius",
+ "to": "grainger",
+ "type": "circle",
+ "year": 1907,
+ "idea": "A close friendship and mutual advocacy between two outsiders of English music.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "delius",
+  "work": "brigg"
+ },
+ "toPiece": {
+  "composer": "grainger",
+  "work": "posy"
+ },
+ "listenFor": "Delius's Brigg Fair is a set of orchestral variations on a Lincolnshire folk song that Grainger had collected and set for chorus, and Delius dedicated it to him. The Lincolnshire Posy draws on the same county's singers, in Grainger's brighter, rhythmically unpredictable band writing.",
+ "context": "Delius and Grainger met in London in April 1907, probably at John Singer Sargent's house, and began a close friendship and professional association. Grainger likely introduced Delius to the tune of Brigg Fair.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Delius and Grainger, from 1907; Brigg Fair (1907).",
+  "url": "https://adb.anu.edu.au/biography/grainger-george-percy-6448"
+ }
+},
+
+{
+ "id": "busoni-sibelius-helsinki",
+ "from": "busoni",
+ "to": "sibelius",
+ "type": "circle",
+ "year": 1888,
+ "idea": "The Italian virtuoso teaching in Helsinki befriends the young Sibelius and champions his music for decades.",
+ "tags": [
+  "symphony"
+ ],
+ "toPiece": {
+  "composer": "sibelius",
+  "work": "ensaga"
+ },
+ "listenFor": "En saga, begun soon after their Helsinki years, is already wholly Sibelius's own: a long, brooding tone poem built from short motifs over pedal notes. Busoni encouraged this Finnish voice rather than shaping it.",
+ "context": "Busoni came to teach piano at the Helsinki Music Institute in September 1888, where Sibelius was a student, and the two struck up a friendship that lasted until Busoni's death in 1924. Busoni championed Sibelius's works well into the 20th century.",
+ "confidence": "documented",
+ "ideaStatus": "unproven",
+ "source": {
+  "note": "Tammaro, “Sibelius and Busoni: a complementary friendship”.",
+  "url": "https://en.wikipedia.org/wiki/Ferruccio_Busoni"
+ }
+},
+
+{
+ "id": "bruckner-sibelius-vienna",
+ "from": "bruckner",
+ "to": "sibelius",
+ "type": "met",
+ "year": 1890,
+ "idea": "In Vienna Sibelius hears Bruckner's Third and calls him the greatest living composer.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "bruckner",
+  "work": "sym3"
+ },
+ "toPiece": {
+  "composer": "sibelius",
+  "work": "kullervo"
+ },
+ "listenFor": "Bruckner's Third builds huge spans from slow-moving harmony, brass chorales and long crescendos. Kullervo, the big choral symphony Sibelius wrote just after his Vienna year, also moves in vast, slow-breathing blocks with long pedal notes and climaxes built over many minutes.",
+ "context": "Studying in Vienna in 1890–91, Sibelius heard the new version of Bruckner's Third, conducted by Hans Richter on 21 December 1890, and wrote to his fiancée Aino that Bruckner was the greatest living composer. No source ties a specific work of his to Bruckner.",
+ "confidence": "documented",
+ "ideaStatus": "unproven",
+ "source": {
+  "note": "Sibelius in Vienna, 1890–91; letter to Aino Järnefelt.",
+  "url": "https://sibelius.klubi.fi/english/elamankaari/sib_opinnot_wien.htm"
+ }
+},
+
+{
+ "id": "mahler-sibelius-1907",
+ "from": "mahler",
+ "to": "sibelius",
+ "type": "met",
+ "year": 1907,
+ "idea": "Two opposite ideas of the symphony: Mahler's “like the world” against Sibelius's “profound logic”.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "mahler",
+  "work": "sym8"
+ },
+ "toPiece": {
+  "composer": "sibelius",
+  "work": "sym4"
+ },
+ "listenFor": "Mahler had just finished his Eighth, for huge orchestra, choirs and soloists, embracing everything. Sibelius's next symphony, the Fourth, is its opposite: compressed, austere, almost every idea growing from the tritone of its first bars.",
+ "context": "The two met in Helsinki in late 1907. Sibelius later recalled praising the symphony's severity of style and the profound logic connecting its motifs, and Mahler replying that a symphony must be like the world and embrace everything. The account comes from Sibelius alone, years later.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Vignal, “Sibelius and Mahler”.",
+  "url": "https://sibeliusone.com/wp-content/uploads/2018/11/Vignal_Sibelius-and-Mahler.pdf"
+ }
+},
+
+{
+ "id": "sibelius-vaughanwilliams-fifth",
+ "from": "sibelius",
+ "to": "vaughanwilliams",
+ "type": "modelled",
+ "year": 1943,
+ "idea": "Vaughan Williams dedicates his Fifth “with the sincerest flattery” to Sibelius, whose example he found worthy of imitation.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "sibelius",
+  "work": "sym5"
+ },
+ "toPiece": {
+  "composer": "vaughanwilliams",
+  "work": "sym5"
+ },
+ "listenFor": "Sibelius's Fifth grows organically from small cells and ends in a hymn-like swinging theme for the horns. Vaughan Williams's Fifth is also built from slowly evolving ideas and rising modal themes, ending in a serene, hymn-like coda.",
+ "context": "The manuscript reads “Dedicated without permission and with the sincerest flattery to Jean Sibelius, whose great example is worthy of all imitation.” Adrian Boult secured Sibelius's consent through Kurt Atterberg in neutral Sweden; Sibelius replied that the dedication made him proud and grateful.",
+ "confidence": "documented",
+ "source": {
+  "note": "Symphony No. 5 in D (1938–43), dedicated to Sibelius.",
+  "url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Vaughan_Williams)"
+ }
+},
+
+{
+ "id": "mozart-nielsen-maskarade",
+ "from": "mozart",
+ "to": "nielsen",
+ "type": "modelled",
+ "year": 1906,
+ "idea": "Nielsen's admiration for Mozart above all past masters, and a Danish comic opera in the spirit of Figaro.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "fromPiece": {
+  "composer": "mozart",
+  "work": "figaro"
+ },
+ "toPiece": {
+  "composer": "nielsen",
+  "work": "maskarade"
+ },
+ "listenFor": "Figaro's overture plunges straight into the opera's bustle and intrigue. Maskarade's overture does the same, with instant energy and witty woodwind lines, and the opera's hero is a clever servant, Henrik, in the Figaro mould.",
+ "context": "Nielsen admired Mozart above all past composers and wrote an essay on him for the 150th anniversary of his birth in 1906, the year Maskarade, after Holberg's comedy, opened at the Royal Danish Theatre. The Figaro comparison is a critical one, not Nielsen's own.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Maskarade (1906) and Nielsen's 1906 Mozart essay.",
+  "url": "https://en.wikipedia.org/wiki/Maskarade"
+ }
+}
+]}

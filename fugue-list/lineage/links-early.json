@@ -1,0 +1,308 @@
+{
+"links": [
+{
+"id": "palestrina-bach-sinenomine",
+"from": "palestrina",
+"to": "bach",
+"type": "studied",
+"year": 1742,
+"idea": "The [[stile antico]] as a living resource: Bach arranged a Palestrina Mass for performance and wrote old-style movements of his own.",
+"tags": [
+"stile-antico"
+],
+"fromPiece": {
+"title": "Palestrina: Missa sine nomine (six voices)",
+"year": 1590,
+"external": true,
+"q": "Palestrina Missa sine nomine a 6"
+},
+"toPiece": {
+"composer": "bach",
+"work": "bminor",
+"movement": "Credo in unum Deum"
+},
+"listenFor": "In his arrangement of Palestrina's six-voice Mass Bach doubles the voices with two cornetts and four trombones and adds a continuo bass, so the old polyphony gains a harmonic floor. The Credo of the B minor Mass works the other way round: a fugue on the plainchant Credo melody, in long notes, over a steadily walking bass.",
+"context": "Bach's performing parts for the Kyrie and Gloria of Palestrina's Missa sine nomine survive from his last decade (c. 1742–45). Christoph Wolff traced the old-style movements of Bach's late church music to this study.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Bach's arrangement (Carus edition; Fellerer, Bach-Jahrbuch 1927); Christoph Wolff, Der Stile antico in der Musik J.S. Bachs (1968).",
+"url": "https://bach-cantatas.com/Other/Palestrina-Missa-sine-nomine.htm"
+}
+},
+{
+"id": "sweelinck-scheidemann",
+"from": "sweelinck",
+"to": "scheidemann",
+"type": "taught",
+"year": 1611,
+"idea": "The Amsterdam keyboard fantasia and chorale variation, carried to Hamburg.",
+"tags": [
+"chorale-fantasia"
+],
+"fromPiece": {
+"composer": "sweelinck",
+"work": "chromatica"
+},
+"listenFor": "Sweelinck's Fantasia chromatica builds a long piece from one descending chromatic subject, adding faster counter-subjects and then augmenting the theme: the long-breathed, sectional fantasia that his German pupils took home.",
+"context": "Heinrich Scheidemann studied with Sweelinck in Amsterdam from about 1611 to 1614; Sweelinck wrote a canon for him when he left. Scheidemann became organist of St Katharinen in Hamburg.",
+"confidence": "documented",
+"source": {
+"note": "Heinrich Scheidemann (biography).",
+"url": "https://en.wikipedia.org/wiki/Heinrich_Scheidemann"
+}
+},
+{
+"id": "scheidemann-reincken",
+"from": "scheidemann",
+"to": "reincken",
+"type": "taught",
+"year": 1654,
+"idea": "The Hamburg [[chorale fantasia]], passed from teacher to successor.",
+"tags": [
+"chorale-fantasia"
+],
+"listenFor": "",
+"context": "Reincken studied with Scheidemann at St Katharinen from 1654 and later succeeded him there. Reincken's huge “An Wasserflüssen Babylon” follows Sweelinck's scheme for a fantasia and shares many traits with Scheidemann's fantasias. Older claims that Reincken studied with Sweelinck himself are an error.",
+"confidence": "documented",
+"source": {
+"note": "Johann Adam Reincken (Deutsche Biographie).",
+"url": "https://www.deutsche-biographie.de/sfz76018.html"
+}
+},
+{
+"id": "reincken-bach-hamburg",
+"from": "reincken",
+"to": "bach",
+"type": "met",
+"year": 1720,
+"idea": "The North German [[chorale fantasia]], copied as a teenager and improvised for its master.",
+"tags": [
+"chorale-fantasia"
+],
+"toPiece": {
+"composer": "bach",
+"work": "leipzig",
+"movement": "“An Wasserflüssen Babylon”, BWV 653"
+},
+"listenFor": "Reincken's fantasia takes the hymn tune phrase by phrase, with echoes between keyboards and richly ornamented solo lines. Bach's later setting of the same tune is quieter and more concentrated: the melody sings ornamented in the tenor while the other voices weave imitative counterpoint from its phrases.",
+"context": "Around 1700, aged about fifteen, Bach copied Reincken's “An Wasserflüssen Babylon” in tablature at Georg Böhm's house in Lüneburg (found in 2006). In 1720 he improvised on the same chorale for nearly half an hour at St Katharinen in Hamburg with the old Reincken listening; according to the 1754 obituary Reincken said he had thought this art was dead but saw it lived on in Bach.",
+"confidence": "documented",
+"source": {
+"note": "Bach's Nekrolog (1754); Weimar organ tablature, ed. Maul and Wollny (2007).",
+"url": "https://en.wikipedia.org/wiki/An_Wasserfl%C3%BCssen_Babylon_(Reincken)"
+}
+},
+{
+"id": "frescobaldi-froberger-rome",
+"from": "frescobaldi",
+"to": "froberger",
+"type": "taught",
+"year": 1637,
+"idea": "The free Italian [[toccata]], played with flexible tempo and expressive pauses, carried north of the Alps.",
+"tags": [
+"stylus-fantasticus"
+],
+"fromPiece": {
+"composer": "frescobaldi",
+"work": "toccate"
+},
+"toPiece": {
+"composer": "froberger",
+"work": "lamentation"
+},
+"listenFor": "Frescobaldi's preface to the 1615 toccatas tells players not to keep a strict beat but to slow and speed up with the feeling, as in madrigals. Froberger's Lamentation for Emperor Ferdinand III is played in that free manner: halting chords, sudden flourishes and pauses, ending on a rising scale that pictures the soul's ascent.",
+"context": "The Viennese court sent Froberger to Rome in 1637 to study with Frescobaldi; he stayed until 1641. Archival work by Claudio Annibaldi shows the permission but not the lessons themselves, so the teaching is the accepted view rather than a document.",
+"confidence": "accepted",
+"source": {
+"note": "Johann Jakob Froberger (biography, citing Annibaldi).",
+"url": "https://en.wikipedia.org/wiki/Johann_Jakob_Froberger"
+}
+},
+{
+"id": "froberger-bach-suite",
+"from": "froberger",
+"to": "bach",
+"type": "studied",
+"year": 1700,
+"idea": "The German [[keyboard suite]] of allemande, courante, sarabande and gigue, and the free, expressive tombeau.",
+"tags": [
+"keyboard-suite",
+"stylus-fantasticus"
+],
+"fromPiece": {
+"composer": "froberger",
+"work": "tombeau"
+},
+"toPiece": {
+"composer": "bach",
+"work": "english",
+"movement": "Suite No. 2 in A minor"
+},
+"listenFor": "Froberger's Tombeau for Blancheroche is an allemande slowed to a lament, marked to be played slowly and freely, with a falling scale for the lutenist's fatal fall downstairs. Bach's English Suites keep Froberger's dance sequence (allemande, courante, sarabande, gigue) but put a large Italian-style prelude in front, and his sarabandes keep the same grave, ornamented style.",
+"context": "The 1754 obituary tells how the boy Bach secretly copied, by moonlight, his elder brother's locked-away book of pieces by Froberger, Kerll and Pachelbel. C.P.E. Bach later listed Froberger first among the masters his father “loved and studied”.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Bach's Nekrolog (1754); C.P.E. Bach to Forkel, 13 January 1775.",
+"url": "https://en.wikipedia.org/wiki/Bach%27s_Nekrolog"
+}
+},
+{
+"id": "pachelbel-jchristophbach",
+"from": "pachelbel",
+"to": "jchristophbach",
+"type": "taught",
+"year": 1686,
+"idea": "The Central German organ style: chorale preludes and fugues in Pachelbel's clear, singable manner.",
+"tags": [
+"chorale"
+],
+"fromPiece": {
+"composer": "pachelbel",
+"work": "magnificat"
+},
+"listenFor": "Pachelbel's Magnificat fugues are short, cheerful fughettas written for Vespers: a clear subject, regular entries, no fuss. This is the craft he taught in Erfurt.",
+"context": "Johann Christoph Bach, Sebastian's eldest brother, studied with Pachelbel in Erfurt in the late 1680s. Pachelbel was a friend of the Bach family in Eisenach.",
+"confidence": "documented",
+"source": {
+"note": "Johann Christoph Bach (organist at Ohrdruf).",
+"url": "https://en.wikipedia.org/wiki/Johann_Christoph_Bach_(organist_at_Ohrdruf)"
+}
+},
+{
+"id": "jchristophbach-bach-ohrdruf",
+"from": "jchristophbach",
+"to": "bach",
+"type": "taught",
+"year": 1695,
+"idea": "Sebastian's first keyboard lessons, in Pachelbel's tradition.",
+"tags": [
+"chorale"
+],
+"toPiece": {
+"composer": "bach",
+"work": "orgelbuchlein"
+},
+"listenFor": "The Orgelbüchlein's short chorale preludes put the hymn tune plainly in the top voice, as in the Central German tradition, but surround it with one tight motif that paints the words.",
+"context": "After his parents died in 1695 the ten-year-old Sebastian lived with his brother in Ohrdruf and was taught by him until 1700. Johann Christoph later compiled the Möller Manuscript and the Andreas Bach Book, the main sources of Sebastian's early keyboard music.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Bach's Nekrolog (1754); Johann Christoph Bach (organist at Ohrdruf).",
+"url": "https://bach-cantatas.com/Lib/Bach-Johann-Christoph%5B22%5D.htm"
+}
+},
+{
+"id": "corelli-handel-rome",
+"from": "corelli",
+"to": "handel",
+"type": "met",
+"year": 1708,
+"idea": "The Roman [[concerto grosso]]: a small solo group against the full strings.",
+"tags": [
+"concerto-grosso"
+],
+"fromPiece": {
+"composer": "corelli",
+"work": "op6",
+"movement": "No. 8 in G minor (“Christmas”)"
+},
+"toPiece": {
+"composer": "handel",
+"work": "op6"
+},
+"listenFor": "Corelli's concertos alternate a trio of two violins and cello (the concertino) with the full band in short, sharply contrasted sections. Handel's twelve Grand Concertos keep Corelli's scoring and number, but mix in fugues, French overtures, dances and long, songful slow movements.",
+"context": "In Rome, Corelli led the large orchestra at the premiere of Handel's oratorio La resurrezione at Easter 1708. Thirty years later in London Handel published his own twelve concerti grossi as Op. 6, the same opus number as Corelli's famous set.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "La resurrezione (premiere, 1708); Handel's Concerti grossi Op. 6 (1739).",
+"url": "https://en.wikipedia.org/wiki/La_resurrezione"
+}
+},
+{
+"id": "corelli-bach-bwv579",
+"from": "corelli",
+"to": "bach",
+"type": "studied",
+"year": 1709,
+"idea": "An Italian trio-sonata theme worked up into a full German organ fugue.",
+"tags": [
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "corelli",
+"work": "op3n4"
+},
+"toPiece": {
+"title": "Bach: Fugue in B minor on a theme by Corelli, BWV 579",
+"year": 1709,
+"external": true,
+"q": "Bach Fugue B minor Corelli BWV 579 organ"
+},
+"listenFor": "In Corelli's sonata the two violins and the bass trade the theme in a brief imitative passage, not a real fugue. Bach takes the subject and builds a four-voice organ fugue several times as long, adding the pedal and new episodes.",
+"context": "Bach's fugue on Corelli's Op. 3 No. 4 dates from before about 1710, in his Weimar years.",
+"confidence": "documented",
+"source": {
+"note": "Bach Vereniging, BWV 579; Bach-Jahrbuch article on Bach's Corelli fugue.",
+"url": "https://bachvereniging.nl/en/bwv/bwv-579"
+}
+},
+{
+"id": "corelli-vivaldi-folia",
+"from": "corelli",
+"to": "vivaldi",
+"type": "modelled",
+"year": 1705,
+"idea": "The [[La Folia]] variations as a closing showpiece: Vivaldi's first opus answers Corelli's most famous sonata.",
+"tags": [
+"ostinato",
+"trio-sonata"
+],
+"fromPiece": {
+"composer": "corelli",
+"work": "op5n12"
+},
+"toPiece": {
+"composer": "vivaldi",
+"work": "folia"
+},
+"listenFor": "Both pieces run variations over the Folia, a slow sixteen-bar chord pattern in D minor. Corelli writes 23 for solo violin and continuo; Vivaldi, five years later, gives his to two violins in a trio sonata, so the variations can trade lines and race against each other.",
+"context": "Corelli's Op. 5 (1700) ended with the Folia variations. Vivaldi's Op. 1, twelve trio sonatas published in 1705, ended the same way, whether as tribute or as a claim to be Corelli's equal.",
+"confidence": "accepted",
+"source": {
+"note": "Corelli, Op. 5 (1700); Vivaldi, Twelve Trio Sonatas Op. 1 (1705).",
+"url": "https://en.wikipedia.org/wiki/Twelve_Trio_Sonatas,_Op._1_(Vivaldi)"
+}
+},
+{
+"id": "corelli-couperin-apotheose",
+"from": "corelli",
+"to": "couperin",
+"type": "modelled",
+"year": 1724,
+"idea": "Les goûts réunis: the Italian trio sonata brought into French music, with Corelli as its hero.",
+"tags": [
+"trio-sonata"
+],
+"fromPiece": {
+"composer": "corelli",
+"work": "op3n4"
+},
+"toPiece": {
+"title": "Couperin: Le Parnasse, ou L'Apothéose de Corelli",
+"year": 1724,
+"external": true,
+"q": "Couperin Apothéose de Corelli"
+},
+"listenFor": "Couperin's seven movements tell a story with captions: Corelli asks the Muses to admit him to Parnassus, drinks from the spring, falls asleep, and gives thanks. The music is in Corelli's own trio-sonata texture, two violins over a walking bass, with French ornaments.",
+"context": "The piece closes Les Goûts-réunis (1724), Couperin's collection uniting French and Italian taste. In it he declared that Italian music had seniority over French in this genre.",
+"confidence": "documented",
+"source": {
+"note": "Couperin, Les Goûts-réunis (Paris, 1724).",
+"url": "https://imslp.org/wiki/L'apoth%C3%A9ose_de_Corelli_(Couperin,_Fran%C3%A7ois)"
+}
+}
+]
+}

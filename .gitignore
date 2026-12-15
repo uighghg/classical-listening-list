@@ -1,0 +1,14 @@
+# Not part of the source
+.DS_Store
+.claude/
+AGENTS.md
+fugue-list-backup-before-skill.zip
+listening-list.skill
+
+# Built from the source by `node build.mjs` and `node tools/preview.mjs`
+fugue-list/classical-listening-list.html
+fugue-list/classical-listening-list-friends.html
+fugue-list/preview/
+
+# The old trial page, replaced by the live page
+fugue-list/trial/

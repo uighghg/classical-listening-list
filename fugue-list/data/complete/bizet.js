@@ -1,0 +1,130 @@
+// Georges Bizet: works list. Source: https://en.wikipedia.org/wiki/List_of_compositions_by_Georges_Bizet
+// Format: COMPLETE(composerId, [[heading, defaultForm, defaultTags, [[id, title, catalogue, year, form?, tags?], …]], …])
+// An entry whose id matches a curated work (e.g. "carmen") files that work under the heading instead of adding a row.
+// Entry tags add to the group's tags; "-tag" removes one.
+// Only Patrie (Op. 19) and Jeux d'enfants (Op. 22) carry catalogue numbers. Opera years are composition years.
+// Unfinished operas and the eleven songs from unidentified unfinished stage works are listed as the source gives them.
+COMPLETE("bizet", [
+  ["Operas", "opera", "opera", [
+    ["maison", "La maison du docteur", "", "1852 or 1855"],
+    ["miracle", "Le docteur Miracle", "", "1856"],
+    ["procopio", "Don Procopio", "", "1858–59"],
+    ["pretresse", "La prêtresse", "", "c. 1861"],
+    ["guzla", "La guzla de l'émir", "", "c. 1862"],
+    ["ivan", "Ivan IV", "", "c. 1862–65"],
+    ["pecheurs", "Les pêcheurs de perles (The Pearl Fishers)", "", "1863"],
+    ["perth", "La jolie fille de Perth (The Fair Maid of Perth)", "", "1866"],
+    ["marlbrough", "Marlbrough s'en va-t-en guerre (Act 1, lost)", "", "1867"],
+    ["thule", "La coupe du roi de Thulé (fragments)", "", "1868–69"],
+    ["clarisse", "Clarisse Harlowe (unfinished)", "", "1870–71"],
+    ["griselidis", "Grisélidis (unfinished)", "", "1870–71"],
+    ["djamileh", "Djamileh", "", "1871"],
+    ["rodrigue", "Don Rodrigue (unfinished draft)", "", "1872"],
+    ["carmen", "Carmen", "", "1873–74"],
+    ["noe", "Noé (Halévy's opera, completed by Bizet)", "", "c. 1865"]
+  ]],
+  ["Orchestral works", "orch", "", [
+    ["symphony", "Symphony in C major", "", "1855"],
+    ["ouverture", "Overture in A minor/A major (“Première ouverture”)", "", "1855"],
+    ["roma", "Roma, fantaisie symphonique in C major (“Souvenirs de Rome”)", "", "1868", "", "programme"],
+    ["patrie", "Patrie, ouverture dramatique", "Op. 19", "1873"],
+    ["petitesuite", "Petite suite (five pieces from “Jeux d'enfants”, orchestrated)", "", "1872"],
+    ["scenes", "Scènes bohémiennes (suite from “La jolie fille de Perth”)", "", "1874", "", "opera"],
+    ["arlesienne", "L'Arlésienne Suites", "", "1872"],
+    ["arlsuite1", "L'Arlésienne Suite No. 1", "", "1872", "", "folk"],
+    ["arlsuite2", "L'Arlésienne Suite No. 2 (compiled by Ernest Guiraud)", "", "1879", "", "folk"],
+    ["carmensuite1", "Carmen Suite No. 1 (arranged by Ernest Guiraud)", "", "1882", "", "opera"],
+    ["carmensuite2", "Carmen Suite No. 2 (arranged by Ernest Guiraud)", "", "1887", "", "opera"]
+  ]],
+  ["Incidental music", "orch", "folk", [
+    ["arlesienneim", "L'Arlésienne, incidental music to Daudet's play", "", "1872"]
+  ]],
+  ["Piano works", "key", "", [
+    ["nocturnef", "Nocturne in F major", "", ""],
+    ["nocturned", "Nocturne in D major", "", ""],
+    ["variations", "Variations chromatiques de concert", "", "", "", "variations"],
+    ["capricecs", "Caprice in C♯ minor", "", "", "", "virtuoso"],
+    ["caprice", "Caprice in C major", "", "", "", "virtuoso"],
+    ["chasse", "Chasse fantastique", "", "", "", "virtuoso"],
+    ["romance", "Romance sans paroles in C major", "", ""],
+    ["theme", "Thème brillant in C", "", ""],
+    ["valse", "Valse in C major", "", "", "", "waltz"],
+    ["grandevalse", "Grande valse de concert in E♭", "", "", "", "waltz virtuoso"],
+    ["esquisses", "Trois esquisses musicales", "", ""],
+    ["marine", "Marine", "", "", "", "nature"],
+    ["impromptu", "Impromptu in E♭ major", "", ""],
+    ["moments", "Moments musicaux in F minor", "", ""],
+    ["chantsrhin", "Chants du Rhin", "", ""],
+    ["preludes", "Four préludes", "", ""],
+    ["chansonsmelodies", "Chansons-mélodies: romances sans paroles (Chanson d'avril, Extase, Méditation)", "", ""],
+    ["venise", "Venise: romance sans paroles (on “Je crois entendre encore” from “Les pêcheurs de perles”)", "", "", "", "opera"]
+  ]],
+  ["Piano duets", "key", "", [
+    ["jeux", "Jeux d'enfants", "Op. 22", "1871"],
+    ["jeux1", "L'escarpolette (from “Jeux d'enfants”)", "Op. 22 No. 1", "1871"],
+    ["jeux2", "La toupie (from “Jeux d'enfants”)", "Op. 22 No. 2", "1871"],
+    ["jeux3", "La poupée (from “Jeux d'enfants”)", "Op. 22 No. 3", "1871"],
+    ["jeux4", "Les chevaux de bois (from “Jeux d'enfants”)", "Op. 22 No. 4", "1871"],
+    ["jeux5", "Le volant (from “Jeux d'enfants”)", "Op. 22 No. 5", "1871"],
+    ["jeux6", "Trompette et tambour (from “Jeux d'enfants”)", "Op. 22 No. 6", "1871"],
+    ["jeux7", "Les bulles de savon (from “Jeux d'enfants”)", "Op. 22 No. 7", "1871"],
+    ["jeux8", "Les quatre coins (from “Jeux d'enfants”)", "Op. 22 No. 8", "1871"],
+    ["jeux9", "Colin-maillard (from “Jeux d'enfants”)", "Op. 22 No. 9", "1871"],
+    ["jeux10", "Saute-mouton (from “Jeux d'enfants”)", "Op. 22 No. 10", "1871"],
+    ["jeux11", "Petit mari, petite femme (from “Jeux d'enfants”)", "Op. 22 No. 11", "1871"],
+    ["jeux12", "Le bal (from “Jeux d'enfants”)", "Op. 22 No. 12", "1871", "", "polka"]
+  ]],
+  ["Songs", "song", "", [
+    ["petitemarguerite", "Petite Marguerite", "", "1854"],
+    ["roseabeille", "La rose et l'abeille", "", "1854", "", "nature"],
+    ["foi", "La foi, l'espérance et la charité", "", "1854"],
+    ["vieille", "Vieille chanson", "", "1865"],
+    ["hotesse", "Adieux de l'hôtesse arabe", "", "1866"],
+    ["apreshiver", "Après l'hiver", "", "1866"],
+    ["doucemer", "Douce mer", "", "1866", "", "nature"],
+    ["avril", "Chanson d'avril", "", "1866", "", "nature"],
+    ["fa1", "À une fleur (from “Feuilles d'album”)", "", "1866"],
+    ["fa2", "Adieux à Suzon (from “Feuilles d'album”)", "", "1866"],
+    ["fa3", "Sonnet (from “Feuilles d'album”)", "", "1866"],
+    ["fa4", "Guitare (from “Feuilles d'album”)", "", "1866"],
+    ["fa5", "Rose d'amour (from “Feuilles d'album”)", "", "1866"],
+    ["fa6", "Le grillon (from “Feuilles d'album”)", "", "1866", "", "nature"],
+    ["pastorale", "Pastorale", "", "1868"],
+    ["reve", "Rêve de la bien-aimée", "", "1868"],
+    ["mavie", "Ma vie a son secret", "", "1868"],
+    ["berceuse", "Berceuse", "", "1868"],
+    ["chansonfou", "La chanson du fou", "", "1868"],
+    ["coccinelle", "La coccinelle", "", "1868"],
+    ["sirene", "La sirène", "", "1868"],
+    ["doute", "Le doute", "", "1868"],
+    ["colibri", "Le colibri", "", "1868", "", "nature"],
+    ["voeu", "Vœu", "", "1868"],
+    ["ametriste", "L'âme triste est pareille au doux ciel", "", ""],
+    ["espritsaint", "L'esprit saint", "", "", "", "sacred"],
+    ["absence", "Absence", "", ""],
+    ["chantdamour", "Chant d'amour", "", ""],
+    ["tarentelle", "Tarentelle", "", "", "", "tarantella"],
+    ["priez", "Vous ne priez pas", "", ""],
+    ["serenade", "Sérénade (“Oh, quand je dors”)", "", ""],
+    ["voyage", "Voyage (from an unidentified unfinished stage work)", "", ""],
+    ["aubade", "Aubade (from an unidentified unfinished stage work)", "", ""],
+    ["lanuit", "La nuit (from an unidentified unfinished stage work)", "", ""],
+    ["conte", "Conte (from an unidentified unfinished stage work)", "", ""],
+    ["aimons", "Aimons, rêvons! (from an unidentified unfinished stage work)", "", ""],
+    ["chansonrose", "La chanson de la rose (from an unidentified unfinished stage work)", "", ""],
+    ["gascon", "Le Gascon (from an unidentified unfinished stage work)", "", ""],
+    ["noublions", "N'oublions pas! (from an unidentified unfinished stage work)", "", ""],
+    ["sivous", "Si vous aimez! (from an unidentified unfinished stage work)", "", ""],
+    ["pastel", "Pastel (from an unidentified unfinished stage work)", "", ""],
+    ["abandonnee", "L'abandonnée (from an unidentified unfinished stage work)", "", ""]
+  ]],
+  ["Choral works", "chor", "", [
+    ["clovis", "Clovis et Clotilde, cantata", "", "1857"],
+    ["tedeum", "Te Deum", "", "1858", "", "sacred"],
+    ["vasco", "Vasco de Gama, ode-symphonie", "", "1859–60"]
+  ]],
+  ["Piano transcriptions", "key", "", [
+    ["saintsaens", "Saint-Saëns: Piano Concerto No. 2, arranged for solo piano", "", ""],
+    ["dongiovanni", "Mozart: Don Giovanni, arranged for solo piano", "", "", "", "opera"]
+  ]]
+]);

@@ -1,0 +1,39 @@
+{
+  "groups": [
+    ["stage", "Stage & story"],
+    ["technique", "Technique"],
+    ["character", "Character"],
+    ["dance", "Dance"]
+  ],
+  "categories": [
+    ["ballet", "Ballet", "stage", "Written as a ballet or for dance theatre, including ballet suites and ballet numbers inside operas."],
+    ["opera", "Opera", "stage", "An opera or operetta, or music taken from one: overtures, preludes, intermezzi, arias, fantasies on its themes."],
+    ["programme", "Programme music", "stage", "The composer gave it a story, scene or picture to depict."],
+    ["nature", "Nature", "stage", "About the natural world: sea, rivers, birds, weather, seasons, night, landscape."],
+    ["screen", "Heard on screen", "stage", "Widely known from a particular film, TV programme or advert."],
+    ["fugue", "Fugue & canon", "technique", "Built on fugue, canon or strict imitation."],
+    ["variations", "Variations", "technique", "Theme and variations, passacaglia, chaconne or ground bass as the main structure."],
+    ["virtuoso", "Virtuoso", "technique", "Written first of all to show off a performer's technique: études, caprices, showpieces."],
+    ["minimal", "Minimalism", "technique", "Minimalist or post-minimalist: repetition, pulse and slow change."],
+    ["sacred", "Sacred", "character", "Written for worship or on religious texts."],
+    ["folk", "Folk & national roots", "character", "Quotes folk material or deliberately writes in a national style."],
+    ["lament", "Lament & requiem", "character", "Written in mourning or memory: requiems, laments, elegies, tombeaux."],
+    ["dance", "Dance", "dance", "Is a dance or a set of dances (one dance movement inside a larger work does not count)."]
+  ],
+  "dances": [
+    ["waltz", "Waltz"],
+    ["mazurka", "Mazurka"],
+    ["polonaise", "Polonaise"],
+    ["minuet", "Minuet"],
+    ["landler", "Ländler & German dance"],
+    ["polka", "Polka & galop"],
+    ["tarantella", "Tarantella & saltarello"],
+    ["hungarian", "Hungarian & Slavonic"],
+    ["spanish", "Spanish dances"],
+    ["tango", "Tango"],
+    ["latin", "Latin American dances"],
+    ["ragtime", "Ragtime & cakewalk"],
+    ["baroquedance", "Baroque dance suites"],
+    ["renaissancedance", "Renaissance dances"]
+  ]
+}

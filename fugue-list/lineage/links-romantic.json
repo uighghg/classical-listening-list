@@ -1,0 +1,575 @@
+{
+"links": [
+{
+"id": "field-chopin-nocturne",
+"from": "field",
+"to": "chopin",
+"type": "studied",
+"year": 1827,
+"idea": "The [[nocturne]]: a singing right-hand melody, ornamented like an opera aria, over wide, pedalled left-hand arpeggios.",
+"tags": [
+"nocturne"
+],
+"fromPiece": {
+"composer": "field",
+"work": "nocturnes",
+"movement": "No. 1 in E♭"
+},
+"toPiece": {
+"composer": "chopin",
+"work": "noc9n2"
+},
+"listenFor": "Both E♭ nocturnes float a cantabile tune over a rocking, widely spread accompaniment held together by the sustaining pedal. Field keeps the decoration light and the mood calm; Chopin repeats his melody with ever more elaborate [[fioritura]], like a bel canto singer, and adds a sudden, passionate cadenza before the close.",
+"context": "Field's first nocturnes appeared in 1812. The young Chopin admired Field's playing and pieces and wrote his first nocturnes before meeting him; Field is said to have called Chopin a “sickroom talent” when they met in Paris in 1832.",
+"confidence": "accepted",
+"source": {
+"note": "John Field (Britannica: his nocturnes were among Chopin's models); Nocturnes (Chopin).",
+"url": "https://www.britannica.com/biography/John-Field-Irish-composer"
+}
+},
+{
+"id": "field-liszt-preface",
+"from": "field",
+"to": "liszt",
+"type": "championed",
+"year": 1850,
+"idea": "Field's nocturnes republished and explained for a new generation.",
+"tags": [
+"nocturne"
+],
+"fromPiece": {
+"composer": "field",
+"work": "nocturnes"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "liebestraum"
+},
+"listenFor": "Liszt's third Liebestraum is a nocturne in all but name: a tenor-range melody in the middle of the texture, surrounded by flowing arpeggios, then rising to an impassioned climax and cadenza far beyond Field's intimacy.",
+"context": "Liszt wrote the preface to Schuberth's collected edition of Field's nocturnes (from 1850, enlarged in 1859), presenting them as the origin of a genre, and arranged twelve of them.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Schuberth editions of Field's nocturnes with Liszt's preface (IMSLP); Cambridge study of Field's nocturne (2022).",
+"url": "https://imslp.org/wiki/8_Nocturnes_(Field,_John)"
+}
+},
+{
+"id": "mozart-chopin-laci",
+"from": "mozart",
+"to": "chopin",
+"type": "studied",
+"year": 1827,
+"idea": "An operatic duet turned into a virtuoso piano showpiece.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"composer": "mozart",
+"work": "giovanni",
+"movement": "Act I duet “Là ci darem la mano”"
+},
+"toPiece": {
+"composer": "chopin",
+"work": "op2"
+},
+"listenFor": "Mozart's seduction duet passes its tune between Don Giovanni and Zerlina. Chopin's variations for piano and orchestra dress the same tune in sparkling passagework, brilliant runs and a closing polacca: the first work that made his name abroad.",
+"context": "Robert Schumann's first review, in December 1831, greeted this piece with “Hats off, gentlemen, a genius!” Chopin asked for Mozart's Requiem at his own funeral.",
+"confidence": "documented",
+"source": {
+"note": "Schumann's review in the Allgemeine musikalische Zeitung, 7 December 1831 (Yale exhibition).",
+"url": "https://musiclib-exhibits.library.yale.edu/exhibits/chopin/schumann_zeitschrift.html"
+}
+},
+{
+"id": "chopin-schumann-hats-off",
+"from": "chopin",
+"to": "schumann",
+"type": "championed",
+"year": 1831,
+"idea": "Chopin's poetic piano style, hailed in print and pictured in a portrait in sound.",
+"tags": [
+"character-piece"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "nocturnes"
+},
+"toPiece": {
+"composer": "schumann",
+"work": "carnaval",
+"movement": "“Chopin”"
+},
+"listenFor": "The short “Chopin” in Carnaval is a pastiche nocturne: a lyrical melody floating over wide arpeggios, marked Agitato, in a cycle of musical portraits that also includes Paganini and Clara.",
+"context": "Schumann's first published review (1831) introduced Chopin to German readers. He later dedicated Kreisleriana to Chopin, and Chopin dedicated his Second Ballade to Schumann.",
+"confidence": "documented",
+"source": {
+"note": "Schumann's 1831 review; dedications of Kreisleriana and the Ballade Op. 38.",
+"url": "https://musiclib-exhibits.library.yale.edu/exhibits/chopin/schumann_zeitschrift.html"
+}
+},
+{
+"id": "chopin-liszt-etudes",
+"from": "chopin",
+"to": "liszt",
+"type": "circle",
+"year": 1833,
+"idea": "The [[concert étude]]: a technical study that is also a finished poetic piece.",
+"tags": [
+"concert-etude"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "etudes",
+"movement": "Op. 10 No. 1 in C"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "transcendental"
+},
+"listenFor": "Chopin's first étude sweeps huge right-hand arpeggios across the keyboard over a bass in octaves: one technical problem, one poetic idea. Liszt's Transcendental Études keep the one-problem-per-piece plan but give each study a title and a scene, from Mazeppa's wild ride to Harmonies du soir.",
+"context": "Chopin dedicated his Op. 10 Études (1833) “to my friend Franz Liszt” and wrote that he wished he could steal Liszt's way of playing them. Liszt published a book on Chopin in 1852.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Études (Chopin), dedication and Chopin's letter.",
+"url": "https://en.wikipedia.org/wiki/%C3%89tudes_(Chopin)"
+}
+},
+{
+"id": "chopin-scriabin-op11",
+"from": "chopin",
+"to": "scriabin",
+"type": "modelled",
+"year": 1896,
+"idea": "Chopin's prelude cycle, followed key by key.",
+"tags": [
+"key-cycle"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "preludes"
+},
+"toPiece": {
+"composer": "scriabin",
+"work": "preludes"
+},
+"listenFor": "Scriabin's 24 Preludes follow exactly Chopin's order: C major, A minor, G major, E minor, round the [[circle of fifths]], each major followed by its [[relative minor]]. Many are as short as Chopin's, but the harmony is already more restless and the left-hand writing more sweeping.",
+"context": "Chopin was Scriabin's favourite composer in his youth. He wrote the set over about eight years (1888–96) and did not compose them in order; he never said he was imitating Chopin.",
+"confidence": "accepted",
+"source": {
+"note": "24 Preludes, Op. 11 (Scriabin).",
+"url": "https://en.wikipedia.org/wiki/24_Preludes,_Op._11_(Scriabin)"
+}
+},
+{
+"id": "bach-schumann-fugues",
+"from": "bach",
+"to": "schumann",
+"type": "studied",
+"year": 1845,
+"idea": "The WTC as daily bread, and fugue as a Romantic composer's discipline.",
+"tags": [
+"prelude-fugue",
+"bach-revival"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "aof"
+},
+"toPiece": {
+"composer": "schumann",
+"work": "bach"
+},
+"listenFor": "Schumann's six fugues all use B♭–A–C–B♮ (B-A-C-H in German note names) as their subject, the signature Bach himself wove into the last unfinished fugue of the Art of Fugue. They range from a slow, solemn organ fugue to a fast, almost scherzo-like one.",
+"context": "In 1845 Robert and Clara studied counterpoint together and Schumann wrote several sets of fugues and canons. His “Musical House and Life Rules” (1850) told young musicians: “Let the Well-Tempered Clavier be your daily bread.”",
+"confidence": "documented",
+"source": {
+"note": "Schumann, Musikalische Haus- und Lebensregeln (1850).",
+"url": "https://www.schumann-zwickau.de/en/04/robert/haus_lebensregeln.php"
+}
+},
+{
+"id": "beethoven-schumann-fantasie",
+"from": "beethoven",
+"to": "schumann",
+"type": "studied",
+"year": 1836,
+"idea": "A quotation from Beethoven's song cycle at the heart of a Romantic piano fantasy.",
+"tags": [
+"quotation"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "geliebte",
+"movement": "No. 6 “Nimm sie hin denn, diese Lieder”"
+},
+"toPiece": {
+"composer": "schumann",
+"work": "fantasie",
+"movement": "I. Durchaus phantastisch und leidenschaftlich"
+},
+"listenFor": "The last song of An die ferne Geliebte opens with the words “Take, then, these songs I sang to you, beloved”. At the end of the Fantasie's stormy first movement, after long searching, Schumann lets that phrase emerge quietly in the piano, as if finally found.",
+"context": "Schumann first conceived the Fantasie in 1836 as his contribution to the fund for a Beethoven monument in Bonn, which Liszt was organising, and dedicated it to Liszt. It also became a message to Clara, from whom he was then separated.",
+"confidence": "documented",
+"source": {
+"note": "Fantasie in C, Op. 17 (genesis and quotation).",
+"url": "https://en.wikipedia.org/wiki/Fantasie_in_C_(Schumann)"
+}
+},
+{
+"id": "cschumann-schumann-impromptus",
+"from": "cschumann",
+"to": "schumann",
+"type": "family",
+"year": 1833,
+"idea": "A theme by Clara as the seed of Robert's variations: the start of a musical conversation.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"title": "Clara Wieck: Romance variée, Op. 3",
+"year": 1833,
+"external": true,
+"q": "Clara Schumann Romance variée Op. 3"
+},
+"toPiece": {
+"composer": "schumann",
+"work": "op5"
+},
+"listenFor": "Clara's Romance is a short, graceful theme that she varies with teenage brilliance. Robert's Impromptus take its bass line and melody and put them through a chain of dense, inventive variations.",
+"context": "Clara Wieck was the daughter of Robert's piano teacher; they married in 1840 against her father's will.",
+"confidence": "documented",
+"source": {
+"note": "Impromptus, Op. 5 (IMSLP, on a theme by Clara Wieck).",
+"url": "https://imslp.org/wiki/Impromptus,_Op.5_(Schumann,_Robert)"
+}
+},
+{
+"id": "schumann-cschumann-op20",
+"from": "schumann",
+"to": "cschumann",
+"type": "family",
+"year": 1853,
+"idea": "Variations on her husband's theme, closing with her own earlier theme.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"composer": "schumann",
+"work": "op99",
+"movement": "No. 4, Albumblatt I"
+},
+"toPiece": {
+"composer": "cschumann",
+"work": "variations"
+},
+"listenFor": "Robert's Albumblatt is a quiet, inward F♯ minor song. Clara's seven variations, written for his 43rd birthday, enrich it with counterpoint, and her last variation weaves in the theme of her own Romance, Op. 3, which Robert had once varied.",
+"confidence": "documented",
+"source": {
+"note": "Variations on a Theme by Robert Schumann, Op. 20 (IMSLP).",
+"url": "https://imslp.org/wiki/Variationen_%C3%BCber_ein_Thema_von_Robert_Schumann,_Op.20_(Schumann,_Clara)"
+}
+},
+{
+"id": "cschumann-brahms-op9",
+"from": "cschumann",
+"to": "brahms",
+"type": "circle",
+"year": 1854,
+"idea": "The same theme answered by a young friend, during Robert's illness.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"composer": "cschumann",
+"work": "variations"
+},
+"toPiece": {
+"composer": "brahms",
+"work": "op9"
+},
+"listenFor": "Brahms takes the same Albumblatt theme as Clara and writes sixteen variations, some strict canons, some echoing Schumann's own Davidsbündler moods; one also quotes Clara's Romance theme. It is a three-way conversation about one tune.",
+"context": "Brahms wrote the set in 1854, after Robert's suicide attempt and confinement, and dedicated it to Clara as a consolation.",
+"confidence": "documented",
+"source": {
+"note": "Studies comparing Clara Schumann's Op. 20 and Brahms's Op. 9 (Musical Borrowing database).",
+"url": "https://chmtl.indiana.edu/borrowing/records/1181"
+}
+},
+{
+"id": "schumann-brahms-neuebahnen",
+"from": "schumann",
+"to": "brahms",
+"type": "championed",
+"year": 1853,
+"idea": "The young Brahms proclaimed as the heir of German music, his sonatas heard as “veiled symphonies”.",
+"tags": [
+"sonata"
+],
+"fromPiece": {
+"composer": "schumann",
+"work": "fantasie"
+},
+"toPiece": {
+"composer": "brahms",
+"work": "sonata3"
+},
+"listenFor": "Brahms's F minor sonata, written that autumn, is orchestral in sound: thick chords across the whole keyboard and five movements. Its Andante carries a love poem as motto, a Schumannesque idea, and an Intermezzo titled “Rückblick” (Retrospect) recalls the Andante's theme in funeral tones.",
+"context": "Brahms arrived in Düsseldorf in autumn 1853 with an introduction from Joachim. On 28 October Schumann's article “Neue Bahnen” in the Neue Zeitschrift für Musik hailed him as the one destined to give ideal expression to the age.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Schumann, “Neue Bahnen”, Neue Zeitschrift für Musik 39/18 (28 October 1853).",
+"url": "https://de.wikisource.org/wiki/Neue_Bahnen"
+}
+},
+{
+"id": "liszt-brahms-manifesto",
+"from": "liszt",
+"to": "brahms",
+"type": "reacted",
+"year": 1860,
+"idea": "Against the New German School: absolute music and classical forms instead of programme and music drama.",
+"tags": [
+"programme-music"
+],
+"fromPiece": {
+"composer": "liszt",
+"work": "preludes"
+},
+"toPiece": {
+"composer": "brahms",
+"work": "sym1"
+},
+"listenFor": "Les préludes follows a poetic programme and transforms one motif through love, storm and battle. Brahms's First Symphony has no programme: its four movements grow from a short chromatic motif heard over the pounding timpani of the introduction, and the finale's broad C major tune arrives as the outcome of the musical argument alone.",
+"context": "Liszt and his Weimar circle championed programme music and Wagner as the music of the future. In 1860 Brahms and Joachim drafted a declaration against the New German School, which leaked and was mocked in Liszt's camp before it could gather many signatures. Brahms made no more public statements, but kept to sonata, variation and symphony, finishing his First Symphony only in 1876.",
+"confidence": "documented",
+"source": {
+"note": "War of the Romantics; the 1860 declaration of Brahms and Joachim.",
+"url": "https://en.wikipedia.org/wiki/War_of_the_Romantics"
+}
+},
+{
+"id": "liszt-saintsaens-samson",
+"from": "liszt",
+"to": "saintsaens",
+"type": "championed",
+"year": 1877,
+"idea": "The [[symphonic poem]], brought to France, and a stage for a work no French house would take.",
+"tags": [
+"programme-music"
+],
+"fromPiece": {
+"composer": "liszt",
+"work": "mephisto"
+},
+"toPiece": {
+"composer": "saintsaens",
+"work": "macabre"
+},
+"listenFor": "Liszt's Mephisto Waltz has the devil seize a village fiddler's violin. In Danse macabre, Death tunes his fiddle to a sour tritone (a solo violin with its E string tuned down to E♭) and the skeletons dance, the xylophone rattling their bones, until the oboe's cock-crow at dawn.",
+"context": "Saint-Saëns admired Liszt as the creator of the symphonic poem; his four symphonic poems of 1871–76, including Danse macabre (1874), were the first in France. When no French opera house wanted Samson et Dalila, Liszt had it staged at Weimar on 2 December 1877.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Samson and Delilah (opera), Weimar premiere; Saint-Saëns (Encyclopædia Universalis) on the symphonic poems.",
+"url": "https://en.wikipedia.org/wiki/Samson_and_Delilah_(opera)"
+}
+},
+{
+"id": "saintsaens-faure-niedermeyer",
+"from": "saintsaens",
+"to": "faure",
+"type": "taught",
+"year": 1861,
+"idea": "Modern music in a church-music school: Schumann, Liszt and Wagner for the organ students.",
+"tags": [
+"french-modern"
+],
+"fromPiece": {
+"composer": "saintsaens",
+"work": "pc2"
+},
+"toPiece": {
+"composer": "faure",
+"work": "quartet1"
+},
+"listenFor": "Both men write piano parts of supple, rippling figuration and themes in clear, elegant phrases, without German heaviness. Fauré's harmony slips sideways more freely, through unexpected keys, which became his signature.",
+"context": "When Niedermeyer died in 1861, Saint-Saëns took over the piano classes at the École Niedermeyer and shocked his colleagues by teaching Schumann, Liszt and Wagner. Fauré became his pupil and lifelong friend; Saint-Saëns found him his first organ post.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Gabriel Fauré (biography); École Niedermeyer de Paris.",
+"url": "https://en.wikipedia.org/wiki/Gabriel_Faur%C3%A9"
+}
+},
+{
+"id": "faure-ravel-teacher",
+"from": "faure",
+"to": "ravel",
+"type": "taught",
+"year": 1898,
+"idea": "Fauré's class as the cradle of Ravel's refined, modal harmony.",
+"tags": [
+"french-modern",
+"modal-harmony"
+],
+"fromPiece": {
+"composer": "faure",
+"work": "pavane"
+},
+"toPiece": {
+"composer": "ravel",
+"work": "pavane"
+},
+"listenFor": "Both are slow, stately pavanes with a melancholy melody over a gentle walking accompaniment, ancient dance and modern harmony at once. Ravel's is simpler and more archaic in its modal turns; Fauré's floats a flute tune over pizzicato strings.",
+"context": "Ravel studied composition with Fauré at the Paris Conservatoire from 1898 and dedicated both Jeux d'eau and his String Quartet to “my dear master Gabriel Fauré”; Fauré had him play Jeux d'eau in class.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Jeux d'eau (Ravel), dedication; Henle commentary citing Enescu.",
+"url": "https://en.wikipedia.org/wiki/Jeux_d%27eau_(Ravel)"
+}
+},
+{
+"id": "liszt-ravel-jeuxdeau",
+"from": "liszt",
+"to": "ravel",
+"type": "modelled",
+"year": 1901,
+"idea": "Water pictured in shimmering high-register arpeggios: Liszt's late piano style as a starting point for impressionism.",
+"tags": [
+"piano-colour"
+],
+"fromPiece": {
+"composer": "liszt",
+"work": "an3n4"
+},
+"toPiece": {
+"composer": "ravel",
+"work": "jeuxdeau"
+},
+"listenFor": "Liszt's fountains at the Villa d'Este sparkle in rippling figures high on the keyboard, under a quotation from St John about living water. Ravel borrows the title and the wave-like arpeggios but replaces the religious meaning with pure play of light: added-note chords and rapid repeated figures.",
+"context": "Ravel wrote Jeux d'eau in 1901 as Fauré's pupil; Ricardo Viñes premiered it in April 1902.",
+"confidence": "accepted",
+"source": {
+"note": "Henle edition commentary on Jeux d'eau; Jeux d'eau (Ravel).",
+"url": "https://en.wikipedia.org/wiki/Jeux_d%27eau_(Ravel)"
+}
+},
+{
+"id": "mozart-ravel-concerto",
+"from": "mozart",
+"to": "ravel",
+"type": "modelled",
+"year": 1931,
+"idea": "The classical concerto as entertainment: lightness and clarity rather than profundity.",
+"tags": [
+"keyboard-concerto",
+"neoclassicism"
+],
+"fromPiece": {
+"composer": "mozart",
+"work": "clquintet",
+"movement": "II. Larghetto"
+},
+"toPiece": {
+"composer": "ravel",
+"work": "pcg",
+"movement": "II. Adagio assai"
+},
+"listenFor": "The Larghetto of Mozart's Clarinet Quintet unfolds one long, calm melody over muted strings. Ravel's slow movement opens with the piano alone, singing one long, unbroken melody over a steady waltz-like left hand for more than two minutes before the orchestra enters.",
+"context": "Ravel said in 1931 that the G major concerto was written “very much in the same spirit as those of Mozart and Saint-Saëns”, meant to entertain rather than be profound, and that he modelled its slow movement on the Larghetto of Mozart's Clarinet Quintet.",
+"confidence": "documented",
+"source": {
+"note": "Ravel interview, Daily Telegraph, 11 July 1931 (Calvocoressi); Piano Concerto in G major (Ravel).",
+"url": "https://en.wikipedia.org/wiki/Piano_Concerto_in_G_major_(Ravel)"
+}
+},
+{
+"id": "saintsaens-ravel-concerto",
+"from": "saintsaens",
+"to": "ravel",
+"type": "modelled",
+"year": 1931,
+"idea": "The brilliant, light French piano concerto.",
+"tags": [
+"keyboard-concerto"
+],
+"fromPiece": {
+"composer": "saintsaens",
+"work": "pc2",
+"movement": "II. Allegro scherzando"
+},
+"toPiece": {
+"composer": "ravel",
+"work": "pcg",
+"movement": "I. Allegramente"
+},
+"listenFor": "Saint-Saëns's scherzando bubbles with crisp staccato piano writing against pizzicato strings and a lilting tune. Ravel's first movement starts with a whipcrack and a piccolo tune over piano arpeggios, and moves just as nimbly between dance, wit and a slow, bluesy second theme.",
+"context": "Same 1931 interview: Ravel named Mozart and Saint-Saëns as the spirit of the concerto.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Ravel interview, Daily Telegraph, 11 July 1931.",
+"url": "https://en.wikipedia.org/wiki/Piano_Concerto_in_G_major_(Ravel)"
+}
+},
+{
+"id": "alkan-franck-gps",
+"from": "alkan",
+"to": "franck",
+"type": "circle",
+"year": 1863,
+"idea": "The keyboard as orchestra: symphonic scale for a single player.",
+"tags": [
+"cyclic-form",
+"solo-symphony"
+],
+"fromPiece": {
+"composer": "alkan",
+"work": "concerto"
+},
+"toPiece": {
+"composer": "franck",
+"work": "op17"
+},
+"listenFor": "Alkan's Concerto for Solo Piano runs nearly an hour, with the piano playing both orchestra and soloist, tutti and solo. Franck's Grande Pièce Symphonique does the same on the organ: three linked movements, and a finale that recalls the earlier themes in a triumphant major.",
+"context": "Franck admired Alkan, arranged some of his pedal-piano pieces for organ, and dedicated the Grande Pièce Symphonique to him.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Grande Pièce Symphonique (dedication to Alkan).",
+"url": "https://en.wikipedia.org/wiki/Grande_Pi%C3%A8ce_Symphonique"
+}
+},
+{
+"id": "alkan-busoni-champion",
+"from": "alkan",
+"to": "busoni",
+"type": "championed",
+"year": 1901,
+"idea": "Alkan restored to the canon of great piano composers.",
+"tags": [
+"solo-symphony"
+],
+"fromPiece": {
+"composer": "alkan",
+"work": "concerto"
+},
+"toPiece": {
+"composer": "busoni",
+"work": "pc"
+},
+"listenFor": "Alkan treats the piano as a whole orchestra; Busoni's own Piano Concerto, seventy minutes long with a male chorus in the finale, pushes the same ambition the other way, writing a symphonic work with the piano embedded in it.",
+"context": "Busoni played Alkan's études in his Berlin concerts of 1901–02 and named him, with Liszt, Chopin, Schumann and Brahms, among the five greatest composers for the piano since Beethoven.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Busoni's list of the greatest piano composers (cited in Ronald Smith, Alkan); Société Alkan on Busoni.",
+"url": "https://roberge.mus.ulaval.ca/publ/societe-alkan-busoni.pdf"
+}
+}
+]
+}

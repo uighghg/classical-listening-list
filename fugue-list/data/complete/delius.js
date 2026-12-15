@@ -1,0 +1,206 @@
+// Frederick Delius: works list. Source: https://en.wikipedia.org/wiki/List_of_compositions_by_Frederick_Delius
+// Catalogue numbers are Robert Threlfall's (RT), as the page gives them; the page lists no opus numbers. Unnumbered works on
+// the page (mostly incomplete sketches) have an empty catalogue field and are marked in the title.
+// The page lists song sets and part-song sets as single rows. The titles of the songs inside the Five and Seven Songs from the
+// Norwegian, the Seven Danish Songs, the Three English Songs (Shelley), the Deux Mélodies (Verlaine), the Nietzsche songs, the
+// Four Old English Lyrics, the Two Songs from the Danish, the Two Songs for Children and the Five Piano Pieces come from general
+// knowledge, not from the page; "No." numbers inside a set follow the usual published order.
+// The page gives Lebenstanz (1901) and its final version Life's Dance (1912) as two rows under the same number (RT VI/15);
+// they are one entry here. The Walk to the Paradise Garden (from A Village Romeo and Juliet), Brigg Fair and On Hearing the
+// First Cuckoo in Spring are curated works, filed here by their curated ids.
+// Folded to keep to the scope: the Six German Part-songs, the Three Pieces for String Orchestra and the four Heine songs stay
+// single set entries; the two Petite Suites, Florida Suite and North Country Sketches are not split into movements.
+// Left out: the composer's own revision of the Légende for violin and piano (RT VII/3), and the Serenade from Hassan, which the
+// page does not list separately.
+// Format: COMPLETE(composerId, [[heading, defaultForm, defaultTags, [[id, title, catalogue, year, form?, tags?], …]], …])
+// An entry whose id matches a curated work (e.g. "brigg") files that work under the heading instead of adding a row.
+// Entry tags add to the group's tags; "-tag" removes one.
+COMPLETE("delius", [
+  ["Orchestral works", "orch", "", [
+    ["brigg", "Brigg Fair", "RT VI/16", "1907"],
+    ["cuckoo", "On Hearing the First Cuckoo in Spring", "RT VI/19 No. 1", "1911–12"],
+    ["summernight", "Summer Night on the River", "RT VI/19 No. 2", "1911–12", "", "nature"],
+    ["summergarden", "In a Summer Garden", "RT VI/17", "1908", "", "nature"],
+    ["songbeforesunrise", "A Song before Sunrise", "RT VI/24", "1918", "", "nature"],
+    ["songofsummer", "A Song of Summer", "RT VI/26", "1929–30", "", "nature"],
+    ["northcountry", "North Country Sketches", "RT VI/20", "1913–14", "", "programme nature"],
+    ["paris", "Paris: The Song of a Great City", "RT VI/14", "1899", "", "programme"],
+    ["eventyr", "Eventyr (Once Upon a Time)", "RT VI/23", "1917", "", "programme"],
+    ["overthehills", "Over the Hills and Far Away, fantasy overture", "RT VI/11", "1895–97", "", "programme nature"],
+    ["florida", "Florida Suite", "RT VI/1", "1887, rev. 1889", "", "programme nature"],
+    ["dancerhap1", "Dance Rhapsody No. 1", "RT VI/18", "1908", "", "dance"],
+    ["dancerhap2", "Dance Rhapsody No. 2", "RT VI/22", "1916", "", "dance"],
+    ["americanrhapsody", "Appalachia: An American Rhapsody", "RT VI/12", "1896", "", "folk"],
+    ["paavidderne", "Paa Vidderne (On the Mountains), symphonic poem", "RT VI/10", "1890–92", "", "programme nature"],
+    ["hiawatha", "Hiawatha, tone poem", "RT VI/2", "1888", "", "programme"],
+    ["larondes", "La Ronde se déroule (The Dance Goes On)", "RT VI/13", "1899", "", "programme"],
+    ["lebenstanz", "Lebenstanz (Life's Dance)", "RT VI/15", "1901, rev. 1912", "", "programme"],
+    ["airdance", "Air and Dance", "RT VI/21", "1915"],
+    ["fantasticdance", "Fantastic Dance", "RT VI/28", "1931", "", "dance"],
+    ["irmelinprelude", "Irmelin Prelude", "RT VI/27", "1931", "", "opera"],
+    ["idylle", "Idylle de printemps", "RT VI/5", "1889", "", "nature"],
+    ["summerevening", "Summer Evening (Three Small Tone Poems)", "RT VI/7 No. 1", "1890", "", "programme nature"],
+    ["winternight", "Winter Night (Sleigh Ride) (Three Small Tone Poems)", "RT VI/7 No. 2", "1890", "", "programme nature"],
+    ["springmorning", "Spring Morning (Three Small Tone Poems)", "RT VI/7 No. 3", "1890", "", "programme nature"],
+    ["petitesuite1", "Orchestral Suite (Petite Suite No. 1)", "RT VI/6", "1889–90"],
+    ["petitesuite2", "Orchestral Suite (Petite Suite No. 2)", "RT VI/9", "1890"],
+    ["quadroone", "La Quadroöne (Three Characteristic Pieces)", "RT VI/6a No. 1", "c. 1889"],
+    ["charscherzo", "Scherzo (Three Characteristic Pieces)", "RT VI/6a No. 2", "c. 1889"],
+    ["marchecaprice", "Marche caprice (Three Characteristic Pieces)", "RT VI/6a No. 3", "c. 1889"],
+    ["marchefrancaise", "Marche française", "RT VI/6b", "c. 1889"],
+    ["alamore", "A l'Amore", "RT VI/8", "c. 1890"],
+    ["stringpieces", "Three Pieces for String Orchestra", "RT VI/4", "1888"],
+    ["rhapsodicvar", "Rhapsodic Variations (incomplete)", "RT VI/3", "1888", "", "variations"],
+    ["poemlifelove", "Poem of Life and Love (incomplete; lost)", "RT VI/25", "1918"],
+    ["mazurkasketch", "Mazurka (incomplete sketch)", "", "c. 1891", "", "mazurka"],
+    ["onthemoors", "On the Moors (Impressions of Nature) (incomplete sketch)", "", "", "", "nature"],
+    ["sundaymoors", "Sunday Morning on the Moors (incomplete sketch)", "", "", "", "nature"],
+    ["mountainpoem", "Mountain Poem (incomplete sketch)", "", "", "", "nature"]
+  ]],
+  ["Operas", "opera", "opera", [
+    ["villageromeo", "A Village Romeo and Juliet", "RT I/6", "1900–01"],
+    ["paradise", "The Walk to the Paradise Garden", "", "1907"],
+    ["koanga", "Koanga", "RT I/4", "1895"],
+    ["fennimore", "Fennimore and Gerda", "RT I/8", "1909–10"],
+    ["irmelin", "Irmelin", "RT I/2", "1890–92"],
+    ["magicfountain", "The Magic Fountain", "RT I/3", "1893–95"],
+    ["margot", "Margot la rouge", "RT I/7", "1902"]
+  ]],
+  ["Choral works", "chor", "", [
+    ["massoflife", "A Mass of Life", "RT II/4", "1904–05"],
+    ["seadrift", "Sea Drift", "RT II/3", "1903–04", "", "nature"],
+    ["appalachia", "Appalachia: Variations on an Old Slave Song", "RT II/2", "1903", "", "variations folk"],
+    ["highhills", "A Song of the High Hills", "RT II/6", "1911", "", "nature"],
+    ["songsofsunset", "Songs of Sunset", "RT II/5", "1906–07"],
+    ["requiem", "Requiem", "RT II/8", "1914–16", "", "lament"],
+    ["songsoffarewell", "Songs of Farewell", "RT II/9", "1930"],
+    ["arabesque", "An Arabesque", "RT II/7", "1911"],
+    ["mitternachtslied", "Mitternachtslied Zarathustras (The Midnight Song of Zarathustra)", "RT II/1", "1898"]
+  ]],
+  ["Concertos", "conc", "", [
+    ["pc", "Piano Concerto in C minor", "RT VII/4", "1897, rev. 1906"],
+    ["vc", "Violin Concerto", "RT VII/6", "1916"],
+    ["cellocon", "Cello Concerto", "RT VII/7", "1921"],
+    ["doubleconc", "Double Concerto for Violin and Cello", "RT VII/5", "1915"],
+    ["caprice", "Caprice and Elegy for Cello and Chamber Orchestra", "RT VII/8", "1930", "", "lament"],
+    ["legende", "Légende for Violin and Orchestra", "RT VII/3", "1895"],
+    ["vnsuite", "Suite for Violin and Orchestra", "RT VII/1", "1888"],
+    ["legendes", "Légendes (Sagen) for Piano and Orchestra", "RT VII/2", "1890"],
+    ["pianorhapsody", "Rhapsody for Piano and Orchestra", "RT VII/4a", ""],
+    ["pc2sketch", "Piano Concerto No. 2 (incomplete sketch)", "", ""],
+    ["fantaisie", "Fantaisie for Piano and Orchestra (incomplete sketch)", "", ""]
+  ]],
+  ["Chamber music", "cham", "", [
+    ["sq1916", "String Quartet", "RT VIII/8", "1916"],
+    ["vnsonata1", "Violin Sonata No. 1", "RT VIII/6", "1905–14"],
+    ["vnsonata2", "Violin Sonata No. 2", "RT VIII/9", "1923"],
+    ["vnsonata3", "Violin Sonata No. 3", "RT VIII/10", "1930"],
+    ["cellosonata", "Cello Sonata", "RT VIII/7", "1916"],
+    ["vnsonatab", "Violin Sonata in B major", "RT VIII/3", "1892"],
+    ["sq1", "First String Quartet", "RT VIII/1", "1888"],
+    ["sq2", "Second String Quartet", "RT VIII/4", "1893"],
+    ["vnromance", "Romance for Violin and Piano", "RT VIII/2", "1889"],
+    ["vcromance", "Romance for Cello and Piano", "RT VIII/5", "1896"],
+    ["vasantasena", "Vasantasena for Violin and Piano (incomplete sketch)", "", "c. 1890"],
+    ["vnsonatac", "Violin Sonata in C (incomplete sketch)", "", "c. 1923"]
+  ]],
+  ["Songs with orchestra", "song", "", [
+    ["cynara", "Cynara", "RT III/5", "1907–29"],
+    ["latelark", "A Late Lark", "RT III/6", "1925", "", "nature"],
+    ["idyll", "Idyll: Once I Passed Through a Populous City", "RT II/10", "1930–32"],
+    ["sakuntala", "Sakuntala", "RT III/2", "1889"],
+    ["maud", "Maud, song cycle for tenor and orchestra", "RT III/3", "1891"],
+    ["paamelodrama", "Paa Vidderne, melodrama for reciter and orchestra", "RT III/1", "1888", "", "programme nature"],
+    ["danish1", "Summer Nights (On the Seashore) (Seven Danish Songs)", "RT III/4 No. 1", "1897", "", "nature"],
+    ["danish2", "Through Long, Long Years (Seven Danish Songs)", "RT III/4 No. 2", "1897"],
+    ["danish3", "Wine Roses (Seven Danish Songs)", "RT III/4 No. 3", "1897"],
+    ["danish4", "Let Springtime Come (Seven Danish Songs)", "RT III/4 No. 4", "1897", "", "nature"],
+    ["danish5", "Irmelin Rose (Seven Danish Songs)", "RT III/4 No. 5", "1897"],
+    ["danish6", "In the Seraglio Garden (Seven Danish Songs)", "RT III/4 No. 6", "1897"],
+    ["danish7", "Silken Shoes (Seven Danish Songs)", "RT III/4 No. 7", "1897"]
+  ]],
+  ["Songs", "song", "", [
+    ["norw5n1", "Slumber Song (Five Songs from the Norwegian)", "RT V/5 No. 1", "1888"],
+    ["norw5n2", "The Nightingale (Five Songs from the Norwegian)", "RT V/5 No. 2", "1888", "", "nature"],
+    ["norw5n3", "Summer Eve (Five Songs from the Norwegian)", "RT V/5 No. 3", "1888", "", "nature"],
+    ["norw5n4", "Longing (Five Songs from the Norwegian)", "RT V/5 No. 4", "1888"],
+    ["norw5n5", "Sunset (Five Songs from the Norwegian)", "RT V/5 No. 5", "1888", "", "nature"],
+    ["norw7n1", "Cradle Song (Seven Songs from the Norwegian)", "RT V/9 No. 1", "1889–90"],
+    ["norw7n2", "The Homeward Journey (Seven Songs from the Norwegian)", "RT V/9 No. 2", "1889–90"],
+    ["norw7n3", "Twilight Fancies (Seven Songs from the Norwegian)", "RT V/9 No. 3", "1889–90"],
+    ["norw7n4", "Sweet Venevil (Seven Songs from the Norwegian)", "RT V/9 No. 4", "1889–90"],
+    ["norw7n5", "The Minstrel (Seven Songs from the Norwegian)", "RT V/9 No. 5", "1889–90"],
+    ["norw7n6", "Love Concealed (Seven Songs from the Norwegian)", "RT V/9 No. 6", "1889–90"],
+    ["norw7n7", "The Bird's Story (Seven Songs from the Norwegian)", "RT V/9 No. 7", "1889–90"],
+    ["shelley1", "Indian Love Song (Three English Songs)", "RT V/12 No. 1", "1891"],
+    ["shelley2", "Love's Philosophy (Three English Songs)", "RT V/12 No. 2", "1891"],
+    ["shelley3", "To the Queen of My Heart (Three English Songs)", "RT V/12 No. 3", "1891"],
+    ["verlaine1", "Il pleure dans mon cœur (Deux Mélodies)", "RT V/16 No. 1", "1895"],
+    ["verlaine2", "Le ciel est, par-dessus le toit (Deux Mélodies)", "RT V/16 No. 2", "1895"],
+    ["nietzsche1", "Nach neuen Meeren (Nietzsche Lieder)", "RT V/19 No. 1", "1898"],
+    ["nietzsche2", "Der Wanderer (Nietzsche Lieder)", "RT V/19 No. 2", "1898"],
+    ["nietzsche3", "Der Einsamste (Nietzsche Lieder)", "RT V/19 No. 3", "1898"],
+    ["nietzsche4", "Der Wanderer und sein Schatten (Nietzsche Lieder)", "RT V/19 No. 4", "1898"],
+    ["oldenglish1", "It Was a Lover and His Lass (Four Old English Lyrics)", "RT V/30 No. 1", "1915–16"],
+    ["oldenglish2", "So White, So Soft, So Sweet Is She (Four Old English Lyrics)", "RT V/30 No. 2", "1915–16"],
+    ["oldenglish3", "Spring, the Sweet Spring (Four Old English Lyrics)", "RT V/30 No. 3", "1915–16", "", "nature"],
+    ["oldenglish4", "To Daffodils (Four Old English Lyrics)", "RT V/30 No. 4", "1915–16", "", "nature"],
+    ["lalune", "La lune blanche", "RT V/26", "1911", "", "nature"],
+    ["chansonautomne", "Chanson d'automne", "RT V/27", "1911", "", "nature"],
+    ["nightingalelyre", "The Nightingale Has a Lyre of Gold", "RT V/25", "1910", "", "nature"],
+    ["summerlandscape", "Summer Landscape", "RT V/24", "1902", "", "nature"],
+    ["ibrasil", "I-Brasil", "RT V/28", "1913"],
+    ["morningstar", "Avant que tu ne t'en ailles (Morning Star)", "RT V/31", "1919"],
+    ["blackroses", "Black Roses", "RT V/22", "1900"],
+    ["danishsongs", "Two Songs from the Danish (The Violet; Autumn)", "RT V/21", "1900", "", "nature"],
+    ["childrensongs", "Two Songs for Children (Little Birdie; The Streamlet's Slumber Song)", "RT V/29", "1913", "", "nature"],
+    ["heine", "Four Songs to Words by Heine", "RT V/11", "1890–91"],
+    ["imglueck", "Im Glück wir lachend gingen", "RT V/20", "1898"],
+    ["traumrosen", "Traum Rosen", "RT V/18", "1898"],
+    ["jeghorer", "Jeg hører i Natten", "RT V/23", "1901"],
+    ["pagen", "Pagen højt paa Taarnet sad", "RT V/17", "1895"],
+    ["nuages", "Nuages", "RT V/15", "1893", "", "nature"],
+    ["seljefloite", "Jeg hørte en nyskaaren Seljefløjte", "RT V/14", "1893"],
+    ["lysenaetter", "Lyse Nætter", "RT V/13", "1891", "", "nature"],
+    ["skogen", "Skogen gir susende langsom besked", "RT V/10", "1890", "", "nature"],
+    ["fortunio", "Chanson de Fortunio", "RT V/8", "1889"],
+    ["schnellerross", "O schneller mein Ross", "RT V/7", "1888"],
+    ["hochgebirgsleben", "Hochgebirgsleben", "RT V/6", "1888", "", "nature"],
+    ["braunaugen", "Zwei braune Augen", "RT V/3", "1885"],
+    ["overmountains", "Over the Mountains High", "RT V/2", "1885"],
+    ["fichtenbaum", "Der Fichtenbaum", "RT V/4", "", "", "nature"],
+    ["otherlips", "When Other Lips Shall Speak", "RT V/1", ""]
+  ]],
+  ["Part-songs", "chor", "", [
+    ["summerwater1", "To Be Sung of a Summer Night on the Water No. 1", "RT IV/5 No. 1", "1917", "", "nature"],
+    ["summerwater2", "To Be Sung of a Summer Night on the Water No. 2", "RT IV/5 No. 2", "1917", "", "nature"],
+    ["splendour", "The Splendour Falls on Castle Walls", "RT IV/6", "1923"],
+    ["craigddu", "On Craig Ddu", "RT IV/2", "1907", "", "nature"],
+    ["wanderersong", "Wanderer's Song", "RT IV/3", "1908"],
+    ["midsummersong", "Midsummer Song", "RT IV/4", "1908"],
+    ["germanpartsongs", "Six German Part-songs", "RT IV/1", "before 1887"]
+  ]],
+  ["Piano pieces", "key", "", [
+    ["prelude1", "Prelude No. 1", "RT IX/8 No. 1", "1923"],
+    ["prelude2", "Prelude No. 2", "RT IX/8 No. 2", "1923"],
+    ["prelude3", "Prelude No. 3", "RT IX/8 No. 3", "1923"],
+    ["pp5n1", "Mazurka for a Little Girl (Five Piano Pieces)", "RT IX/7 No. 1", "1922–23", "", "mazurka"],
+    ["pp5n2", "Waltz for a Little Girl (Five Piano Pieces)", "RT IX/7 No. 2", "1922–23", "", "waltz"],
+    ["pp5n3", "Waltz (Five Piano Pieces)", "RT IX/7 No. 3", "1922–23", "", "waltz"],
+    ["pp5n4", "Lullaby for a Modern Baby (Five Piano Pieces)", "RT IX/7 No. 4", "1922–23"],
+    ["pp5n5", "Toccata (Five Piano Pieces)", "RT IX/7 No. 5", "1922–23"],
+    ["harpsidance", "Dance for Harpsichord", "RT IX/6", "1919", "", "dance"],
+    ["zumcarnival", "Zum Carnival", "RT IX/1", "1885"],
+    ["pensees", "Pensées mélodieuses", "RT IX/2", ""],
+    ["sleighride", "Norwegian Sleigh Ride", "RT IX/3", ""],
+    ["badinage", "Badinage (Danse lente)", "RT IX/4", "", "", "dance"],
+    ["valse", "Valse", "RT IX/5 No. 1", "", "", "waltz"],
+    ["reverie", "Rêverie", "RT IX/5 No. 2", ""],
+    ["prestoleggiero", "Presto leggiero", "", ""]
+  ]],
+  ["Incidental music", "orch", "", [
+    ["hassan", "Hassan", "RT I/9", "1920–23"],
+    ["folkeraadet", "Folkeraadet", "RT I/5", "1897"],
+    ["zanoni", "Zanoni", "RT I/1", "1888"]
+  ]]
+]);

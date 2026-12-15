@@ -1,0 +1,263 @@
+{
+ "name": "Classical Music Listening List",
+ "eyebrow": "Classical music · listening list",
+  "toHear": false,
+ "slug": "classical-listening-list",
+ "artifacts": {
+  "main": "https://claude.ai/artifact/9Gco4mmLKrdDH71Hm2cpwJ",
+  "friends": "https://claude.ai/artifact/SnAmCd3ykpzXhBhkM7eZs5"
+ },
+ "terms": {
+  "artist": "composer",
+  "artists": "composers",
+  "work": "work",
+  "works": "works",
+  "piece": "piece",
+  "pieces": "pieces",
+  "recording": "recording",
+  "recordings": "recordings",
+  "form": "form",
+  "forms": "forms"
+ },
+ "eras": [
+  [
+   "medieval",
+   "Medieval",
+   "c. 1100–1400"
+  ],
+  [
+   "renaissance",
+   "Renaissance",
+   "1400–1600"
+  ],
+  [
+   "baroque",
+   "Baroque",
+   "1600–1750"
+  ],
+  [
+   "classical",
+   "Classical",
+   "1750–1820"
+  ],
+  [
+   "romantic",
+   "Romantic",
+   "1820–1890"
+  ],
+  [
+   "late",
+   "Late Romantic",
+   "1880–1920"
+  ],
+  [
+   "modern",
+   "Modern",
+   "1900–1960"
+  ],
+  [
+   "contemporary",
+   "Contemporary",
+   "1960–today"
+  ]
+ ],
+ "forms": [
+  [
+   "orch",
+   "Orchestral",
+   "Orchestral works"
+  ],
+  [
+   "conc",
+   "Concerto",
+   "Concertos"
+  ],
+  [
+   "cham",
+   "Chamber",
+   "Chamber music"
+  ],
+  [
+   "key",
+   "Keyboard",
+   "Keyboard music"
+  ],
+  [
+   "inst",
+   "Solo instrument",
+   "Solo instrument works"
+  ],
+  [
+   "chor",
+   "Choral",
+   "Choral works"
+  ],
+  [
+   "opera",
+   "Stage",
+   "Stage works"
+  ],
+  [
+   "song",
+   "Song",
+   "Songs"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "baroque",
+   "name": "Piano · Baroque & Classical",
+   "forms": [
+    "key"
+   ],
+   "eras": [
+    "medieval",
+    "renaissance",
+    "baroque",
+    "classical"
+   ]
+  },
+  {
+   "id": "romantic",
+   "name": "Piano · Romantic",
+   "forms": [
+    "key"
+   ],
+   "eras": [
+    "romantic",
+    "late"
+   ]
+  },
+  {
+   "id": "modern",
+   "name": "Piano · 20th century",
+   "forms": [
+    "key"
+   ],
+   "eras": [
+    "modern",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "symphonies",
+   "name": "Symphonies & orchestral",
+   "forms": [
+    "orch"
+   ],
+   "byYear": true
+  },
+  {
+   "id": "concertos",
+   "name": "Concertos",
+   "forms": [
+    "conc"
+   ],
+   "byYear": true
+  },
+  {
+   "id": "ensemble",
+   "name": "Ensemble & choral",
+   "forms": [
+    "cham",
+    "chor"
+   ],
+   "fallback": true
+  },
+  {
+   "id": "solo",
+   "name": "Solo instruments",
+   "forms": [
+    "inst"
+   ]
+  },
+  {
+   "id": "vocal",
+   "name": "Opera & song",
+   "forms": [
+    "song",
+    "opera"
+   ]
+  }
+ ],
+ "sortAs": {
+  "anon": "anonymous",
+  "hildegard": "hildegard",
+  "adamhalle": "adam de la halle",
+  "alfonso": "alfonso",
+  "dufay": "du fay",
+  "josquin": "josquin",
+  "strauss1": "strauss johann 1",
+  "strauss2": "strauss johann 2",
+  "fanny": "mendelssohn fanny",
+  "vaughanwilliams": "vaughan williams",
+  "barrios": "barrios",
+  "maxwelldavies": "maxwell davies",
+  "indy": "indy vincent d",
+  "saintgeorges": "saint georges"
+ },
+ "scores": {
+  "label": "Score",
+  "site": "IMSLP",
+  "search": "https://imslp.org/index.php?title=Special:Search&search=",
+  "freeIfDiedBy": 1971,
+  "always": [
+   "anon"
+  ]
+ },
+ "stars": {
+  "big": 5,
+  "small": 2,
+  "bigWorks": 30
+ },
+ "text": {
+  "searchPlaceholder": "Search composers, works, performers",
+  "headings": {
+   "catalogue": "The <em>whole repertoire</em>",
+   "ratings": "How you <em>rate</em>",
+   "lineage": "How ideas <em>travelled</em>"
+  },
+  "brand": "Classical music",
+  "intro": "<b>Top works</b> shows each composer's best-known works (their titles are set heavier), <b>Highlights</b> the essential ones and <b>All</b> everything curated; many composers also list their complete works. In an open work, labels such as <b>Ballet</b> or <b>Fugue &amp; canon</b> say what kind of piece it is: click one, or use Filters, to see every piece with it. The play button searches YouTube for the named recording; the index of composers jumps to any of them.",
+  "footer": "YouTube links search for the named recording. With Spotify connected, the Spotify button finds that exact album in your Spotify and remembers it; otherwise it opens a Spotify search. Scores link to IMSLP for composers whose music is in the public domain there.",
+  "friendsNote": "Your marks are saved only in this browser, so nobody else sees them.",
+  "promptSubject": "classical music"
+ },
+ "lineage": {
+  "yearPxBefore": [
+   1650,
+   2.2,
+   2
+  ],
+  "regions": [
+   [
+    "italy",
+    "Italy"
+   ],
+   [
+    "france",
+    "France & Low Countries"
+   ],
+   [
+    "german",
+    "German lands"
+   ],
+   [
+    "britain",
+    "Britain"
+   ],
+   [
+    "russia",
+    "Russia & Eastern Europe"
+   ],
+   [
+    "iberia",
+    "Iberia & Americas"
+   ],
+   [
+    "nordic",
+    "Nordic"
+   ]
+  ]
+ }
+}

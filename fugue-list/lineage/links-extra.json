@@ -1,0 +1,301 @@
+{
+"links": [
+{
+"id": "pachelbel-buxtehude-hexachordum",
+"from": "pachelbel",
+"to": "buxtehude",
+"type": "circle",
+"year": 1699,
+"idea": "Keyboard arias with variations, exchanged between the masters of Nuremberg and Lübeck.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"composer": "pachelbel",
+"work": "hexachordum"
+},
+"toPiece": {
+"composer": "buxtehude",
+"work": "bux250"
+},
+"listenFor": "Each of Pachelbel's six arias is a simple song followed by a handful of variations that keep its harmony while the figuration changes. Buxtehude's “La Capricciosa” runs the same plan to 32 variations on a popular tune, in dance styles from gigue to sarabande: the longest such set before Bach's Goldberg Variations.",
+"context": "Pachelbel dedicated Hexachordum Apollinis (1699) to Buxtehude and Ferdinand Tobias Richter, praising their friendly nature and hoping his son might study with one of them.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Hexachordum Apollinis (preface dated 20 November 1699).",
+"url": "https://en.wikipedia.org/wiki/Hexachordum_Apollinis"
+}
+},
+{
+"id": "fux-zelenka-vienna",
+"from": "fux",
+"to": "zelenka",
+"type": "taught",
+"year": 1716,
+"idea": "Strict counterpoint learned at the imperial court, for a career in Dresden church music.",
+"tags": [
+"strict-counterpoint",
+"stile-antico"
+],
+"fromPiece": {
+"composer": "fux",
+"work": "canonica",
+"year": 1719
+},
+"toPiece": {
+"composer": "zelenka",
+"work": "missa",
+"movement": "Kyrie and the closing fugues"
+},
+"listenFor": "Zelenka's late Missa Dei Patris alternates operatic solos with choruses in learned counterpoint, including strict fugues in the old style, the craft he had learned from Fux, carried into the galant 1740s.",
+"context": "Between 1716 and 1719, with the Dresden court's permission, Zelenka studied counterpoint with Fux in Vienna. A copy of Fux's Missa canonica with a dedication dated October 1719 was in the Dresden court church's collection.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Jan Dismas Zelenka (Grove-based summary; Hyperion notes).",
+"url": "https://en.wikipedia.org/wiki/Jan_Dismas_Zelenka"
+}
+},
+{
+"id": "vivaldi-bach-bwv1065",
+"from": "vivaldi",
+"to": "bach",
+"type": "studied",
+"year": 1735,
+"idea": "A violin concerto rewritten for four harpsichords and strings.",
+"tags": [
+"transcription",
+"keyboard-concerto"
+],
+"fromPiece": {
+"composer": "vivaldi",
+"work": "op3n10"
+},
+"toPiece": {
+"composer": "bach",
+"work": "bwv1065"
+},
+"listenFor": "Vivaldi's concerto for four violins passes the solos round the group. Bach hands each violin part to a harpsichord, so the four soloists answer each other in rippling keyboard figuration; in the slow movement the four instruments arpeggiate chords in four different patterns at once.",
+"context": "Bach made the arrangement in Leipzig, probably for his Collegium Musicum, where he and his sons played concertos for several harpsichords.",
+"confidence": "documented",
+"source": {
+"note": "Keyboard concertos by J.S. Bach (BWV 1065 after Op. 3 No. 10).",
+"url": "https://en.wikipedia.org/wiki/Keyboard_concertos_by_Johann_Sebastian_Bach"
+}
+},
+{
+"id": "bach-jcbach-family",
+"from": "bach",
+"to": "jcbach",
+"type": "family",
+"year": 1748,
+"idea": "The youngest son, taught at home, who turned away from his father's counterpoint.",
+"tags": [
+"galant"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "inventions"
+},
+"toPiece": {
+"composer": "jcbach",
+"work": "op7"
+},
+"listenFor": "The father's Inventions make two independent voices argue; the son's concertos give one voice a tune and the other a light accompaniment. The family craft is there in the clean part-writing, but the counterpoint is gone.",
+"context": "Johann Christian was fifteen when his father died in 1750; he had learned keyboard and composition at home, then continued with C.P.E. in Berlin.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Johann Christian Bach (biography).",
+"url": "https://en.wikipedia.org/wiki/Johann_Christian_Bach"
+}
+},
+{
+"id": "wfbach-mozart-fugues",
+"from": "wfbach",
+"to": "mozart",
+"type": "studied",
+"year": 1782,
+"idea": "Friedemann's fugues in Mozart's Bach collection.",
+"tags": [
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "wfbach",
+"work": "fugues"
+},
+"toPiece": {
+"composer": "mozart",
+"work": "k426"
+},
+"listenFor": "Mozart's C minor fugue for two pianos, written the year after his Bach studies, is stern and chromatic, with the subject inverted and in close [[stretto]] near the end: what the Bach family's fugues had taught him.",
+"context": "Mozart's letter of 10 April 1782 says he was collecting the fugues of the Bachs, “Sebastian as well as Emanuel and Friedemann”. Which Friedemann fugues he knew is not recorded.",
+"confidence": "documented",
+"ideaStatus": "unproven",
+"source": {
+"note": "Mozart to his father, 10 April 1782 (Digital Mozart Edition).",
+"url": "https://dme.mozarteum.at/DME/briefe/letter.php?mid=1233"
+}
+},
+{
+"id": "franck-debussy-class",
+"from": "franck",
+"to": "debussy",
+"type": "taught",
+"year": 1880,
+"idea": "The Franck school's [[cyclic form]], carried into Debussy's only string quartet.",
+"tags": [
+"cyclic-form",
+"string-quartet"
+],
+"fromPiece": {
+"composer": "franck",
+"work": "quintet"
+},
+"toPiece": {
+"composer": "debussy",
+"work": "quartet"
+},
+"listenFor": "Franck's Piano Quintet brings one theme back, transformed, in all three movements. Debussy's quartet does the same with its opening motif: it returns as the theme of the pizzicato scherzo and again, transformed, to drive the finale.",
+"context": "Debussy studied organ with Franck at the Paris Conservatoire, briefly; he never became one of Franck's devoted pupils.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Claude Debussy (biography: organ with César Franck).",
+"url": "https://en.wikipedia.org/wiki/Claude_Debussy"
+}
+},
+{
+"id": "wagner-hindemith-parody",
+"from": "wagner",
+"to": "hindemith",
+"type": "reacted",
+"year": 1925,
+"idea": "Against Wagnerian pathos: parody, and a turn to objective, useful music.",
+"tags": [
+"neoclassicism"
+],
+"fromPiece": {
+"composer": "wagner",
+"work": "hollander",
+"movement": "Overture"
+},
+"toPiece": {
+"composer": "hindemith",
+"work": "kammermusik"
+},
+"listenFor": "Wagner's overture paints the storm-tossed sea with heroic brass and swirling strings. Hindemith's wind quintet of 1922 is its opposite: crisp, short, motoric movements, cool timbres and dance rhythms, no grand gestures.",
+"context": "In the 1920s Hindemith, then a Frankfurt orchestral player, led the young generation's rejection of late-Romantic pathos, of which Wagner was the emblem. Around 1925 he wrote a parody for string quartet: the Flying Dutchman overture “as sight-read by a bad spa orchestra at seven in the morning by the well”, full of wrong notes and botched entries. In his own music he turned to the objective, contrapuntal and practical style of the Neue Sachlichkeit, as in the Kleine Kammermusik.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Hindemith's Flying Dutchman parody for string quartet (c. 1925).",
+"url": "https://en.wikipedia.org/wiki/Ouvert%C3%BCre_zum_%22Fliegenden_Holl%C3%A4nder%22,_wie_sie_eine_schlechte_Kurkapelle_morgens_um_7_am_Brunnen_vom_Blatt_spielt"
+}
+},
+{
+"id": "scriabin-rachmaninoff-1915",
+"from": "scriabin",
+"to": "rachmaninoff",
+"type": "championed",
+"year": 1915,
+"idea": "Scriabin's music carried on tour by his former classmate after his death.",
+"tags": [
+"keyboard-concerto"
+],
+"fromPiece": {
+"composer": "scriabin",
+"work": "pc"
+},
+"listenFor": "Scriabin's only piano concerto is lyrical and Chopinesque, far from his later ecstatic style; Rachmaninoff learned it to play in his memorial concerts.",
+"context": "After Scriabin's sudden death in April 1915, Rachmaninoff, his fellow pupil from Zverev's class, gave all-Scriabin recitals across Russia and played his concerto, partly to raise money for Scriabin's family.",
+"confidence": "documented",
+"source": {
+"note": "Rachmaninoff diary (Kyiv, Tbilisi, Baku recitals, 1915).",
+"url": "https://www.rachmaninoffdiary.com/diary-entry/solo-pianist?page=4"
+}
+},
+{
+"id": "schumann-ligeti-etudes",
+"from": "schumann",
+"to": "ligeti",
+"type": "studied",
+"year": 1985,
+"idea": "Schumann's keyboard technique, with its rhythmic illusions, behind Ligeti's études.",
+"tags": [
+"concert-etude"
+],
+"fromPiece": {
+"composer": "schumann",
+"work": "symphonic"
+},
+"toPiece": {
+"composer": "ligeti",
+"work": "etudes",
+"movement": "Book 1, No. 4 “Fanfares”"
+},
+"listenFor": "Schumann's Symphonic Études layer melody over driving figuration in one hand. In “Fanfares” an unbroken eight-note pattern (3+2+3) churns in one hand while horn-call fanfares in the other fall in and out of step with it.",
+"context": "Ligeti named Schumann, with Chopin and Debussy, as a presence behind his Études.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Hyperion notes on Ligeti's Études.",
+"url": "https://www.hyperion-records.co.uk/c.asp?c=C5913"
+}
+},
+{
+"id": "scarlatti-ligeti-etudes",
+"from": "scarlatti",
+"to": "ligeti",
+"type": "studied",
+"year": 1985,
+"idea": "Scarlatti's keyboard technique, crossing hands and racing repeated notes.",
+"tags": [
+"concert-etude"
+],
+"fromPiece": {
+"composer": "scarlatti",
+"work": "k141"
+},
+"toPiece": {
+"composer": "ligeti",
+"work": "etudes"
+},
+"listenFor": "Scarlatti's D minor sonata hammers rapid repeated notes; several of Ligeti's études likewise build their whole surface from one stubborn, high-speed figure, pushed to the limit of the hands.",
+"context": "Ligeti's notes name the keyboard techniques of Scarlatti and Schumann among the inevitable presences behind his Études.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Hyperion notes on Ligeti's Études.",
+"url": "https://www.hyperion-records.co.uk/c.asp?c=C5913"
+}
+},
+{
+"id": "scriabin-kapustin-op82",
+"from": "scriabin",
+"to": "kapustin",
+"type": "modelled",
+"year": 1997,
+"idea": "The Russian prelude cycle through all 24 keys.",
+"tags": [
+"key-cycle"
+],
+"fromPiece": {
+"composer": "scriabin",
+"work": "preludes"
+},
+"toPiece": {
+"composer": "kapustin",
+"work": "op82"
+},
+"listenFor": "Scriabin's Op. 11 compresses each key into a miniature; Kapustin's preludes are just as compact and characterful, but in a jazz idiom.",
+"context": "Schott names Scriabin, with Bach, Chopin and Shostakovich, among the models for Kapustin's Op. 82.",
+"confidence": "documented",
+"source": {
+"note": "Schott Music biography of Nikolai Kapustin.",
+"url": "https://schottmusiclondon.com/person/nikolai-kapustin"
+}
+}
+]
+}

@@ -1,0 +1,559 @@
+{
+"links": [
+{
+"id": "frescobaldi-bach-fiori",
+"from": "frescobaldi",
+"to": "bach",
+"type": "studied",
+"year": 1714,
+"idea": "The liturgical organ book: a Mass cycle for the organist, with Kyries in [[stile antico]] counterpoint and fugues that recombine their themes.",
+"tags": [
+"stile-antico"
+],
+"fromPiece": {
+"composer": "frescobaldi",
+"work": "fiori",
+"movement": "Messa della Domenica: Kyries and closing canzona"
+},
+"toPiece": {
+"composer": "bach",
+"work": "bwv552",
+"movement": "Fugue (“St Anne”)"
+},
+"listenFor": "In Frescobaldi's Sunday Mass the Kyries build four quiet voices on the plainchant Kyrie, and the closing [[canzona]] switches metre and rebuilds one theme in each new section. Bach's “St Anne” fugue does the same on a grand scale: a slow five-voice opening in long notes, a quicker section where a running theme joins the first subject, and a dancing 12/8 section where the first subject returns in the pedals under a third theme.",
+"context": "Bach owned a manuscript copy of Fiori musicali inscribed with his name and the year 1714; it was lost in the Second World War. Twenty-five years later he published Clavier-Übung III, his own organ Mass, framed by this prelude and fugue.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Bach's copy: Frescobaldi Thematic Catalogue. Model for Clavier-Übung III: Peter Williams, The Organ Music of J.S. Bach (2003), p. 388.",
+"url": "https://en.wikipedia.org/wiki/Clavier-%C3%9Cbung_III"
+}
+},
+{
+"id": "buxtehude-bach-lubeck",
+"from": "buxtehude",
+"to": "bach",
+"type": "met",
+"year": 1705,
+"idea": "The North German praeludium in the [[stylus fantasticus]]: free [[toccata]] passages that break into fugues and dissolve back out of them.",
+"tags": [
+"stylus-fantasticus"
+],
+"fromPiece": {
+"composer": "buxtehude",
+"work": "praeludium149"
+},
+"toPiece": {
+"composer": "bach",
+"work": "bwv532"
+},
+"listenFor": "Buxtehude's G minor praeludium is one continuous piece in four parts: a free opening, a fugue, a quick Allegro, and a slow second fugue (Largo), so free and strict writing keep taking turns. Bach keeps that alternation inside his prelude, two showy toccata sections around a dense [[alla breve]] in old-style counterpoint, but then gives the fugue a movement of its own: long, self-contained and no longer interrupted.",
+"context": "In October 1705 Arnstadt gave Bach four weeks' leave to hear Buxtehude in Lübeck; he stayed about four months. In February 1706 the church consistory rebuked him for the overstay and for strange harmonies in his hymn accompaniments. He already knew Buxtehude's music: as a boy of 12 to 15 he had copied the chorale fantasia “Nun freut euch” in organ tablature.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Arnstadt consistory minutes, 21 February 1706 (Bach-Dokumente II); Weimar organ tablature, ed. Maul and Wollny (Bärenreiter 2007).",
+"url": "https://www.barenreiter.co.uk/weimar-organ-tablature-j-s-bach-s-earliest-music-manuscripts.html"
+}
+},
+{
+"id": "buxtehude-bach-passacaglia",
+"from": "buxtehude",
+"to": "bach",
+"type": "studied",
+"year": 1708,
+"idea": "The organ [[ostinato]]: a short bass repeated under changing variations.",
+"tags": [
+"ostinato"
+],
+"fromPiece": {
+"composer": "buxtehude",
+"work": "passacaglia"
+},
+"toPiece": {
+"composer": "bach",
+"work": "passacaglia"
+},
+"listenFor": "Buxtehude's seven-note bass runs seven times in each of four keys (D minor, F major, A minor, D minor again), so the colour changes with the key. Bach's eight-bar bass starts alone in the pedals and never leaves C minor: the variety comes from texture, and for several variations in the middle the theme climbs out of the pedals into the hands. Then the first half of the bass becomes the subject of a fugue, which Buxtehude never does.",
+"context": "The first half of Bach's bass comes from a trio “en passacaille” by the French organist André Raison.",
+"confidence": "disputed",
+"dispute": "Many scholars see Buxtehude's three ostinato works (BuxWV 159–161) as the model. Others argue that Pachelbel's ciaconas shaped the form more and that Buxtehude's role is overstated.",
+"source": {
+"note": "Passacaglia and Fugue in C minor, BWV 582 (citing Spitta and later studies); De musica disserenda, on Pachelbel's Ciacona as model.",
+"url": "https://en.wikipedia.org/wiki/Passacaglia_and_Fugue_in_C_minor,_BWV_582"
+}
+},
+{
+"id": "fischer-bach-ariadne",
+"from": "fischer",
+"to": "bach",
+"type": "studied",
+"year": 1722,
+"idea": "A cycle of prelude–fugue pairs through the keys, made possible by [[well-tempered tuning]].",
+"tags": [
+"key-cycle",
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "fischer",
+"work": "ariadne",
+"movement": "Prelude and Fugue in E major"
+},
+"toPiece": {
+"composer": "bach",
+"work": "wtc2",
+"movement": "Fugue No. 9 in E major, BWV 878"
+},
+"listenFor": "Both fugues share the same six-note subject, the same key and four voices. Fischer's is short and plain, in long note values. Bach turns the same theme into a long, seamless fugue in which the entries increasingly overlap in [[stretto]].",
+"context": "C.P.E. Bach named “the Baden Kapellmeister Fischer” among the composers his father “loved and studied”. Bach took Fischer's E major subject outright for Book II, twenty years after completing his own cycle in Book I.",
+"confidence": "documented",
+"source": {
+"note": "C.P.E. Bach to Forkel, 13 January 1775; Terence Charlston on BWV 878 and its model (Clavichord International, 2020).",
+"url": "https://en.wikipedia.org/wiki/Ariadne_musica"
+}
+},
+{
+"id": "vivaldi-bach-transcriptions",
+"from": "vivaldi",
+"to": "bach",
+"type": "studied",
+"year": 1713,
+"idea": "The [[ritornello]] concerto rewritten for one keyboard player.",
+"tags": [
+"keyboard-concerto",
+"transcription"
+],
+"fromPiece": {
+"composer": "vivaldi",
+"work": "estro",
+"movement": "Concerto No. 9 in D, RV 230"
+},
+"toPiece": {
+"composer": "bach",
+"work": "bwv972",
+"movement": "Concerto in D, BWV 972"
+},
+"listenFor": "In Vivaldi's first movement the full strings ([[tutti]]) play a refrain that returns in new keys, with the solo violin racing in between. Bach gives both to one harpsichord and keeps all three movements: the left hand carries the bass and the refrain, the right hand the violin's figuration, and he fills out Vivaldi's thin texture with inner voices of his own.",
+"context": "Prince Johann Ernst of Saxe-Weimar came back from the Netherlands in 1713 with new Italian prints. Forkel (1802) wrote that Vivaldi's concertos “gave him the guidance he needed”; scholars now call Forkel's account oversimplified but not the debt.",
+"confidence": "documented",
+"source": {
+"note": "The transcriptions survive (BWV 972–987, 592–596); Forkel, Über J.S. Bachs Leben (1802).",
+"url": "https://en.wikipedia.org/wiki/Weimar_concerto_transcriptions_(Bach)"
+}
+},
+{
+"id": "zelenka-bach-dresden",
+"from": "zelenka",
+"to": "bach",
+"type": "met",
+"year": 1733,
+"idea": "Contact only. Bach knew Zelenka personally and valued him; no specific borrowing is documented.",
+"tags": [
+"stile-antico"
+],
+"fromPiece": {
+"composer": "zelenka",
+"work": "lamentations"
+},
+"toPiece": {
+"composer": "bach",
+"work": "bminor",
+"movement": "Kyrie (1733 Missa)"
+},
+"listenFor": "Two composers writing for the same Dresden court. Bach's 1733 Kyrie mixes its styles the way the court liked: a huge five-part choral fugue, an operatic duet for two sopranos (Christe), then a closing Kyrie in strict [[stile antico]]. Zelenka's Holy Week Lamentations bend each vocal line to the words of grief. Hear the shared taste; don't hear a borrowing.",
+"context": "C.P.E. Bach's 1775 letter lists Zelenka among the composers his father esteemed and knew personally. In July 1733 Bach sent the Kyrie and Gloria to the new Elector in Dresden, where Zelenka was the leading church composer.",
+"confidence": "documented",
+"ideaStatus": "unproven",
+"source": {
+"note": "C.P.E. Bach to Forkel, 13 January 1775 (Bach-Archiv Leipzig); Janice Stockigt on the 1733 Missa among Dresden Mass settings.",
+"url": "https://jsbach.de/bachs-welt/dokumente/1775-13-januar-hamburg-brief-c-p-e-bachs-j-n-forkel-goettingen"
+}
+},
+{
+"id": "palestrina-fux-gradus",
+"from": "palestrina",
+"to": "fux",
+"type": "studied",
+"year": 1725,
+"idea": "Palestrina's style as the norm of correct counterpoint, taught in graded [[species counterpoint|species]].",
+"tags": [
+"strict-counterpoint",
+"stile-antico"
+],
+"fromPiece": {
+"composer": "palestrina",
+"work": "marcelli",
+"movement": "Kyrie"
+},
+"toPiece": {
+"composer": "fux",
+"work": "canonica",
+"year": 1719
+},
+"listenFor": "In the Kyrie of the Missa Papae Marcelli six voices move mostly by step, and every dissonance is a passing note or a prepared suspension that resolves downward. Fux keeps that sound and adds a constraint: the Missa canonica is built on strict [[canon]], one voice copying another at a fixed distance.",
+"context": "Gradus ad Parnassum (1725) is a dialogue in which the master, “Aloysius” (Palestrina), teaches the pupil, “Josephus” (Fux).",
+"confidence": "documented",
+"source": {
+"note": "Fux, Gradus ad Parnassum (Vienna, 1725).",
+"url": "https://imslp.org/wiki/Gradus_ad_Parnassum_(Fux,_Johann_Joseph)"
+}
+},
+{
+"id": "fux-bach-species",
+"from": "fux",
+"to": "bach",
+"type": "reacted",
+"year": 1725,
+"idea": "Respect for the strict style, but not for the species drill: Bach taught counterpoint from figured bass, chorales and two-part fugues.",
+"tags": [
+"strict-counterpoint"
+],
+"fromPiece": {
+"composer": "fux",
+"work": "canonica",
+"year": 1719
+},
+"toPiece": {
+"composer": "bach",
+"work": "inventions",
+"movement": "Invention No. 1 in C"
+},
+"listenFor": "Fux's lines unfold against each other in long, even values, the sound his exercises train. Bach's first Invention is a complete piece in two voices from the first bar: one short motif, answered by the other hand, turned upside down ([[inversion]]) and run through sequences, all in about a minute and a half. It is the kind of model he gave pupils instead of exercises.",
+"context": "Fux's Gradus became the standard counterpoint course, and Bach esteemed Fux: C.P.E. Bach lists him first among the composers his father valued in later life. Yet C.P.E. writes that his father did not take pupils through “the dry species of counterpoint, as in Fux and others”. He started them on four-part [[figured bass]] and [[chorale]]s, then two-part fugues: teaching through real pieces, like the Inventions, whose title page promises “a strong foretaste of composition”.",
+"confidence": "documented",
+"source": {
+"note": "C.P.E. Bach to Forkel, 13 January 1775 (Bach-Archiv Leipzig); title page of the Inventions and Sinfonias (1723).",
+"url": "https://jsbach.de/bachs-welt/dokumente/1775-13-januar-hamburg-brief-c-p-e-bachs-j-n-forkel-goettingen"
+}
+},
+{
+"id": "fux-mozart-gradus",
+"from": "fux",
+"to": "mozart",
+"type": "treatise",
+"year": 1785,
+"idea": "Counterpoint against a [[cantus firmus]], absorbed in childhood and later taught to his own pupils.",
+"tags": [
+"strict-counterpoint",
+"fugal-finale"
+],
+"fromPiece": {
+"composer": "fux",
+"work": "canonica",
+"year": 1719
+},
+"toPiece": {
+"composer": "mozart",
+"work": "sym41",
+"movement": "IV. Molto allegro"
+},
+"listenFor": "The finale opens with the violins playing four long notes, C–D–F–E, a motto that behaves like a [[cantus firmus]]. Fugal passages keep adding themes against it, and in the coda all five themes sound together in [[invertible counterpoint]], each heard on top and underneath in turn.",
+"context": "Mozart owned a copy of the Gradus and annotated it; his father is said to have taught him from it. In 1785–86 he taught counterpoint to the English composer Thomas Attwood, whose lesson books survive.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Johann Joseph Fux (Mozart's annotated copy); Study materials for Thomas Attwood, KV Anh. H 1,02 (Mozarteum).",
+"url": "https://kv.mozarteum.at/en/work/study-materials-for-thomas-attwood-5920"
+}
+},
+{
+"id": "fux-beethoven-gradus",
+"from": "fux",
+"to": "beethoven",
+"type": "treatise",
+"year": 1793,
+"idea": "[[Species counterpoint]] as the core of Beethoven's training in Vienna.",
+"tags": [
+"strict-counterpoint",
+"fugal-finale"
+],
+"fromPiece": {
+"composer": "fux",
+"work": "canonica",
+"year": 1719
+},
+"toPiece": {
+"composer": "beethoven",
+"work": "hammerklavier",
+"movement": "IV. Fuga a tre voci, con alcune licenze"
+},
+"listenFor": "After a slow, searching introduction the fugue subject leaps a tenth, trills, and races off in a long run. Beethoven puts it through every learned device: backwards ([[retrograde]]), upside down ([[inversion]]) and in longer notes ([[augmentation]]). Meanwhile he breaks the voice-leading rules a species student must keep, with wide leaps, harsh clashes and trills in every voice. The heading's “some licences” admits as much.",
+"context": "Haydn gave Beethoven counterpoint lessons from the Gradus in 1793, and Albrechtsberger continued them. From 1809 Beethoven compiled his own extracts from Fux and other theorists to teach Archduke Rudolph.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Beethoven-Haus Bonn, on the Gradus and Beethoven's counterpoint studies.",
+"url": "https://www.beethoven.de/en/media/view/5513608255504384"
+}
+},
+{
+"id": "bach-wfbach-klavierbuchlein",
+"from": "bach",
+"to": "wfbach",
+"type": "taught",
+"year": 1720,
+"idea": "Keyboard composition taught through graded pieces written for the pupil: preludes, two- and three-part inventions.",
+"tags": [
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "inventions"
+},
+"toPiece": {
+"composer": "wfbach",
+"work": "fugues"
+},
+"listenFor": "In the three-part Sinfonias each voice enters in turn and keeps its own line to the end, in a piece of two or three minutes. W.F.'s Eight Fugues, finished in 1778 when fugue was old-fashioned, keep that compact, clear voice-leading in short keyboard pieces “without pedal”, in eight different keys from C major to F minor.",
+"context": "The Klavierbüchlein, begun at Köthen on 22 January 1720, holds early versions of the Inventions and Sinfonias and eleven preludes from WTC I, some partly in Friedemann's hand.",
+"confidence": "documented",
+"source": {
+"note": "Klavierbüchlein für Wilhelm Friedemann Bach (Yale, Beinecke Library).",
+"url": "https://en.wikipedia.org/wiki/Klavierb%C3%BCchlein_f%C3%BCr_Wilhelm_Friedemann_Bach"
+}
+},
+{
+"id": "bach-cpebach-concerto",
+"from": "bach",
+"to": "cpebach",
+"type": "taught",
+"year": 1733,
+"idea": "The keyboard as concerto soloist, learned at home.",
+"tags": [
+"keyboard-concerto"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "brandenburg",
+"movement": "No. 5 in D, I. Allegro"
+},
+"toPiece": {
+"composer": "cpebach",
+"work": "wq23"
+},
+"listenFor": "Near the end of Brandenburg 5's first movement the orchestra stops and the harpsichord plays a long solo [[cadenza]], about three minutes alone: the moment the continuo player becomes the star. C.P.E.'s D minor concerto starts where that leaves off: the opening [[ritornello]] is built from jagged themes and leaping lines, and the harpsichord is a full, virtuoso soloist from its first entry, a dramatic intensity far from the polite concertos of his Berlin colleagues.",
+"context": "C.P.E. wrote that he never had any teacher in composition or keyboard but his father. His estate catalogue dates his first concerto (Wq 1) “Leipzig 1733”, written while he still lived at home. Forkel reports that Bach played the concertos for several harpsichords with his two elder sons.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "C.P.E. Bach, autobiography (1773); estate catalogue NV 1790, p. 26.",
+"url": "https://www.cpebach.org/pdfs/introductions/III-9-1-Intro.pdf"
+}
+},
+{
+"id": "cpebach-jcbach-berlin",
+"from": "cpebach",
+"to": "jcbach",
+"type": "taught",
+"year": 1750,
+"idea": "Concerto writing passed between brothers; J.C. turns it [[galant style|galant]].",
+"tags": [
+"keyboard-concerto",
+"galant"
+],
+"fromPiece": {
+"composer": "cpebach",
+"work": "wq23"
+},
+"toPiece": {
+"composer": "jcbach",
+"work": "op7"
+},
+"listenFor": "C.P.E.'s themes leap and lurch. J.C.'s Op. 7 concertos keep the same [[tutti]]–solo plan but let the themes run in balanced four-bar phrases over a light accompaniment, so the solo part sounds like an aria without words.",
+"context": "After their father's death in 1750, the fifteen-year-old J.C. went to Berlin to study with C.P.E. until about 1754, then to Italy, and in 1762 to London.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Johann Christian Bach, biographical entry (Encyclopedia.com).",
+"url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/johann-christian-bach"
+}
+},
+{
+"id": "jcbach-mozart-london",
+"from": "jcbach",
+"to": "mozart",
+"type": "met",
+"year": 1764,
+"idea": "The galant keyboard concerto: Mozart's first concertos are J.C. Bach sonatas re-cut as concertos.",
+"tags": [
+"keyboard-concerto",
+"galant"
+],
+"fromPiece": {
+"title": "J.C. Bach: Six Sonatas, Op. 5 (No. 2 in D)",
+"year": 1766,
+"external": true,
+"q": "Johann Christian Bach Sonata Op. 5 No. 2 D major"
+},
+"toPiece": {
+"composer": "mozart",
+"work": "pcarr",
+"movement": "K. 107 No. 1 in D"
+},
+"listenFor": "J.C.'s D major sonata is a two-handed keyboard piece: a bright Allegro, a singing Andante, a minuet. Mozart frames each movement with a string [[ritornello]] made from the sonata's own themes and leaves most of the keyboard writing almost as it was, so you hear how little a galant sonata needs to become a concerto.",
+"context": "In London in 1764 the eight-year-old Mozart met J.C., then music master to Queen Charlotte; Nannerl later remembered the two playing a sonata together, taking turns bar by bar, the boy on Bach's knee. In April 1782 Mozart told his father that “the English Bach” had died: “a loss to the musical world!”",
+"confidence": "documented",
+"source": {
+"note": "Mozart to his father, 10 April 1782 (Digital Mozart Edition); Piano Concertos K. 107.",
+"url": "https://dme.mozarteum.at/DME/briefe/letter.php?mid=1233"
+}
+},
+{
+"id": "bach-vanswieten-berlin",
+"from": "bach",
+"to": "vanswieten",
+"type": "championed",
+"year": 1775,
+"idea": "Bach's fugues carried from Berlin to Vienna.",
+"tags": [
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc2"
+},
+"listenFor": "",
+"context": "As Austrian ambassador in Berlin (1770–77) van Swieten collected manuscripts of Bach and Handel, probably through Bach's pupil Kirnberger, and took them to Vienna when he became Imperial Librarian. In Berlin he also commissioned C.P.E. Bach's six string symphonies, Wq 182 (1773).",
+"confidence": "documented",
+"source": {
+"note": "Gottfried van Swieten (biography).",
+"url": "https://en.wikipedia.org/wiki/Gottfried_van_Swieten"
+}
+},
+{
+"id": "vanswieten-mozart-sundays",
+"from": "vanswieten",
+"to": "mozart",
+"type": "circle",
+"year": 1782,
+"idea": "Sunday sessions at which “nothing is played but Handel and Bach”.",
+"tags": [
+"prelude-fugue"
+],
+"toPiece": {
+"composer": "mozart",
+"work": "k405"
+},
+"listenFor": "Each of Bach's keyboard voices goes to one string player, so you can follow the four lines of a fugue by instrument and hear the [[stretto]] entries pile up in different colours.",
+"context": "Mozart to his father, 10 April 1782: every Sunday at noon at van Swieten's, where he was making a collection of Bach fugues, “Sebastian as well as Emanuel and Friedemann”. The string-trio set K. 404a is of doubtful authorship and is left out.",
+"confidence": "documented",
+"source": {
+"note": "Mozart to his father, 10 April 1782; Yo Tomita on K. 405 and K. 404a.",
+"url": "https://www.qub.ac.uk/tomita/bmc1996/KV405art.html"
+}
+},
+{
+"id": "bach-mozart-k394",
+"from": "bach",
+"to": "mozart",
+"type": "studied",
+"year": 1782,
+"idea": "Prelude and fugue taken into Mozart's own keyboard writing.",
+"tags": [
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc2"
+},
+"toPiece": {
+"composer": "mozart",
+"work": "k394"
+},
+"listenFor": "The prelude opens in bare octaves like an organ and runs on in free, improvised-sounding flourishes; then comes a stately three-voice fugue, Andante maestoso, that slows to Adagio for its last two bars. It is the WTC pairing of free prelude and strict fugue, in Mozart's hand.",
+"context": "Mozart to Nannerl, 20 April 1782: Constanze, hearing the Bach and Handel fugues he brought home from van Swieten's, “wants to hear nothing but fugues”, and he wrote this one for her.",
+"confidence": "documented",
+"source": {
+"note": "Mozart to his sister, 20 April 1782.",
+"url": "https://projekt-gutenberg.org/authors/wolfgang-amadeus-mozart/books/mozarts-briefe/chapter/119"
+}
+},
+{
+"id": "bach-beethoven-neefe",
+"from": "bach",
+"to": "beethoven",
+"type": "studied",
+"year": 1783,
+"idea": "The WTC as the young Beethoven's daily diet, and fugue as the goal of a sonata.",
+"tags": [
+"prelude-fugue",
+"fugal-finale"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc1"
+},
+"toPiece": {
+"composer": "beethoven",
+"work": "op110",
+"movement": "III. Adagio – Arioso dolente – Fuga"
+},
+"listenFor": "The finale alternates a lament (an [[arioso]]) with a fugue. When the fugue comes back the second time its subject is upside down ([[inversion]]); then it is heard in shorter notes ([[diminution]]) and longer ones ([[augmentation]]) at once, before the counterpoint melts into a blazing chordal ending. The devices are the WTC's; the drama is Beethoven's.",
+"context": "Neefe's report in Cramer's Magazin der Musik (1783), the first printed notice of Beethoven, says the boy plays mainly the Well-Tempered Clavier, which Neefe had given him. In 1801 Beethoven called Bach the “immortal god of harmony” when offering to help Bach's last surviving daughter.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Neefe in Magazin der Musik I (1783); Beethoven to Breitkopf & Härtel, 22 April 1801 (Beethoven-Haus Bonn).",
+"url": "https://www.themorgan.org/music-manuscripts-and-printed-music/113222"
+}
+},
+{
+"id": "bach-mendelssohn-matthew",
+"from": "bach",
+"to": "mendelssohn",
+"type": "championed",
+"year": 1829,
+"idea": "The St Matthew Passion revived, and with it the oratorio told in [[recitative]] and punctuated by [[chorale]]s.",
+"tags": [
+"chorale",
+"bach-revival",
+"oratorio"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "matthew"
+},
+"toPiece": {
+"composer": "mendelssohn",
+"work": "op36"
+},
+"listenFor": "In Bach's Passion a tenor Evangelist tells the story in recitative and the congregation's chorales stop to reflect on it. Paulus works the same way: the narration is sung in recitative, chorales interrupt the action, and the overture is built on the chorale “Wachet auf”.",
+"context": "On 11 March 1829 the twenty-year-old Mendelssohn conducted the Berlin Singakademie in the first performance since Bach's death, heavily cut. His teacher Zelter owned a copy of the score. Paulus followed in 1836.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Celia Applegate, Bach in Berlin (2005); Musical Borrowing database on Paulus.",
+"url": "https://chmtl.indiana.edu/borrowing/records/2099"
+}
+},
+{
+"id": "bach-chopin-preludes",
+"from": "bach",
+"to": "chopin",
+"type": "studied",
+"year": 1838,
+"idea": "The 24-key cycle without fugues: a book of miniatures through every key.",
+"tags": [
+"key-cycle"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc1",
+"movement": "Prelude No. 1 in C"
+},
+"toPiece": {
+"composer": "chopin",
+"work": "preludes",
+"movement": "No. 1 in C"
+},
+"listenFor": "Both C major openers repeat a single figure over changing harmony: Bach's a calm broken chord, one pattern per bar; Chopin's a surging one, over in well under a minute. Then follow the keys: Bach climbs by semitone (C major, C minor, C♯ major…), Chopin moves round the [[circle of fifths]], each major followed by its [[relative minor]] (C major, A minor, G major, E minor…).",
+"context": "Chopin had the Well-Tempered Clavier with him in Majorca in the winter of 1838–39 and finished the Preludes there, writing to Pleyel that he had completed them “on your little piano”.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Jim Samson, “Chopin”, Grove Music Online; Chopin's letter to Pleyel.",
+"url": "https://en.wikipedia.org/wiki/Preludes_(Chopin)"
+}
+}
+]
+}

@@ -1,0 +1,22 @@
+{
+ "wtc1": {
+  "history": "Bach compiled the first book in Köthen in 1722, partly from pieces he had written to teach his son Wilhelm Friedemann. ‘Well-tempered’ means a tuning in which every key is usable, and the book proves it by using all 24.",
+  "listen": "Start with the C major pair. The prelude is nothing but broken chords, so all the interest is in the harmony as it darkens and comes home. In each fugue, learn the subject while it is heard alone, then follow it as it passes from voice to voice: the C minor fugue has three voices, the slow C♯ minor fugue has five. The preludes range from finger exercises to arias; the one in E♭ minor is among the gravest."
+ },
+ "goldberg": {
+  "history": "Published in 1741 as the fourth part of Bach's Clavier-Übung, for a harpsichord with two keyboards. The story that it was written to soothe a count's sleepless nights, with the young Goldberg playing, comes from Forkel's biography of 1802 and is doubted.",
+  "listen": "The variations do not vary the aria's melody but its bass line and harmony, so listen to the bass of the aria first. They come in groups of three: a free piece, a brilliant one with crossing hands, then a canon. Variation 16 is a French overture that opens the second half, variation 25 is a long chromatic adagio in the minor, and variation 30 is a quodlibet that weaves in two folk songs. Then the aria returns unchanged, and sounds different after the journey."
+ },
+ "brandenburg": {
+  "history": "Bach sent the six concertos to the Margrave of Brandenburg in 1721 in a handsome presentation copy; most were probably written earlier. The score seems to have lain unused in the Margrave's library until his death.",
+  "listen": "Each concerto has its own line-up. No. 2 sets a high trumpet against recorder, oboe and violin. No. 3 is for strings alone, in three groups of three, and its slow movement is just two chords. No. 5 gives the harpsichord, normally an accompanist, a long solo cadenza in the first movement, which makes it an ancestor of the keyboard concerto. No. 6 has no violins at all: two violas lead."
+ },
+ "bminor": {
+  "history": "The Kyrie and Gloria were sent in 1733 to the Elector of Saxony in Dresden with a request for a court title. Bach completed the full Mass only in 1748–49, mostly by reworking earlier music, and never heard it whole.",
+  "listen": "After four bars of solemn outcry, the opening Kyrie is a long five-voice fugue. In the Credo, hear the contrast between the hushed ‘Crucifixus’, built over a bass line that repeats and sinks step by step, and the explosion of ‘Et resurrexit’ straight after it. The Sanctus is in six voices. The final ‘Dona nobis pacem’ repeats the music of the ‘Gratias’ from the Gloria, rising to the trumpets."
+ },
+ "matthew": {
+  "history": "Probably first performed on Good Friday 1727 in the St Thomas Church in Leipzig, to a text by Picander built around chapters 26 and 27 of Matthew's Gospel. Bach revised it in 1736, the version usually heard today.",
+  "listen": "Three layers alternate: the Evangelist tells the story in recitative, soloists reflect on it in arias, and chorales answer for the congregation. Listen for the ‘halo’ of sustained strings around the words of Jesus, and for the moment it disappears, at his last cry on the cross. One chorale melody, ‘O Haupt voll Blut und Wunden’, returns five times in different harmonies. The alto aria ‘Erbarme dich’, with solo violin, follows Peter's denial. In the opening chorus two choirs question and answer each other while a third group of sopranos floats a chorale above them."
+ }
+}

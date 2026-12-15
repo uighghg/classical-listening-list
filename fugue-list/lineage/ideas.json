@@ -1,0 +1,879 @@
+{
+ "ideas": [
+  {
+   "id": "key-cycle",
+   "name": "24-key cycle",
+   "summary": "One piece in every major and minor key, gathered into a single book. It begins as proof that a tuning can play everywhere and as a teaching anthology, and becomes a form of its own: a cycle of contrasting characters.",
+   "origin": {
+    "composer": "fischer",
+    "work": "ariadne",
+    "note": "Fischer's Ariadne musica (1702): 20 prelude–fugue pairs across most of the keys."
+   },
+   "steps": {
+    "fischer-bach-ariadne": "Bach completes the cycle: all 24 keys, rising by semitone, each prelude paired with a fugue.",
+    "bach-chopin-preludes": "Chopin drops the fugues, orders the keys round the circle of fifths with each relative minor, and shrinks some pieces to a few bars.",
+    "chopin-scriabin-op11": "Scriabin follows Chopin's order exactly, key by key.",
+    "bach-hindemith-ludus": "Hindemith rebuilds the cycle on his own ranking of the twelve notes, with interludes as bridges.",
+    "bach-shostakovich-op87": "Shostakovich restores the fugues but keeps Chopin's circle of fifths.",
+    "bach-kapustin-op82": "Kapustin keeps the prelude-and-fugue pairs and translates them into jazz.",
+    "shostakovich-kapustin-op82": "…taking Shostakovich's cycle as a recent Russian model.",
+    "scriabin-kapustin-op82": "…and Scriabin's compact Russian preludes as another."
+   },
+   "family": "counterpoint"
+  },
+  {
+   "id": "prelude-fugue",
+   "name": "Prelude and fugue",
+   "summary": "A free, improvisatory prelude followed by a strict fugue: the keyboard pairing Bach made canonical. Later composers use it to show learning, to honour Bach, or to test their own language against his.",
+   "origin": {
+    "composer": "bach",
+    "work": "wtc1",
+    "note": "Rooted in the North German praeludium; fixed by Bach's Well-Tempered Clavier (1722)."
+   },
+   "steps": {
+    "corelli-bach-bwv579": "Bach takes an Italian trio-sonata theme and builds a full organ fugue on it.",
+    "bach-wfbach-klavierbuchlein": "Bach teaches the craft to his eldest son through pieces written for him.",
+    "fischer-bach-ariadne": "Fischer's short pairs give Bach a model and a subject.",
+    "bach-vanswieten-berlin": "Van Swieten carries Bach's fugues from Berlin to Vienna.",
+    "vanswieten-mozart-sundays": "Mozart plays and arranges them at van Swieten's Sunday sessions.",
+    "bach-mozart-k394": "Mozart writes his own prelude and fugue in Bach's manner.",
+    "wfbach-mozart-fugues": "Friedemann's fugues join Mozart's Bach collection.",
+    "bach-beethoven-neefe": "The WTC becomes the young Beethoven's daily study; fugue later crowns his sonatas.",
+    "bach-schumann-fugues": "Schumann writes fugues on Bach's own name as Romantic discipline.",
+    "bach-franck-pcf": "Franck inserts a chorale between prelude and fugue and binds them cyclically.",
+    "reger-hindemith": "Reger's fugues pass a living contrapuntal craft to Hindemith.",
+    "bach-hindemith-ludus": "Hindemith writes a modern counterpart to the WTC.",
+    "bach-shostakovich-op87": "Shostakovich answers the WTC with 24 preludes and fugues.",
+    "bach-kapustin-op82": "Kapustin writes real fugues in a jazz idiom."
+   },
+   "family": "counterpoint"
+  },
+  {
+   "id": "strict-counterpoint",
+   "name": "Strict (species) counterpoint",
+   "summary": "Counterpoint learned in graded steps against a cantus firmus, with Palestrina's style as the norm. Fux's Gradus ad Parnassum (1725) made it the standard course; the Viennese Classics, Bruckner and the Moscow school all passed through it, while Bach pointedly taught differently.",
+   "origin": {
+    "composer": "palestrina",
+    "work": "marcelli",
+    "note": "Palestrina's style, codified by Fux in Gradus ad Parnassum (1725)."
+   },
+   "steps": {
+    "josquin-palestrina-benedicta": "Before Palestrina became the norm, he built Masses on Josquin's motets.",
+    "palestrina-fux-gradus": "Fux turns Palestrina's style into a graded course of species.",
+    "fux-zelenka-vienna": "Fux teaches Zelenka in Vienna.",
+    "fux-bach-species": "Bach esteems Fux but skips the species, teaching from real pieces.",
+    "fux-haydn-gradus": "Haydn teaches himself from the Gradus.",
+    "fux-mozart-gradus": "Mozart learns and teaches from it; the Jupiter finale shows the craft.",
+    "fux-beethoven-gradus": "Beethoven works through the Gradus with Haydn and later teaches from it.",
+    "haydn-beethoven-lessons": "Haydn's lessons pass the method on directly.",
+    "zelter-mendelssohn-lessons": "Zelter drills the Mendelssohn children in the North German tradition.",
+    "sechter-schubert-lesson": "Schubert seeks a fugue lesson in his last weeks.",
+    "sechter-bruckner-lessons": "Sechter's six-year course shapes Bruckner's symphonic counterpoint.",
+    "taneyev-rachmaninoff": "Taneyev makes strict counterpoint the core of the Moscow school.",
+    "taneyev-scriabin": "…teaching Scriabin…",
+    "taneyev-medtner": "…and guiding Medtner."
+   },
+   "family": "counterpoint"
+  },
+  {
+   "id": "stile-antico",
+   "name": "Stile antico",
+   "summary": "The old church style of Palestrina, kept alive on purpose long after it went out of fashion: smooth vocal lines, long notes and prepared dissonance. It signals timelessness and the sacred, from Frescobaldi's organ Masses to Ligeti's homage.",
+   "origin": {
+    "composer": "palestrina",
+    "work": "marcelli",
+    "note": "Palestrina and the Roman polyphonic tradition."
+   },
+   "steps": {
+    "frescobaldi-bach-fiori": "Frescobaldi's organ Masses give Bach a model for Clavier-Übung III.",
+    "fux-zelenka-vienna": "Zelenka learns the strict style in Vienna for Dresden's church.",
+    "palestrina-fux-gradus": "Fux makes Palestrina the teaching norm.",
+    "zelenka-bach-dresden": "Bach writes old-style movements for the Dresden court where Zelenka works.",
+    "palestrina-bach-sinenomine": "Bach arranges a Palestrina Mass and writes his own stile antico Credo.",
+    "palestrina-wagner-stabat": "Wagner edits Palestrina for Romantic performance.",
+    "palestrina-bruckner-osjusti": "Bruckner writes in a pure mode for the Cecilian reformers.",
+    "frescobaldi-ligeti-omaggio": "Ligeti pays homage to Frescobaldi's chromatic ricercar with all twelve notes."
+   },
+   "family": "counterpoint"
+  },
+  {
+   "id": "fugal-finale",
+   "name": "Fugue as climax",
+   "summary": "In the Classical era the fugue moves from church to chamber and symphony, often as the finale that crowns a work. It becomes a test of mastery: learned counterpoint fused with sonata drama.",
+   "origin": {
+    "composer": "haydn",
+    "work": "op20",
+    "note": "Haydn's Op. 20 quartets (1772), three of which end with fugues."
+   },
+   "steps": {
+    "fux-haydn-gradus": "Haydn's self-taught counterpoint flowers in the Op. 20 fugues.",
+    "haydn-mozart-op20": "The teenage Mozart ends two quartets with fugues the next year.",
+    "bach-beethoven-neefe": "Beethoven, raised on the WTC, makes fugue the goal of late sonatas.",
+    "fux-mozart-gradus": "Mozart crowns his last symphony with a five-theme contrapuntal finale.",
+    "haydn-mozart-quartets": "Mozart fuses fugue and sonata in a quartet finale.",
+    "fux-beethoven-gradus": "Beethoven's Hammerklavier fugue measures itself against the rules, “with some licences”.",
+    "handel-beethoven-consecration": "Beethoven writes a festive fugue in Handel's manner.",
+    "sechter-bruckner-lessons": "Bruckner combines fugue and chorale in a symphonic finale."
+   },
+   "family": "counterpoint"
+  },
+  {
+   "id": "keyboard-concerto",
+   "name": "Keyboard concerto",
+   "summary": "The keyboard leaves the continuo to become the soloist. Vivaldi's ritornello concerto supplies the frame; Bach moves it to the keyboard; his sons make it a genre; Mozart inherits it from J.C. Bach, and it lives on to Ravel and Rachmaninoff.",
+   "origin": {
+    "composer": "vivaldi",
+    "work": "estro",
+    "note": "Vivaldi's ritornello concertos, L'estro armonico (1711)."
+   },
+   "steps": {
+    "vivaldi-bach-transcriptions": "Bach puts whole Vivaldi concertos under one pair of hands.",
+    "bach-cpebach-concerto": "After Brandenburg 5's harpsichord cadenza, C.P.E. writes his first concerto at home.",
+    "vivaldi-bach-bwv1065": "Bach turns four solo violins into four harpsichords.",
+    "cpebach-jcbach-berlin": "C.P.E. teaches his young brother, who will make the concerto galant.",
+    "jcbach-mozart-london": "Mozart's first concertos are J.C. Bach sonatas re-cut.",
+    "mozart-beethoven-k491": "Beethoven's C minor concerto answers Mozart's.",
+    "scriabin-rachmaninoff-1915": "Rachmaninoff plays his late classmate's concerto in memorial concerts.",
+    "rachmaninoff-medtner-dedications": "Two exiled Russians answer each other with concertos.",
+    "mozart-ravel-concerto": "Ravel models his slow movement on Mozart…",
+    "saintsaens-ravel-concerto": "…and his brilliant outer movements on Saint-Saëns."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "concerto-grosso",
+   "name": "Concerto grosso",
+   "summary": "A small group of soloists set against the full band in contrasting sections. Corelli fixed the model in Rome; Handel adopted it in London; Stravinsky revived it via Bach's Brandenburgs.",
+   "origin": {
+    "composer": "corelli",
+    "work": "op6",
+    "note": "Corelli's Concerti grossi, Op. 6 (published 1714)."
+   },
+   "steps": {
+    "corelli-handel-rome": "Handel, having worked with Corelli in Rome, publishes twelve concerti grossi as his own Op. 6.",
+    "bach-stravinsky-dumbarton": "Stravinsky writes a little concerto “in the style of the Brandenburgs”."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "trio-sonata",
+   "name": "Trio sonata",
+   "summary": "Two treble instruments over a bass: the core chamber genre of the Baroque, perfected by Corelli. His model was answered by Vivaldi and honoured in France by Couperin.",
+   "origin": {
+    "composer": "corelli",
+    "work": "op3n4",
+    "note": "Corelli's trio sonatas, Opp. 1–4 (1681–94)."
+   },
+   "steps": {
+    "corelli-vivaldi-folia": "Vivaldi's first opus copies Corelli's format down to the closing Folia.",
+    "corelli-couperin-apotheose": "Couperin brings the Italian trio sonata to France with Corelli as its hero."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "stylus-fantasticus",
+   "name": "Stylus fantasticus",
+   "summary": "The free, improvisatory style of 17th-century keyboard music: sudden changes of tempo and texture, flourishes and short fugal sections, played with flexible time. It runs from Frescobaldi's toccatas through Froberger to the North German praeludium and the young Bach.",
+   "origin": {
+    "composer": "frescobaldi",
+    "work": "toccate",
+    "note": "Frescobaldi's toccatas (1615) and his call for flexible tempo."
+   },
+   "steps": {
+    "frescobaldi-froberger-rome": "Froberger brings the free Italian toccata north.",
+    "froberger-bach-suite": "Bach copies Froberger as a boy; the free, expressive tombeau joins the suite.",
+    "buxtehude-bach-lubeck": "Buxtehude's multi-section praeludium shapes Bach's organ preludes."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "chorale-fantasia",
+   "name": "Chorale fantasia",
+   "summary": "A Lutheran hymn tune taken phrase by phrase and spun into a long, virtuoso organ fantasy. Born in the Sweelinck school, it peaks in Hamburg and Lübeck, passes to Bach and is revived by Reger.",
+   "origin": {
+    "composer": "sweelinck",
+    "work": "chromatica",
+    "note": "Sweelinck's fantasias and chorale variations, carried to Hamburg by his pupils."
+   },
+   "steps": {
+    "sweelinck-scheidemann": "Scheidemann brings Sweelinck's fantasia to Hamburg.",
+    "scheidemann-reincken": "Reincken inherits the post and the style.",
+    "reincken-bach-hamburg": "Bach copies Reincken as a teenager and improvises for him in 1720.",
+    "bach-reger-alpha": "Reger revives the chorale fantasia on a late-Romantic organ."
+   },
+   "family": "sacred"
+  },
+  {
+   "id": "chorale",
+   "name": "Chorale and chorale prelude",
+   "summary": "The Lutheran hymn as a building block: harmonised, set as an organ prelude, or placed in an oratorio as the voice of the congregation. Bach's practice became the model for 19th-century composers looking back.",
+   "origin": {
+    "composer": "pachelbel",
+    "work": "magnificat",
+    "note": "Central German organ tradition (Pachelbel and his pupils)."
+   },
+   "steps": {
+    "pachelbel-jchristophbach": "Pachelbel teaches the Central German organ craft to J.C. Bach of Ohrdruf.",
+    "jchristophbach-bach-ohrdruf": "He passes it to his younger brother Sebastian.",
+    "bach-fanny-wtc": "Fanny ends her piano cycle Das Jahr with a Bach-style chorale prelude.",
+    "bach-mendelssohn-matthew": "Mendelssohn revives the Passion and builds Paulus around chorales.",
+    "bach-franck-pcf": "Franck places a chorale at the centre of a piano prelude and fugue."
+   },
+   "family": "sacred"
+  },
+  {
+   "id": "ostinato",
+   "name": "Ostinato, passacaglia and folia",
+   "summary": "Variations over a bass or chord pattern that keeps repeating. From Corelli's Folia to Brahms's symphonic passacaglia, the fixed ground becomes a way to build large forms from small means.",
+   "origin": {
+    "text": "Dance grounds of the 16th–17th centuries: the folia, passacaglia and chaconne."
+   },
+   "steps": {
+    "corelli-vivaldi-folia": "Vivaldi answers Corelli's Folia with his own.",
+    "buxtehude-bach-passacaglia": "Bach's organ passacaglia follows Buxtehude's (or Pachelbel's) ostinato works.",
+    "bach-brahms-passacaglia": "Brahms builds a symphonic finale on a bass from a Bach cantata.",
+    "corelli-rachmaninoff-folia": "Rachmaninoff varies Corelli's Folia for modern piano."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "variation",
+   "name": "Theme and variations",
+   "summary": "One theme kept recognisable while its figuration, character and mood change. The Romantic variation becomes personal: conversations between friends and lovers, and tributes to older masters.",
+   "origin": {
+    "composer": "pachelbel",
+    "work": "hexachordum",
+    "note": "Keyboard arias with variations of the late 17th century."
+   },
+   "steps": {
+    "pachelbel-buxtehude-hexachordum": "Pachelbel dedicates his aria variations to Buxtehude.",
+    "mozart-chopin-laci": "Chopin makes his name varying a Mozart duet.",
+    "cschumann-schumann-impromptus": "Robert varies a theme by Clara.",
+    "schumann-cschumann-op20": "Clara varies Robert's theme and adds her own.",
+    "cschumann-brahms-op9": "Brahms varies the same theme, quoting Clara.",
+    "handel-brahms-variations": "Brahms crowns 25 variations on Handel with a fugue.",
+    "chopin-busoni-op22": "Busoni varies a Chopin prelude and ends with a fugue.",
+    "chopin-rachmaninoff-op22": "Rachmaninoff varies the same prelude.",
+    "corelli-rachmaninoff-folia": "Rachmaninoff varies Corelli's Folia."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "keyboard-suite",
+   "name": "Keyboard suite",
+   "summary": "A sequence of stylised dances (allemande, courante, sarabande, gigue) for one keyboard player. Froberger fixed the German form, the French clavecinists refined it, and Ravel revived it as a memorial.",
+   "origin": {
+    "composer": "froberger",
+    "work": "tombeau",
+    "note": "Froberger's suites, mid-17th century."
+   },
+   "steps": {
+    "froberger-bach-suite": "Bach keeps Froberger's dance sequence and adds a large prelude.",
+    "couperin-bach-bergeries": "Couperin's rondeau enters the Bach household.",
+    "couperin-ravel-tombeau": "Ravel revives the French suite in memory of fallen friends."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "sonata",
+   "name": "The piano sonata",
+   "summary": "The multi-movement keyboard sonata as the central genre of instrumental argument, from C.P.E. Bach's expressive sonatas through Haydn and Beethoven to the Romantic and Russian sonata.",
+   "origin": {
+    "composer": "cpebach",
+    "work": "prussian",
+    "note": "C.P.E. Bach's Prussian Sonatas (1742)."
+   },
+   "steps": {
+    "cpebach-haydn-sonatas": "Haydn learns from C.P.E. Bach's sonatas at the keyboard.",
+    "haydn-beethoven-lessons": "Beethoven's first sonatas, dedicated to Haydn, start from his model.",
+    "beethoven-schubert-d959": "Schubert follows a Beethoven rondo-finale plan in his last sonatas.",
+    "schumann-brahms-neuebahnen": "Schumann hails Brahms's orchestral-sounding sonatas.",
+    "taneyev-medtner": "Medtner builds one-movement sonatas with Taneyev's counterpoint."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "galant",
+   "name": "Galant style",
+   "summary": "The light, tuneful style of the mid-18th century: singing melodies in balanced phrases over simple accompaniment. Bach's youngest son became its master and passed it to Mozart.",
+   "origin": {
+    "text": "Italian opera and the mid-18th-century courts."
+   },
+   "steps": {
+    "bach-jcbach-family": "J.C. Bach grows up with his father's counterpoint and leaves it behind.",
+    "cpebach-jcbach-berlin": "In Berlin his brother's concertos teach him the genre.",
+    "jcbach-mozart-london": "In London he passes the galant concerto to the boy Mozart."
+   },
+   "family": "style"
+  },
+  {
+   "id": "string-quartet",
+   "name": "String quartet",
+   "summary": "Four equal voices in conversation. Haydn made the genre; Mozart and Beethoven deepened it; later composers measured themselves against Beethoven's late quartets and reshaped the form cyclically.",
+   "origin": {
+    "composer": "haydn",
+    "work": "op33",
+    "note": "Haydn's quartets, Op. 20 (1772) and Op. 33 (1781)."
+   },
+   "steps": {
+    "haydn-mozart-op20": "Mozart follows Haydn's fugal finales (or Viennese habit).",
+    "haydn-mozart-quartets": "Mozart dedicates six quartets to Haydn.",
+    "beethoven-mendelssohn-op13": "Mendelssohn absorbs late Beethoven at eighteen.",
+    "beethoven-fanny-quartet": "Fanny opens her quartet slowly, as late Beethoven does.",
+    "franck-debussy-class": "Debussy's quartet takes up the Franck school's cyclic form.",
+    "debussy-ravel-quartet": "Ravel models his quartet on Debussy's.",
+    "bartok-ligeti-quartet": "Ligeti writes “Bartók's seventh quartet”."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "symphony",
+   "name": "The symphony after Beethoven",
+   "summary": "The symphony as the summit of instrumental music, and the problem every later composer had to face: how to write one after Beethoven.",
+   "origin": {
+    "composer": "beethoven",
+    "work": "sym9",
+    "note": "Mozart's and Beethoven's symphonies."
+   },
+   "steps": {
+    "mozart-schubert-sym5": "Schubert writes a Mozartian symphony at nineteen.",
+    "schubert-schumann-great": "Schumann rediscovers Schubert's “Great” C major and writes his own.",
+    "wagner-bruckner-dedication": "Bruckner brings Wagner's orchestra into the symphony.",
+    "beethoven-brahms-sym1": "Brahms finally writes “Beethoven's Tenth”."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "oratorio",
+   "name": "The choral oratorio",
+   "summary": "The large sacred drama for chorus, soloists and orchestra in Handel's English manner, revived and transformed in Vienna and in Mendelssohn's Germany.",
+   "origin": {
+    "composer": "handel",
+    "work": "messiah",
+    "note": "Handel's English oratorios (1730s–50s)."
+   },
+   "steps": {
+    "handel-haydn-creation": "Haydn hears Handel in London and writes The Creation.",
+    "bach-mendelssohn-matthew": "Mendelssohn revives the Passion and models Paulus on it.",
+    "handel-mendelssohn-israel": "Mendelssohn edits Handel and writes Elijah."
+   },
+   "family": "sacred"
+  },
+  {
+   "id": "bach-revival",
+   "name": "Reviving old music",
+   "summary": "Performing, editing and transcribing the music of dead masters, above all Bach and Handel, turned the past into a living repertoire. Each revival reshaped the reviver's own music.",
+   "origin": {
+    "composer": "bach",
+    "work": "matthew",
+    "note": "The circles of van Swieten in Vienna and the Singakademie in Berlin."
+   },
+   "steps": {
+    "handel-mozart-requiem": "Mozart arranges Handel for van Swieten and borrows him for the Requiem.",
+    "bach-zelter-singakademie": "Zelter keeps Bach's choral music alive in Berlin.",
+    "bach-fanny-wtc": "Fanny plays the WTC by heart at thirteen.",
+    "zelter-mendelssohn-lessons": "Zelter passes the tradition to the Mendelssohn children.",
+    "bach-mendelssohn-matthew": "Mendelssohn revives the St Matthew Passion.",
+    "handel-mendelssohn-israel": "Mendelssohn edits Handel's Israel in Egypt.",
+    "bach-schumann-fugues": "Schumann makes the WTC “daily bread”.",
+    "bach-liszt-bach": "Liszt transcribes Bach and writes on his name.",
+    "bach-brahms-passacaglia": "Brahms builds a symphony finale on a Bach bass.",
+    "bach-busoni-chaconne": "Busoni's Bach transcriptions fill the concert halls.",
+    "bach-reger-alpha": "Reger calls Bach the beginning and end of all music."
+   },
+   "family": "style"
+  },
+  {
+   "id": "transcription",
+   "name": "Transcription",
+   "summary": "Rewriting music for another medium, to study it, to spread it, or to show off. From Bach's Vivaldi arrangements to Liszt's and Busoni's piano versions, transcription is both a way of learning and a way of championing.",
+   "origin": {
+    "composer": "vivaldi",
+    "work": "estro",
+    "note": "Bach's Weimar transcriptions of Italian concertos (1713–14)."
+   },
+   "steps": {
+    "vivaldi-bach-transcriptions": "Bach learns the Italian concerto by arranging it.",
+    "vivaldi-bach-bwv1065": "Bach arranges Vivaldi again, for four harpsichords.",
+    "beethoven-wagner-ninth": "The young Wagner arranges Beethoven's Ninth for piano.",
+    "beethoven-liszt-symphonies": "Liszt puts all nine Beethoven symphonies on the piano.",
+    "mozart-liszt-donjuan": "Liszt retells Don Giovanni as a piano fantasy.",
+    "palestrina-wagner-stabat": "Wagner edits Palestrina for Romantic choirs.",
+    "schubert-liszt-wanderer": "Liszt arranges Schubert's songs and Wanderer Fantasy.",
+    "bach-liszt-bach": "Liszt transcribes Bach's organ works.",
+    "bach-busoni-chaconne": "Busoni turns Bach's violin Chaconne into a piano monument."
+   },
+   "family": "style"
+  },
+  {
+   "id": "piano-method",
+   "name": "Piano method",
+   "summary": "A school of keyboard technique handed from teacher to pupil and codified in books: from C.P.E. Bach's Versuch through Beethoven and Czerny to Liszt.",
+   "origin": {
+    "composer": "cpebach",
+    "work": "kenner",
+    "note": "C.P.E. Bach, Versuch über die wahre Art das Clavier zu spielen (1753)."
+   },
+   "steps": {
+    "beethoven-czerny-lessons": "Beethoven teaches the boy Czerny.",
+    "cpebach-czerny-versuch": "…starting him on C.P.E. Bach's Versuch.",
+    "czerny-liszt-lessons": "Czerny teaches the young Liszt."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "concert-etude",
+   "name": "Concert étude",
+   "summary": "The technical study turned into a finished concert piece: one problem per piece, made into poetry. Chopin set the model; Liszt, Debussy and Ligeti reinvented it.",
+   "origin": {
+    "composer": "chopin",
+    "work": "etudes",
+    "note": "Chopin's Études Op. 10 (1833) and Op. 25 (1837)."
+   },
+   "steps": {
+    "chopin-liszt-etudes": "Liszt, dedicatee of Op. 10, gives each study a title and a scene.",
+    "chopin-debussy-etudes": "Debussy dedicates his études to Chopin and names each by its problem.",
+    "schumann-ligeti-etudes": "Ligeti draws on Schumann's rhythmic layering…",
+    "scarlatti-ligeti-etudes": "…Scarlatti's racing figures…",
+    "chopin-ligeti-etudes": "…Chopin's single-pattern études…",
+    "debussy-ligeti-etudes": "…and Debussy's sonority."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "nocturne",
+   "name": "Nocturne",
+   "summary": "A night piece for piano: a singing melody, ornamented like an aria, over wide pedalled arpeggios. Field invented it, Chopin made it his own, and Fauré carried it into the 20th century.",
+   "origin": {
+    "composer": "field",
+    "work": "nocturnes",
+    "note": "Field's first nocturnes (1812)."
+   },
+   "steps": {
+    "field-chopin-nocturne": "Chopin takes Field's model and adds bel canto ornament and drama.",
+    "field-liszt-preface": "Liszt republishes Field and explains the genre's origin.",
+    "chopin-faure-nocturne": "Fauré writes thirteen nocturnes after Chopin, gradually leaving him behind."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "character-piece",
+   "name": "Lyric character piece",
+   "summary": "The short Romantic piano piece with a mood or a portrait: song without words, album leaf, musical portrait.",
+   "origin": {
+    "text": "Early Romantic piano miniatures (Field, Schubert, Mendelssohn)."
+   },
+   "steps": {
+    "fanny-mendelssohn-songs": "Fanny's songs, under Felix's name, share the lyric style of his Songs Without Words.",
+    "chopin-schumann-hats-off": "Schumann paints Chopin in a pastiche nocturne in Carnaval."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "cyclic-form",
+   "name": "Cyclic form",
+   "summary": "Themes that return, transformed, across the movements of a work, binding it into one arc. From Schubert's Wanderer and late Beethoven to Liszt's sonata and the French school of Franck, Debussy and Ravel.",
+   "origin": {
+    "composer": "schubert",
+    "work": "wanderer",
+    "note": "Schubert's Wanderer Fantasy (1822) and Beethoven's late quartets."
+   },
+   "steps": {
+    "beethoven-mendelssohn-op13": "Mendelssohn binds a quartet with one motto, after late Beethoven.",
+    "schubert-liszt-wanderer": "Liszt fuses a whole sonata into one movement of transforming themes.",
+    "alkan-franck-gps": "Franck's organ symphony recalls its themes in the finale.",
+    "franck-debussy-class": "Debussy's quartet transforms one motif through every movement.",
+    "bach-franck-pcf": "Franck binds prelude, chorale and fugue cyclically.",
+    "debussy-ravel-quartet": "Ravel makes the returns even more overt."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "programme-music",
+   "name": "Programme music and its opponents",
+   "summary": "Music that tells a story or paints a poem, against music that argues in purely musical terms. Liszt's symphonic poem split the Romantic world in two.",
+   "origin": {
+    "composer": "liszt",
+    "work": "preludes",
+    "note": "Liszt's symphonic poems (Weimar, 1850s)."
+   },
+   "steps": {
+    "liszt-brahms-manifesto": "Brahms and Joachim declare against the New German School.",
+    "liszt-saintsaens-samson": "Saint-Saëns brings the symphonic poem to France."
+   },
+   "family": "ensemble"
+  },
+  {
+   "id": "chromatic-harmony",
+   "name": "Chromatic harmony",
+   "summary": "Harmony that slides by half-steps and delays resolution, loosening the pull of the key. Liszt and Wagner pushed it to Tristan; Bruckner and Bartók took it in different directions.",
+   "origin": {
+    "composer": "liszt",
+    "work": "faust",
+    "note": "Liszt's and Wagner's harmony of the 1840s–50s."
+   },
+   "steps": {
+    "liszt-wagner-harmony": "Wagner admits his harmony changed after knowing Liszt's.",
+    "wagner-bruckner-dedication": "Bruckner brings Wagner's sound into the symphony.",
+    "wagner-liszt-gondola": "Liszt's late memorial strips harmony to bare chords.",
+    "liszt-bartok-essays": "Bartók hails Liszt's late harmony as the future."
+   },
+   "family": "style"
+  },
+  {
+   "id": "music-drama",
+   "name": "Music drama",
+   "summary": "Opera as continuous drama in which orchestra and voice are one, theorised by Wagner from Beethoven's example, and answered by Debussy with an opposite ideal.",
+   "origin": {
+    "composer": "beethoven",
+    "work": "sym9",
+    "note": "Beethoven's Ninth, read by Wagner as the end of the symphony."
+   },
+   "steps": {
+    "beethoven-wagner-ninth": "Wagner reads the Ninth's choral finale as the road to music drama.",
+    "wagner-debussy-reaction": "Debussy turns away: quiet voices, a withdrawn orchestra, silence at the climax."
+   },
+   "family": "sacred"
+  },
+  {
+   "id": "modal-harmony",
+   "name": "Modal harmony revived",
+   "summary": "The church modes of chant and Renaissance polyphony brought back into 19th- and 20th-century harmony, for purity or for colour.",
+   "origin": {
+    "text": "Gregorian chant and Renaissance polyphony, revived by the Cecilian movement and the École Niedermeyer."
+   },
+   "steps": {
+    "palestrina-bruckner-osjusti": "Bruckner writes a motet entirely in the Lydian mode.",
+    "faure-ravel-teacher": "Fauré's modal harmony passes to Ravel."
+   },
+   "family": "sacred"
+  },
+  {
+   "id": "piano-colour",
+   "name": "Piano as colour",
+   "summary": "The piano used for shimmering sound rather than line: high arpeggios, pedal haze, added-note chords. Liszt's late water pieces opened the way to impressionism.",
+   "origin": {
+    "composer": "liszt",
+    "work": "an3n4",
+    "note": "Liszt's Les jeux d'eaux à la Villa d'Este (1877)."
+   },
+   "steps": {
+    "liszt-ravel-jeuxdeau": "Ravel borrows Liszt's fountains and turns them into play of light.",
+    "debussy-ligeti-etudes": "Ligeti's slow haze of chords recalls Debussy's sound world."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "solo-symphony",
+   "name": "The keyboard as orchestra",
+   "summary": "Symphonic ambition for one player: concertos and symphonies without orchestra, or concertos so vast the piano becomes part of a symphony.",
+   "origin": {
+    "composer": "alkan",
+    "work": "concerto",
+    "note": "Alkan's Symphony and Concerto for solo piano (1857)."
+   },
+   "steps": {
+    "alkan-franck-gps": "Franck writes an organ symphony and dedicates it to Alkan.",
+    "alkan-busoni-champion": "Busoni champions Alkan and writes a seventy-minute concerto."
+   },
+   "family": "keyboard"
+  },
+  {
+   "id": "quotation",
+   "name": "Quotation and homage",
+   "summary": "A phrase from another composer's work set inside one's own, as a message, a memorial or a farewell.",
+   "origin": {
+    "text": "A Romantic habit, from Schumann onward."
+   },
+   "steps": {
+    "beethoven-schumann-fantasie": "Schumann quotes Beethoven's song cycle in a fantasy for Beethoven's monument.",
+    "wagner-shostakovich-sym15": "Shostakovich quotes Wagner's fate motif in his last symphony…",
+    "beethoven-shostakovich-op147": "…and the Moonlight Sonata in his last work."
+   },
+   "family": "style"
+  },
+  {
+   "id": "french-modern",
+   "name": "The new French music",
+   "summary": "A French style defined against German weight: clarity, colour, modal harmony and restraint. It grew from Saint-Saëns's teaching, defined itself against Wagner, and reached Bartók and Stravinsky.",
+   "origin": {
+    "composer": "saintsaens",
+    "work": "pc2",
+    "note": "Saint-Saëns, the Société nationale (1871) and the École Niedermeyer."
+   },
+   "steps": {
+    "saintsaens-faure-niedermeyer": "Saint-Saëns teaches Fauré modern music at the Niedermeyer school.",
+    "wagner-debussy-reaction": "Debussy defines his opera against Wagner.",
+    "faure-ravel-teacher": "Fauré teaches Ravel.",
+    "debussy-bartok-1907": "Debussy becomes one of Bartók's two roots.",
+    "stravinsky-ravel-clarens": "Stravinsky and Ravel exchange chamber-song ideas at Clarens.",
+    "debussy-stravinsky-tombeau": "Stravinsky writes his memorial for Debussy."
+   },
+   "family": "style"
+  },
+  {
+   "id": "neoclassicism",
+   "name": "Neoclassicism",
+   "summary": "After Romanticism, a turn back to Baroque and Classical forms, clarity and objectivity, in a modern harmonic language.",
+   "origin": {
+    "text": "A reaction against late Romanticism after 1914."
+   },
+   "steps": {
+    "couperin-ravel-tombeau": "Ravel revives the French Baroque suite.",
+    "scarlatti-bartok-edition": "Bartók edits Scarlatti and writes percussive, clear piano music.",
+    "wagner-hindemith-parody": "Hindemith mocks Wagner and turns to objective music.",
+    "mozart-ravel-concerto": "Ravel writes a concerto in Mozart's spirit.",
+    "bach-stravinsky-dumbarton": "Stravinsky writes a concerto on the Brandenburg model."
+   },
+   "family": "style"
+  },
+  {
+   "id": "venetian",
+   "name": "Venetian splendour",
+   "family": "sacred",
+   "summary": "Choirs, soloists and instruments set against one another and joined in blazes of sound at St Mark's, Venice, around 1600. Schütz carries the style north, first as Gabrieli's pupil and then by borrowing Monteverdi's newer, more intimate manner.",
+   "origin": {
+    "composer": "gabrieli",
+    "work": "inecclesiis",
+    "note": "Giovanni Gabrieli's music for St Mark's, Venice, the high point of the [[polychoral]] tradition."
+   },
+   "steps": {
+    "lassus-gabrieli-munich": "Gabrieli learns his craft at Lassus's Munich court before returning to Venice.",
+    "gabrieli-schutz-venice": "Schütz studies with Gabrieli and brings choirs in dialogue to Dresden, in German.",
+    "monteverdi-schutz-esstehgott": "On a second visit Schütz takes Monteverdi's newer [[concertato]] duets almost note for note."
+   }
+  },
+  {
+   "id": "english-heritage",
+   "name": "The English inheritance",
+   "family": "style",
+   "summary": "From Tallis and Byrd through Dowland and Purcell, a line of English music that others kept returning to: Sweelinck and Handel in its own time, then the 20th-century revival of Holst, Vaughan Williams and Britten, who wanted an English music not borrowed from Germany.",
+   "origin": {
+    "composer": "tallis",
+    "work": "miserere",
+    "note": "Tallis and the Tudor Chapel Royal."
+   },
+   "steps": {
+    "tallis-byrd-chapel": "Byrd learns from Tallis in the Chapel Royal; they publish together and Byrd mourns him in song.",
+    "dowland-sweelinck-lachrimae": "Dowland's Lachrimae crosses the North Sea and becomes keyboard variations in Amsterdam.",
+    "purcell-handel-tedeum": "The newly arrived Handel learns English ceremonial style from Purcell.",
+    "elgar-vaughanwilliams-enigma": "Elgar shows that an English composer can speak with a European voice.",
+    "holst-vaughanwilliams-critics": "Holst and Vaughan Williams become each other's chief critics.",
+    "tallis-vaughanwilliams-fantasia": "Vaughan Williams finds a Tallis psalm tune and makes a new English string sound from it.",
+    "purcell-holst-fairyqueen": "Holst and his students bring a lost Purcell score back to life.",
+    "byrd-vaughanwilliams-mass": "A Tudor-style Mass for the Westminster Cathedral revival of Byrd.",
+    "elgar-walton-crown": "Walton inherits Elgar's ceremonial manner.",
+    "purcell-britten-chacony": "Britten answers Purcell's ground bass on the 250th anniversary of his death.",
+    "purcell-britten-guide": "A Purcell tune becomes a guide to the whole orchestra.",
+    "dowland-britten-lachrymae": "Britten circles a Dowland song and reveals it only at the end."
+   }
+  },
+  {
+   "id": "opera-reform",
+   "name": "Opera as drama",
+   "family": "sacred",
+   "summary": "Gluck's reform: no showy, repeated arias, the chorus and orchestra serving the story, the music following the words. Mozart learns from it, Berlioz worships it, and Wagner, the next great reformer, rearranges Gluck for his own stage.",
+   "origin": {
+    "composer": "gluck",
+    "work": "alceste",
+    "note": "Gluck's Alceste (1767), whose printed preface set out the reform."
+   },
+   "steps": {
+    "gluck-mozart-idomeneo": "Mozart writes his first great serious opera in Gluck's shadow, chorus and orchestra driving the drama.",
+    "gluck-wagner-iphigenie": "Wagner, Dresden Kapellmeister, adapts Gluck for German audiences.",
+    "gluck-berlioz-orphee": "Berlioz restores Orphée for Paris with Pauline Viardot."
+   }
+  },
+  {
+   "id": "italian-opera",
+   "name": "Italian opera, Naples to Puccini",
+   "family": "sacred",
+   "summary": "Two centuries of the Italian singing stage, handed from father to son, master to pupil and rival to rival: Neapolitan beginnings, Rossini's comedies built on Mozart's orchestra, Donizetti and Verdi, then Puccini, who measured himself against Verdi, Massenet and his old roommate Mascagni.",
+   "origin": {
+    "composer": "ascarlatti",
+    "work": "omicidio",
+    "note": "Alessandro Scarlatti and the Neapolitan opera and oratorio around 1700."
+   },
+   "steps": {
+    "ascarlatti-scarlatti-eagle": "Domenico starts in his father's world of opera and church music.",
+    "mozart-rossini-tedeschino": "Rossini learns his orchestra from Haydn and Mozart scores.",
+    "rossini-donizetti-stabat": "Rossini hands the stage to Donizetti, who carries comic opera on.",
+    "rossini-verdi-liberame": "Verdi honours Rossini and finds the seed of his Requiem.",
+    "verdi-puccini-aida": "Aida turns the young Puccini to opera.",
+    "mascagni-puccini-milan": "Puccini's old roommate sets the fashion for verismo.",
+    "massenet-puccini-manon": "Puccini sets Massenet's heroine again, as an Italian."
+   }
+  },
+  {
+   "id": "bel-canto",
+   "name": "Bel canto",
+   "family": "sacred",
+   "summary": "The long, ornamented, breathing melody of Rossini, Bellini and Donizetti. It leaves the opera house through the piano, in Chopin's nocturnes and Liszt's fantasies, and even the young Wagner admired it.",
+   "origin": {
+    "composer": "bellini",
+    "work": "norma",
+    "note": "Bellini's Norma (1831) and its aria “Casta diva”."
+   },
+   "steps": {
+    "rossini-bellini-puritani": "Rossini, settled in Paris, guides Bellini's last opera.",
+    "bellini-chopin-cantilena": "Chopin makes the piano sing like Bellini's sopranos.",
+    "donizetti-liszt-lucia": "Liszt turns the Lucia sextet into a piano showpiece.",
+    "bellini-liszt-hexameron": "Six pianists, Chopin among them, vary a march from I puritani.",
+    "bellini-wagner-norma": "The young Wagner praises Bellini and writes an aria for Norma."
+   }
+  },
+  {
+   "id": "grand-opera",
+   "name": "Grand opera",
+   "family": "sacred",
+   "summary": "The Paris spectacle of the 1830s to 1860s: five acts, history, crowds, ballet. Meyerbeer perfects it; Wagner copies it, then defines his music drama against it; Verdi takes it on and gives it new depth.",
+   "origin": {
+    "composer": "meyerbeer",
+    "work": "huguenots",
+    "note": "Meyerbeer's Les Huguenots (1836)."
+   },
+   "steps": {
+    "weber-meyerbeer-vogler": "Meyerbeer and Weber, fellow pupils, set out to remake opera in Paris and Germany.",
+    "meyerbeer-wagner-rienzi": "Wagner's first success is grand opera, staged with Meyerbeer's help.",
+    "meyerbeer-wagner-reaction": "Wagner turns on Meyerbeer and builds music drama against grand opera.",
+    "meyerbeer-verdi-doncarlos": "Verdi beats Meyerbeer at his own genre."
+   }
+  },
+  {
+   "id": "romantic-opera",
+   "name": "German Romantic opera",
+   "family": "sacred",
+   "summary": "Weber's Freischütz makes opera German: forests, the supernatural and an orchestra that tells the story. Wagner grows up on it, Berlioz fights to stage it properly in Paris, and Mahler completes Weber's last comedy.",
+   "origin": {
+    "composer": "weber",
+    "work": "freischutz",
+    "note": "Weber's Der Freischütz (Berlin, 1821)."
+   },
+   "steps": {
+    "weber-meyerbeer-vogler": "Weber and Meyerbeer study together under Vogler.",
+    "weber-berlioz-freischutz": "Berlioz dresses Freischütz for the Paris Opéra.",
+    "weber-wagner-euryanthe": "Wagner brings Weber's remains home to Dresden.",
+    "weber-mahler-pintos": "Mahler completes Weber's unfinished comedy."
+   }
+  },
+  {
+   "id": "operetta",
+   "name": "Operetta",
+   "family": "sacred",
+   "summary": "Light, satirical opera with spoken dialogue and dance tunes, born in Offenbach's Paris and taken up in Vienna by Johann Strauss and in London by Sullivan.",
+   "origin": {
+    "composer": "offenbach",
+    "work": "orphee",
+    "note": "Offenbach's Bouffes-Parisiens, from 1855."
+   },
+   "steps": {
+    "offenbach-sullivan-coxandbox": "An Offenbach farce inspires Sullivan's first comic opera.",
+    "offenbach-strauss2-operetta": "Offenbach's Vienna successes push Strauss onto the stage."
+   }
+  },
+  {
+   "id": "paganini-caprice",
+   "name": "Paganini's caprice",
+   "family": "keyboard",
+   "summary": "One violinist's wizardry, and one 12-bar theme, provoke a century of piano music: Liszt and Schumann translate the caprices into studies, and Brahms and Rachmaninoff build variation sets on the last of them.",
+   "origin": {
+    "composer": "paganini",
+    "work": "caprices",
+    "note": "Paganini's 24 Caprices for solo violin, published in 1820."
+   },
+   "steps": {
+    "paganini-schumann-op3": "Schumann hears Paganini in 1830 and sets the caprices as piano studies.",
+    "paganini-liszt-etudes": "Liszt resolves to become the Paganini of the piano.",
+    "paganini-brahms-op35": "Brahms writes 28 variations on the 24th Caprice.",
+    "paganini-rachmaninoff-rhapsody": "Rachmaninoff turns the theme upside down for his most famous tune."
+   }
+  },
+  {
+   "id": "orchestration",
+   "name": "The orchestra as palette",
+   "family": "ensemble",
+   "summary": "Orchestration becomes an art of its own: Berlioz writes the treatise, Rimsky-Korsakov teaches it, Strauss updates it, and composers prove their mastery by dressing other people's music, from Bach and Weber to Mussorgsky's Pictures.",
+   "origin": {
+    "composer": "berlioz",
+    "work": "fantastique",
+    "note": "Berlioz's Symphonie fantastique (1830) and his Treatise on Instrumentation (1844)."
+   },
+   "steps": {
+    "weber-berlioz-freischutz": "Berlioz orchestrates Weber's piano rondo for the Paris Opéra.",
+    "berlioz-rstrauss-treatise": "Strauss updates Berlioz's treatise for the Wagnerian orchestra.",
+    "rimsky-stravinsky-teacher": "Rimsky-Korsakov teaches Stravinsky the art.",
+    "mussorgsky-ravel-pictures": "Ravel makes Mussorgsky's piano suite an orchestral showpiece.",
+    "bach-schoenberg-stanne": "Schoenberg colours Bach's organ fugue so every entry is heard.",
+    "bach-webern-ricercar": "Webern breaks Bach's line into points of colour."
+   }
+  },
+  {
+   "id": "twelve-tone",
+   "name": "Beyond the key",
+   "family": "style",
+   "summary": "Schoenberg pushes Wagner's chromaticism and Brahms's motivic work until the home key dissolves, then invents the [[twelve-tone method]] to organise the result. His pupils Berg and Webern take it in opposite directions, and after his death even Stravinsky follows.",
+   "origin": {
+    "composer": "schoenberg",
+    "work": "op25",
+    "note": "Schoenberg's Suite for Piano (1921–23), one of the first works built wholly on a twelve-tone row."
+   },
+   "steps": {
+    "wagner-schoenberg-verklarte": "Schoenberg starts from Tristan's chromaticism.",
+    "brahms-schoenberg-progressive": "Schoenberg traces his method back to Brahms's [[developing variation]].",
+    "schoenberg-berg-teacher": "Berg studies with Schoenberg and later uses the method lyrically.",
+    "schoenberg-webern-teacher": "Webern compresses it to its most concentrated form.",
+    "schoenberg-cage-lessons": "Cage studies with Schoenberg and abandons harmony altogether.",
+    "webern-stravinsky-agon": "After Schoenberg's death Stravinsky turns to the method through Webern."
+   }
+  },
+  {
+   "id": "art-song",
+   "name": "The sung word",
+   "family": "sacred",
+   "summary": "How to set words so that they are heard: Wolf brings Wagner's declamation into the song, Mussorgsky's speech-like lines shape Debussy's Pelléas, and Shostakovich carries Mussorgsky's songs of death into a symphony dedicated to Britten.",
+   "origin": {
+    "text": "The Romantic lied of Schubert and Schumann, and Wagner's word-setting in the music drama."
+   },
+   "steps": {
+    "wagner-wolf-1875": "Wolf meets Wagner and becomes “the Wagner of the lied”.",
+    "brahms-wolf-reaction": "Wolf attacks Brahms and writes songs led by the poem.",
+    "mussorgsky-debussy-boris": "Mussorgsky's speech-like lines teach Debussy to set French.",
+    "mussorgsky-shostakovich-death": "Shostakovich orchestrates Mussorgsky's songs of death and writes his own.",
+    "britten-shostakovich-fourteenth": "Shostakovich dedicates his song-symphony about death to Britten."
+   }
+  },
+  {
+   "id": "viennese-waltz",
+   "name": "The Viennese waltz",
+   "family": "style",
+   "summary": "Johann Strauss's waltz conquers the concert hall: Brahms adores it and writes his own for music at home, and Ravel turns it into a glittering, self-destroying apotheosis.",
+   "origin": {
+    "composer": "strauss2",
+    "work": "danube",
+    "note": "Johann Strauss II's The Blue Danube (1867)."
+   },
+   "steps": {
+    "strauss2-brahms-waltz": "Brahms writes “unfortunately not by Johannes Brahms” beside the Blue Danube.",
+    "strauss2-ravel-valse": "Ravel's homage to “the other Strauss” whirls itself apart."
+   }
+  },
+  {
+   "id": "national-voice",
+   "name": "A national voice",
+   "family": "style",
+   "summary": "Composers outside the German mainstream find their own accent, usually with help from an established master: Liszt encourages Smetana and Borodin, Brahms launches Dvořák, Grieg befriends Delius and Grainger, and Copland and Ginastera build an art music of the Americas. The folk sources themselves are outside this map.",
+   "origin": {
+    "text": "Liszt's encouragement of composers from Bohemia, Russia and Scandinavia from the 1840s."
+   },
+   "steps": {
+    "liszt-smetana-poems": "Liszt helps Smetana and gives him the symphonic poem.",
+    "smetana-dvorak-theatre": "Dvořák learns Czech opera playing viola under Smetana.",
+    "brahms-dvorak-slavonic": "Brahms launches Dvořák, whose Slavonic Dances follow his Hungarian ones.",
+    "liszt-borodin-weimar": "Liszt encourages Borodin, the chemist who composed on Sundays.",
+    "grieg-delius-leipzig": "Grieg persuades Delius's father to let him compose.",
+    "copland-ginastera-tanglewood": "Copland brings Ginastera to Tanglewood.",
+    "ginastera-piazzolla-lessons": "Ginastera teaches Piazzolla."
+   }
+  }
+ ]
+}

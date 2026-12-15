@@ -1,0 +1,29 @@
+{
+ "families": [
+  {
+   "id": "counterpoint",
+   "name": "Counterpoint and fugue",
+   "summary": "Strict part-writing, [[fugue]] and the old church style, handed from teacher to pupil and from score to score."
+  },
+  {
+   "id": "keyboard",
+   "name": "Keyboard and virtuoso forms",
+   "summary": "Forms born at the harpsichord, organ and piano: suites, sonatas, variations, nocturnes and études, and the virtuoso's caprice that the piano took from the violin."
+  },
+  {
+   "id": "ensemble",
+   "name": "Orchestra, concerto and chamber",
+   "summary": "Music for players together: the concerto, the trio sonata, the string quartet and the symphony, and the orchestra itself as a palette of colours."
+  },
+  {
+   "id": "sacred",
+   "name": "Voice, church and stage",
+   "summary": "Music built on words: the [[chorale]], oratorio and the church modes; opera from Venice and Gluck's reform to grand opera, bel canto and Puccini; Wagner's music drama and the art song."
+  },
+  {
+   "id": "style",
+   "name": "Harmony, style and revival",
+   "summary": "Whole styles and attitudes: the [[galant]], chromatic harmony and the road beyond the key, French modernism, [[neoclassicism]], national voices, the English inheritance and the revival of old music."
+  }
+ ]
+}

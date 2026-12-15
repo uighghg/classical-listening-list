@@ -1,0 +1,462 @@
+{
+"links": [
+{
+"id": "josquin-palestrina-benedicta",
+"from": "josquin",
+"to": "palestrina",
+"type": "modelled",
+"year": 1565,
+"idea": "The [[parody mass]]: a whole Mass rebuilt from the voices of an admired motet.",
+"tags": [
+"strict-counterpoint"
+],
+"fromPiece": {
+"title": "Josquin: Benedicta es, caelorum regina (six-voice motet)",
+"year": 1520,
+"external": true,
+"q": "Josquin Benedicta es caelorum regina"
+},
+"toPiece": {
+"composer": "palestrina",
+"work": "benedicta",
+"year": 1565
+},
+"listenFor": "Josquin's motet opens with voices entering one after another on a phrase from the Marian chant, in pairs and then all six together. Palestrina's Mass reuses the motet's points of imitation and its six-voice sonority movement by movement, smoothing the lines into his own seamless style.",
+"context": "Palestrina based more Masses on existing motets than on any other model. His Missa Benedicta es was copied into a Sistine Chapel choirbook dated 1565, next to the Missa Papae Marcelli.",
+"confidence": "documented",
+"source": {
+"note": "Missa Benedicta es (CPDL; Sistine Chapel codex 22).",
+"url": "https://www.cpdl.org/wiki/index.php/Missa_Benedicta_es_(Giovanni_Pierluigi_da_Palestrina)"
+}
+},
+{
+"id": "fux-haydn-gradus",
+"from": "fux",
+"to": "haydn",
+"type": "treatise",
+"year": 1750,
+"idea": "[[Species counterpoint]], taught to himself from the book.",
+"tags": [
+"strict-counterpoint",
+"fugal-finale"
+],
+"fromPiece": {
+"composer": "fux",
+"work": "canonica",
+"year": 1719
+},
+"toPiece": {
+"composer": "haydn",
+"work": "op20",
+"movement": "No. 5 in F minor, IV. Fuga a due soggetti"
+},
+"listenFor": "Haydn's F minor fugue on two subjects uses the textbook devices, [[stretto]] and [[inversion]], and keeps a hushed sotto voce almost to the end, when it bursts out forte.",
+"context": "Haydn largely taught himself counterpoint by working through Fux's Gradus, and later recommended it to the young Beethoven.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Johann Joseph Fux (citing Nottebohm, Beethoveniana, 1872).",
+"url": "https://en.wikipedia.org/wiki/Johann_Joseph_Fux"
+}
+},
+{
+"id": "bach-zelter-singakademie",
+"from": "bach",
+"to": "zelter",
+"type": "championed",
+"year": 1815,
+"idea": "Bach's choral music kept alive in Berlin's Singakademie.",
+"tags": [
+"bach-revival"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "matthew"
+},
+"listenFor": "",
+"context": "Carl Friedrich Zelter, head of the Berlin Singakademie, owned a copy of the St Matthew Passion and began rehearsing parts of it with his choir around 1815, though he thought it unperformable in public.",
+"confidence": "documented",
+"source": {
+"note": "How Mendelssohn helped bring Bach's St Matthew Passion back to life (BBC Music Magazine).",
+"url": "https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life"
+}
+},
+{
+"id": "zelter-mendelssohn-lessons",
+"from": "zelter",
+"to": "mendelssohn",
+"type": "taught",
+"year": 1819,
+"idea": "Thorough-bass, chorale and fugue in the North German tradition, taught to both Mendelssohn children.",
+"tags": [
+"strict-counterpoint",
+"bach-revival"
+],
+"toPiece": {
+"composer": "mendelssohn",
+"work": "octet",
+"movement": "IV. Presto"
+},
+"listenFor": "The Octet's finale, written at sixteen, starts as a fugato rising from the second cello through all eight instruments, the counterpoint Zelter drilled, before breaking into a sparkling scherzo-like romp.",
+"context": "Fanny and Felix began composition lessons with Zelter in 1819 and joined his Singakademie. Zelter showed Felix off to Goethe and, after hesitating, let him conduct the Singakademie in the 1829 Matthew Passion.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Fanny Mendelssohn (biography); Felix Mendelssohn.",
+"url": "https://en.wikipedia.org/wiki/Fanny_Mendelssohn"
+}
+},
+{
+"id": "bach-fanny-wtc",
+"from": "bach",
+"to": "fanny",
+"type": "studied",
+"year": 1818,
+"idea": "The WTC learned by heart, and the chorale prelude as a closing prayer.",
+"tags": [
+"chorale",
+"bach-revival"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "orgelbuchlein"
+},
+"toPiece": {
+"composer": "fanny",
+"work": "jahr",
+"movement": "Nachspiel: “Das alte Jahr vergangen ist”"
+},
+"listenFor": "Das Jahr is a year in twelve piano pieces; March quotes the Easter chorale “Christ ist erstanden” and December “Vom Himmel hoch”. The postlude is a Bach-style chorale prelude on the New Year hymn “Das alte Jahr vergangen ist”, the tune in long notes against flowing counterpoint, like an Orgelbüchlein setting on the piano.",
+"context": "For her father's birthday in 1818 the thirteen-year-old Fanny played all 24 preludes of the Well-Tempered Clavier from memory.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Fanny Mendelssohn (biography); AllClassical on Das Jahr.",
+"url": "https://research.allclassical.org/composer/mendelssohn-hensel-fanny/das-jahr/"
+}
+},
+{
+"id": "fanny-mendelssohn-songs",
+"from": "fanny",
+"to": "mendelssohn",
+"type": "family",
+"year": 1827,
+"idea": "Fanny's songs published under her brother's name.",
+"tags": [
+"character-piece"
+],
+"fromPiece": {
+"composer": "mendelssohn",
+"work": "op8",
+"movement": "No. 3 “Italien” (by Fanny)"
+},
+"toPiece": {
+"composer": "mendelssohn",
+"work": "songs"
+},
+"listenFor": "“Italien” is a bright, lilting song of longing for the south. Felix's Songs Without Words carry the same short, lyrical song form over to the piano alone: a singing melody over a simple, flowing accompaniment.",
+"context": "Six of Fanny's songs appeared in Felix's Op. 8 (1826–27) and Op. 9 (1830). In 1842 Queen Victoria sang Felix her favourite of “his” songs, “Italien”, and he had to admit it was his sister's. Fanny began publishing under her own name only in 1846.",
+"confidence": "documented",
+"ideaStatus": "unproven",
+"source": {
+"note": "Fanny Mendelssohn (biography); IMSLP, 12 Gesänge Op. 8.",
+"url": "https://en.wikipedia.org/wiki/Fanny_Mendelssohn"
+}
+},
+{
+"id": "beethoven-fanny-quartet",
+"from": "beethoven",
+"to": "fanny",
+"type": "studied",
+"year": 1834,
+"idea": "Beethoven's late quartets as a model for a quartet that starts slowly and breaks the mould.",
+"tags": [
+"string-quartet"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "op131",
+"movement": "I. Adagio ma non troppo e molto espressivo"
+},
+"toPiece": {
+"composer": "fanny",
+"work": "quartet"
+},
+"listenFor": "Beethoven's C♯ minor quartet begins not with an Allegro but with a slow fugue. Fanny's E♭ quartet also opens with a slow, searching Adagio ma non troppo, followed by a restless C minor Allegretto, a Romanze and a brilliant finale.",
+"context": "Fanny's only string quartet grew out of an unfinished piano sonata. Benedict Taylor reads it as an engagement with Beethoven's recent late works rather than a work in his shadow; her Easter Sonata of 1828 already pointed that way.",
+"confidence": "accepted",
+"source": {
+"note": "Benedict Taylor, on Fanny Hensel's String Quartet (Cambridge).",
+"url": "https://assets.cambridge.org/97813165/13842/excerpt/9781316513842_excerpt.pdf"
+}
+},
+{
+"id": "beethoven-mendelssohn-op13",
+"from": "beethoven",
+"to": "mendelssohn",
+"type": "studied",
+"year": 1827,
+"idea": "Late Beethoven absorbed at eighteen: a motto question binding a [[cyclic form|cyclic]] quartet.",
+"tags": [
+"string-quartet",
+"cyclic-form"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "op132"
+},
+"toPiece": {
+"composer": "mendelssohn",
+"work": "op13"
+},
+"listenFor": "Like Op. 132, Mendelssohn's A minor quartet opens with a short Adagio and leads into its finale through a passionate recitative for the first violin. Its motto, from his own song “Ist es wahr?” (“Is it true?”), echoes Beethoven's “Muss es sein?” from Op. 135 and returns at the very end.",
+"context": "Mendelssohn wrote the quartet in 1827, months after Beethoven's death, while absorbed in the late quartets, some still unpublished.",
+"confidence": "accepted",
+"source": {
+"note": "String Quartet No. 2 (Mendelssohn); Musical Borrowing database.",
+"url": "https://en.wikipedia.org/wiki/String_Quartet_No._2_(Mendelssohn)"
+}
+},
+{
+"id": "bach-liszt-bach",
+"from": "bach",
+"to": "liszt",
+"type": "studied",
+"year": 1855,
+"idea": "Bach's organ works brought to the piano, and his name made a musical motto.",
+"tags": [
+"transcription",
+"bach-revival"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "aof"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "bach"
+},
+"listenFor": "Liszt's Fantasy and Fugue on B-A-C-H turns Bach's four-note signature into Romantic drama: dark chromatic harmony, thunderous octaves and a fugue that dissolves into virtuoso cadenzas, far from the strict last fugue of the Art of Fugue where Bach wove in the same notes.",
+"context": "Liszt transcribed six of Bach's organ preludes and fugues for piano (S. 462, 1840s) and wrote the B-A-C-H fantasy for the organ of Merseburg Cathedral in 1855, arranging it for piano in 1870.",
+"confidence": "documented",
+"source": {
+"note": "Liszt's Bach transcriptions S. 462 and the Fantasy and Fugue on B-A-C-H.",
+"url": "https://en.wikipedia.org/wiki/Musical_works_of_Franz_Liszt"
+}
+},
+{
+"id": "beethoven-liszt-symphonies",
+"from": "beethoven",
+"to": "liszt",
+"type": "championed",
+"year": 1837,
+"idea": "The symphony on one piano: Beethoven's nine as piano scores.",
+"tags": [
+"transcription"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "sym5"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "beethovensym"
+},
+"listenFor": "Liszt's piano version of the Fifth keeps every orchestral line he can reach, with tremolos for string swells and octaves for brass, so the piano sounds the whole score rather than a summary.",
+"context": "Liszt began the Beethoven transcriptions in 1837 and completed all nine in 1863–64. He met Beethoven as a boy in Vienna around 1823 (the story of a kiss at a concert is apocryphal) and largely paid for the Beethoven monument in Bonn, unveiled in 1845.",
+"confidence": "documented",
+"source": {
+"note": "Beethoven Symphonies (Liszt), S. 464.",
+"url": "https://en.wikipedia.org/wiki/Beethoven_Symphonies_(Liszt)"
+}
+},
+{
+"id": "mozart-liszt-donjuan",
+"from": "mozart",
+"to": "liszt",
+"type": "studied",
+"year": 1841,
+"idea": "The opera fantasy: an opera's drama retold by one pianist.",
+"tags": [
+"transcription"
+],
+"fromPiece": {
+"composer": "mozart",
+"work": "giovanni"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "donjuan"
+},
+"listenFor": "Liszt opens with the Commendatore's grave chords from the graveyard and the final scene, then varies the duet “Là ci darem la mano” and ends with a whirlwind version of the Champagne Aria: the opera's damnation and seduction compressed into one piano showpiece.",
+"confidence": "documented",
+"source": {
+"note": "Réminiscences de Don Juan, S. 418 (1841).",
+"url": "https://en.wikipedia.org/wiki/R%C3%A9miniscences_de_Don_Juan"
+}
+},
+{
+"id": "beethoven-brahms-sym1",
+"from": "beethoven",
+"to": "brahms",
+"type": "studied",
+"year": 1876,
+"idea": "Writing a symphony in Beethoven's shadow: from struggle in C minor to triumph in C major.",
+"tags": [
+"symphony"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "sym9",
+"movement": "IV. “Ode to Joy”"
+},
+"toPiece": {
+"composer": "brahms",
+"work": "sym1",
+"movement": "IV. Adagio – Allegro non troppo"
+},
+"listenFor": "After a slow, tense introduction and an alphorn call, the finale's broad C major hymn in the strings recalls the shape and rhythm of Beethoven's Ode to Joy. The path from a C minor first movement to a C major finale is also Beethoven's (the Fifth's) trajectory.",
+"context": "Brahms worked on his First Symphony for some twenty years. Hans von Bülow called it “Beethoven's Tenth”; when someone pointed out the resemblance to the Ode to Joy, Brahms is said to have replied that any fool could see that.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Symphony No. 1 (Brahms); Boston Symphony programme notes.",
+"url": "https://www.bso.org/works/symphony-no-1-in-c-minor"
+}
+},
+{
+"id": "bach-franck-pcf",
+"from": "bach",
+"to": "franck",
+"type": "modelled",
+"year": 1884,
+"idea": "Bach's prelude, chorale and fugue reborn in [[cyclic form]].",
+"tags": [
+"prelude-fugue",
+"cyclic-form",
+"chorale"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc1"
+},
+"toPiece": {
+"composer": "franck",
+"work": "pcf"
+},
+"listenFor": "Franck's three sections run without a break: a flowing prelude, a chorale with grave, bell-like chords, and a fugue on a falling chromatic subject. In the coda the chorale and the fugue subject sound together, while the prelude's figuration returns around them.",
+"context": "Franck first planned a prelude and fugue on the Bach model and added the chorale in between. The piece was premiered in Paris in January 1885.",
+"confidence": "accepted",
+"source": {
+"note": "Prélude, Choral et Fugue (Franck).",
+"url": "https://en.wikipedia.org/wiki/Pr%C3%A9lude,_Choral_et_Fugue_(Franck)"
+}
+},
+{
+"id": "couperin-ravel-tombeau",
+"from": "couperin",
+"to": "ravel",
+"type": "modelled",
+"year": 1917,
+"idea": "The French Baroque [[keyboard suite]] as a wartime memorial.",
+"tags": [
+"keyboard-suite",
+"neoclassicism"
+],
+"fromPiece": {
+"composer": "couperin",
+"work": "clavecin"
+},
+"toPiece": {
+"composer": "ravel",
+"work": "tombeau"
+},
+"listenFor": "Ravel's six movements are Baroque dances (Forlane, Rigaudon, Menuet) framed by a Prélude and a Toccata, with crisp ornaments and transparent textures like a clavecin suite. Each is dedicated to a friend killed in the war, yet the tone stays light.",
+"context": "Ravel said the title honours 18th-century French music in general rather than Couperin in particular; he chose it before the war, then dedicated the movements to fallen friends.",
+"confidence": "documented",
+"source": {
+"note": "Le Tombeau de Couperin (programme notes; Sussex).",
+"url": "https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/RavelTombeau.pdf"
+}
+},
+{
+"id": "chopin-faure-nocturne",
+"from": "chopin",
+"to": "faure",
+"type": "studied",
+"year": 1875,
+"idea": "Chopin's nocturne and barcarolle, taken up and transformed over a lifetime.",
+"tags": [
+"nocturne"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "nocturnes"
+},
+"toPiece": {
+"composer": "faure",
+"work": "noc6"
+},
+"listenFor": "Fauré's nocturnes keep Chopin's plan of calm outer sections around a more turbulent middle. The Sixth, which Copland saw as Fauré's emergence from Chopin's shadow, spins a long melody over subtly shifting harmony that slides through unexpected keys.",
+"context": "Fauré wrote thirteen nocturnes and thirteen barcarolles, titles taken from Chopin; Schumann was perhaps an even greater influence on his piano music.",
+"confidence": "accepted",
+"source": {
+"note": "Piano music of Gabriel Fauré (citing Morrison and Copland).",
+"url": "https://en.wikipedia.org/wiki/Piano_music_of_Gabriel_Faur%C3%A9"
+}
+},
+{
+"id": "bach-kapustin-op82",
+"from": "bach",
+"to": "kapustin",
+"type": "modelled",
+"year": 1997,
+"idea": "Strict fugue in a jazz idiom: the WTC in Kapustin's language.",
+"tags": [
+"prelude-fugue",
+"key-cycle"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc1"
+},
+"toPiece": {
+"composer": "kapustin",
+"work": "op82"
+},
+"listenFor": "Kapustin's preludes swing with jazz harmony and syncopation, but the fugues are real fugues: the subject enters voice by voice, returns in new keys and combines with itself, all fully written out.",
+"context": "Kapustin trained as a classical pianist with Alexander Goldenweiser at the Moscow Conservatory (1956–61). In Op. 82 he presented all 24 keys following the models of Bach, Chopin, Scriabin and Shostakovich.",
+"confidence": "documented",
+"source": {
+"note": "Schott Music biography of Nikolai Kapustin; dissertation on Op. 82 (University of Illinois, 2019).",
+"url": "https://schottmusiclondon.com/person/nikolai-kapustin"
+}
+},
+{
+"id": "shostakovich-kapustin-op82",
+"from": "shostakovich",
+"to": "kapustin",
+"type": "modelled",
+"year": 1997,
+"idea": "The Russian prelude-and-fugue cycle, continued.",
+"tags": [
+"key-cycle"
+],
+"fromPiece": {
+"composer": "shostakovich",
+"work": "op87"
+},
+"toPiece": {
+"composer": "kapustin",
+"work": "op82"
+},
+"listenFor": "Shostakovich showed that a 20th-century Russian could write a complete prelude-and-fugue cycle; Kapustin's answer keeps the 24-key plan and the strict fugues but trades Shostakovich's austerity for stride, swing and big-band harmony.",
+"context": "Schott names Shostakovich, with Bach, Chopin and Scriabin, among the models for Kapustin's Op. 82.",
+"confidence": "documented",
+"source": {
+"note": "Schott Music biography of Nikolai Kapustin.",
+"url": "https://schottmusiclondon.com/person/nikolai-kapustin"
+}
+}
+]
+}

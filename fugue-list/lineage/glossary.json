@@ -1,0 +1,439 @@
+{
+ "glossary": [
+  {
+   "id": "cantus-firmus",
+   "term": "cantus firmus",
+   "aliases": [
+    "cantus firmi"
+   ],
+   "def": "A given melody, often plainchant or a hymn tune, held in long notes while other voices weave counterpoint around it. Latin for “fixed song”."
+  },
+  {
+   "id": "species",
+   "term": "species counterpoint",
+   "aliases": [
+    "species"
+   ],
+   "def": "Counterpoint learned in five graded steps against a cantus firmus: note against note, two notes against one, four against one, suspensions, then free (florid) writing. Codified by Fux in 1725."
+  },
+  {
+   "id": "stile-antico",
+   "term": "stile antico",
+   "aliases": [
+    "old style"
+   ],
+   "def": "The “old style”: church polyphony modelled on Palestrina, with smooth vocal lines, long note values and carefully prepared dissonance, chosen on purpose long after it went out of fashion."
+  },
+  {
+   "id": "stylus-fantasticus",
+   "term": "stylus fantasticus",
+   "aliases": [
+    "fantastic style"
+   ],
+   "def": "The “fantastic style” of 17th-century keyboard and violin music: free, improvised-sounding passages, sudden changes of tempo and texture, and short fugal sections, all in one continuous piece."
+  },
+  {
+   "id": "ritornello",
+   "term": "ritornello",
+   "aliases": [
+    "ritornellos",
+    "ritornelli",
+    "refrain"
+   ],
+   "def": "A refrain for the full ensemble that comes back, often in different keys, between the solo passages. The backbone of the Baroque concerto."
+  },
+  {
+   "id": "tutti",
+   "term": "tutti",
+   "aliases": [],
+   "def": "The full ensemble playing together, as opposed to the soloist."
+  },
+  {
+   "id": "cadenza",
+   "term": "cadenza",
+   "aliases": [
+    "cadenzas"
+   ],
+   "def": "A passage where the orchestra stops and the soloist plays alone, written out or improvised, usually near the end of a movement."
+  },
+  {
+   "id": "ostinato",
+   "term": "ostinato",
+   "aliases": [
+    "ground bass"
+   ],
+   "def": "A short pattern, often in the bass, repeated over and over while the music above it changes."
+  },
+  {
+   "id": "passacaglia",
+   "term": "passacaglia",
+   "aliases": [
+    "chaconne",
+    "ciaccona"
+   ],
+   "def": "Continuous variations over a repeating bass line, usually in triple time and often in a minor key. The chaconne is a close relative."
+  },
+  {
+   "id": "canon",
+   "term": "canon",
+   "aliases": [
+    "canons",
+    "canonic"
+   ],
+   "def": "Strict imitation: one voice states a melody and another copies it exactly, starting a little later. A round is the simplest canon."
+  },
+  {
+   "id": "fugue",
+   "term": "fugue",
+   "aliases": [
+    "fugues",
+    "fugal"
+   ],
+   "def": "A piece in several independent voices built on one main theme, the subject, which each voice states in turn at the start and which keeps returning throughout."
+  },
+  {
+   "id": "stretto",
+   "term": "stretto",
+   "aliases": [
+    "stretti"
+   ],
+   "def": "In a fugue, entries of the subject that overlap: a new voice starts the theme before the previous one has finished. Often used to build tension near the end."
+  },
+  {
+   "id": "inversion",
+   "term": "inversion",
+   "aliases": [
+    "inverted",
+    "upside down"
+   ],
+   "def": "A melody turned upside down: every step up becomes the same step down."
+  },
+  {
+   "id": "augmentation",
+   "term": "augmentation",
+   "aliases": [],
+   "def": "A theme played in longer note values, so it moves more slowly against the other voices."
+  },
+  {
+   "id": "diminution",
+   "term": "diminution",
+   "aliases": [],
+   "def": "A theme played in shorter note values, so it moves faster against the other voices."
+  },
+  {
+   "id": "retrograde",
+   "term": "retrograde",
+   "aliases": [
+    "backwards"
+   ],
+   "def": "A melody played backwards, from its last note to its first."
+  },
+  {
+   "id": "invertible-counterpoint",
+   "term": "invertible counterpoint",
+   "aliases": [],
+   "def": "Counterpoint written so that the voices can swap places, the top line moving to the bottom and so on, and still sound correct."
+  },
+  {
+   "id": "figured-bass",
+   "term": "figured bass",
+   "aliases": [
+    "thoroughbass",
+    "continuo"
+   ],
+   "def": "A bass line with numbers showing which chords a keyboard or lute player should fill in. Realising it was the first step of composition lessons in Bach's day."
+  },
+  {
+   "id": "chorale",
+   "term": "chorale",
+   "aliases": [
+    "chorales"
+   ],
+   "def": "A Lutheran congregational hymn tune. Composers harmonised chorales, built organ pieces on them, and set them in Passions and cantatas as the congregation's voice."
+  },
+  {
+   "id": "chorale-fantasia",
+   "term": "chorale fantasia",
+   "aliases": [],
+   "def": "A large organ piece that takes a chorale tune phrase by phrase and spins each phrase into free, ornamented fantasy, with echoes between keyboards. A North German speciality."
+  },
+  {
+   "id": "recitative",
+   "term": "recitative",
+   "aliases": [
+    "recitatives"
+   ],
+   "def": "Speech-like singing, lightly accompanied, that carries the story forward between the arias and choruses."
+  },
+  {
+   "id": "arioso",
+   "term": "arioso",
+   "aliases": [],
+   "def": "Singing halfway between recitative and aria: more melodic than speech, freer than a song. Instrumental music borrows the term for a lyrical, vocal-sounding passage."
+  },
+  {
+   "id": "circle-of-fifths",
+   "term": "circle of fifths",
+   "aliases": [],
+   "def": "The sequence of keys a fifth apart (C, G, D, A…), which passes through all twelve before arriving home."
+  },
+  {
+   "id": "relative-minor",
+   "term": "relative minor",
+   "aliases": [],
+   "def": "The minor key that shares a key signature with a major key: A minor for C major, E minor for G major."
+  },
+  {
+   "id": "well-tempered",
+   "term": "well-tempered tuning",
+   "aliases": [
+    "well-tempered",
+    "temperament"
+   ],
+   "def": "A keyboard tuning that makes all 24 major and minor keys usable while leaving each with a slightly different colour. It made a 24-key cycle practical."
+  },
+  {
+   "id": "galant",
+   "term": "galant style",
+   "aliases": [
+    "galant"
+   ],
+   "def": "The light, elegant style of the mid-18th century: tuneful melodies in short, balanced phrases over a simple accompaniment, after the density of the late Baroque."
+  },
+  {
+   "id": "empfindsam",
+   "term": "empfindsamer Stil",
+   "aliases": [
+    "empfindsam",
+    "sensitive style"
+   ],
+   "def": "The “sensitive style” of mid-18th-century North Germany, above all C.P.E. Bach: sudden changes of mood, sighing figures, unexpected pauses and harmonies."
+  },
+  {
+   "id": "ricercar",
+   "term": "ricercar",
+   "aliases": [
+    "ricercare",
+    "ricercars"
+   ],
+   "def": "An early instrumental piece in strict imitation, an ancestor of the fugue. Frescobaldi, and later Bach, used the word for learned, old-style fugues."
+  },
+  {
+   "id": "canzona",
+   "term": "canzona",
+   "aliases": [
+    "canzone",
+    "canzonas",
+    "canzon"
+   ],
+   "def": "An Italian instrumental piece descended from the French chanson: lively imitative sections, often in contrasting metres, built on variants of one theme."
+  },
+  {
+   "id": "toccata",
+   "term": "toccata",
+   "aliases": [
+    "toccatas"
+   ],
+   "def": "A keyboard piece made to show off touch and agility: rapid runs, chords and free passages, sometimes framing fugal sections."
+  },
+  {
+   "id": "alla-breve",
+   "term": "alla breve",
+   "aliases": [],
+   "def": "A metre counted in two long beats per bar. In Bach's time it signalled the old church style, written in long note values."
+  },
+  {
+   "id": "organ-mass",
+   "term": "organ mass",
+   "aliases": [],
+   "def": "Organ music for the Mass, alternating with sung chant: short pieces for the Kyrie, Gloria and other parts of the service."
+  },
+  {
+   "id": "rondeau",
+   "term": "rondeau",
+   "aliases": [
+    "rondeaux",
+    "rondo"
+   ],
+   "def": "A form in which a refrain keeps returning between contrasting episodes (couplets): A–B–A–C–A. The French clavecinists loved it; the Classical rondo grew from it."
+  },
+  {
+   "id": "keyboard-suite",
+   "term": "keyboard suite",
+   "aliases": [
+    "suite",
+    "suites"
+   ],
+   "def": "A sequence of stylised dances in one key for a single keyboard player, usually allemande, courante, sarabande and gigue, sometimes with a prelude and extra dances."
+  },
+  {
+   "id": "concerto-grosso",
+   "term": "concerto grosso",
+   "aliases": [
+    "concerti grossi"
+   ],
+   "def": "A Baroque concerto in which a small group of soloists (the concertino) alternates and combines with the full string band (the ripieno)."
+  },
+  {
+   "id": "la-folia",
+   "term": "La Folia",
+   "aliases": [
+    "folia",
+    "follia"
+   ],
+   "def": "An old Iberian dance tune and chord pattern, slow and in triple time in D minor, used for hundreds of sets of variations from the 17th century to the 20th."
+  },
+  {
+   "id": "cyclic-form",
+   "term": "cyclic form",
+   "aliases": [
+    "cyclic"
+   ],
+   "def": "A multi-movement work in which a theme or motif returns, often transformed, in several movements, binding the whole into one arc."
+  },
+  {
+   "id": "concert-etude",
+   "term": "concert étude",
+   "aliases": [
+    "concert etude",
+    "étude",
+    "études"
+   ],
+   "def": "A study built on one technical problem that is also a finished piece for the concert hall."
+  },
+  {
+   "id": "neoclassicism",
+   "term": "neoclassicism",
+   "aliases": [
+    "neoclassical"
+   ],
+   "def": "The 20th-century turn back to Baroque and Classical forms, textures and clarity, written in a modern harmonic language."
+  },
+  {
+   "id": "parody-mass",
+   "term": "parody mass",
+   "aliases": [
+    "imitation mass"
+   ],
+   "def": "A Renaissance Mass built on an existing polyphonic piece, usually a motet or chanson, reusing its themes, points of imitation and harmonies throughout."
+  },
+  {
+   "id": "nocturne",
+   "term": "nocturne",
+   "aliases": [
+    "nocturnes"
+   ],
+   "def": "A “night piece” for piano: a singing, ornamented melody over a wide, pedalled accompaniment. Field invented the name; Chopin made the genre famous."
+  },
+  {
+   "id": "fioritura",
+   "term": "fioritura",
+   "aliases": [
+    "fioriture"
+   ],
+   "def": "Florid ornamentation of a melody, written out or improvised, as in Italian bel canto singing."
+  },
+  {
+   "id": "symphonic-poem",
+   "term": "symphonic poem",
+   "aliases": [
+    "symphonic poems",
+    "tone poem"
+   ],
+   "def": "A one-movement orchestral piece that follows a poem, story or picture. Liszt coined the name in the 1850s."
+  },
+  {
+   "id": "leitmotif",
+   "term": "leitmotif",
+   "aliases": [
+    "leitmotifs",
+    "leitmotiv"
+   ],
+   "def": "A short musical idea tied to a character, object or idea in an opera, which returns and changes as the drama unfolds; central to Wagner's music dramas."
+  },
+  {
+   "id": "polychoral",
+   "term": "polychoral",
+   "aliases": [
+    "cori spezzati",
+    "polychoral style"
+   ],
+   "def": "Music for two or more separated choirs, often with instruments, answering one another and joining for the climaxes: the splendour of St Mark's, Venice, around 1600."
+  },
+  {
+   "id": "concertato",
+   "term": "concertato",
+   "aliases": [
+    "concertato style"
+   ],
+   "def": "The early-17th-century Italian style that sets voices and instruments in contrasting, interacting parts over a basso continuo, instead of equal polyphonic lines."
+  },
+  {
+   "id": "bel-canto",
+   "term": "bel canto",
+   "aliases": [
+    "bel-canto"
+   ],
+   "def": "“Beautiful singing”: the Italian vocal style of Rossini, Bellini and Donizetti, prizing long, smooth, ornamented melody and the singer's agility and breath control."
+  },
+  {
+   "id": "grand-opera",
+   "term": "grand opera",
+   "aliases": [
+    "grand opéra"
+   ],
+   "def": "The Paris Opéra's spectacular genre of the 1830s–60s: five acts on a historical subject, with crowd scenes, processions, a ballet and lavish staging."
+  },
+  {
+   "id": "verismo",
+   "term": "verismo",
+   "aliases": [],
+   "def": "“Realism”: Italian opera of the 1890s about ordinary people and violent passions, short and direct, launched by Mascagni's Cavalleria rusticana."
+  },
+  {
+   "id": "twelve-tone",
+   "term": "twelve-tone method",
+   "aliases": [
+    "twelve-tone",
+    "tone row",
+    "twelve-note row",
+    "serialism"
+   ],
+   "def": "Schoenberg's method of composing with all twelve notes of the chromatic scale arranged in a fixed series (a row), used forwards, backwards, upside down and transposed, so that no note acts as home key."
+  },
+  {
+   "id": "klangfarbenmelodie",
+   "term": "Klangfarbenmelodie",
+   "aliases": [
+    "tone-colour melody"
+   ],
+   "def": "“Tone-colour melody”: a line passed between instruments a few notes at a time, so its colour changes as it moves; associated with Schoenberg and Webern."
+  },
+  {
+   "id": "idee-fixe",
+   "term": "idée fixe",
+   "aliases": [],
+   "def": "Berlioz's name for the recurring melody in his Symphonie fantastique, standing for the beloved, which returns transformed in every movement."
+  },
+  {
+   "id": "developing-variation",
+   "term": "developing variation",
+   "aliases": [],
+   "def": "Schoenberg's term for the continuous transformation of a short motif, so that a whole piece grows from it without literal repetition; he found it above all in Brahms."
+  },
+  {
+   "id": "through-composed",
+   "term": "through-composed",
+   "aliases": [],
+   "def": "A song whose music changes along with the poem, rather than repeating the same music for every verse."
+  },
+  {
+   "id": "operetta",
+   "term": "operetta",
+   "aliases": [
+    "operettas"
+   ],
+   "def": "Light opera with spoken dialogue, catchy songs and dances, and comic or satirical plots: Offenbach in Paris, Johann Strauss in Vienna, Sullivan in London."
+  }
+ ]
+}

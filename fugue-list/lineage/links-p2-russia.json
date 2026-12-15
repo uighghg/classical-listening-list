@@ -1,0 +1,411 @@
+{"links": [
+{
+ "id": "mozart-tchaikovsky-mozartiana",
+ "from": "mozart",
+ "to": "tchaikovsky",
+ "type": "modelled",
+ "year": 1887,
+ "idea": "Tchaikovsky's musical god, honoured by orchestrating four little-known Mozart pieces.",
+ "tags": [
+  "orchestration",
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "mozart",
+  "work": "aveverum"
+ },
+ "toPiece": {
+  "composer": "tchaikovsky",
+  "work": "mozartiana"
+ },
+ "listenFor": "Mozartiana takes a keyboard gigue, a minuet, the Ave verum corpus (by way of Liszt's piano version) and a set of keyboard variations, and dresses them in a light, transparent orchestra. The third movement, “Preghiera”, turns the short motet into a hushed orchestral hymn.",
+ "context": "Tchaikovsky revered Mozart and Don Giovanni above all; a visit to Pauline Viardot in Paris in 1886, where she showed him Mozart manuscripts, spurred him to mark the opera's centenary. He orchestrated the pieces in June–July 1887 and conducted the premiere in Moscow that November.",
+ "confidence": "documented",
+ "source": {
+  "note": "Orchestral Suite No. 4, “Mozartiana”, Op. 61 (1887).",
+  "url": "https://en.tchaikovsky-research.net/pages/Mozartiana"
+ }
+},
+
+{
+ "id": "tchaikovsky-taneyev-pupil",
+ "from": "tchaikovsky",
+ "to": "taneyev",
+ "type": "taught",
+ "year": 1875,
+ "idea": "Tchaikovsky's star pupil becomes the pianist of his concertos, and the conscience of his counterpoint.",
+ "tags": [
+  "strict-counterpoint"
+ ],
+ "fromPiece": {
+  "composer": "tchaikovsky",
+  "work": "pc1"
+ },
+ "toPiece": {
+  "composer": "taneyev",
+  "work": "quintet"
+ },
+ "listenFor": "Taneyev premiered Tchaikovsky's First Piano Concerto in Moscow, all bravura and sweeping melody. His own Piano Quintet shows where the pupil went: the same Romantic ardour, but built with dense, learned counterpoint and fugal writing that Tchaikovsky admired and sometimes found dry.",
+ "context": "Taneyev studied composition with Tchaikovsky at the Moscow Conservatory and was soloist in the concerto's Moscow premiere on 3 December 1875, conducted by Nikolai Rubinstein. He went on to premiere all Tchaikovsky's works for piano and orchestra and his chamber works with piano, and succeeded him as a teacher.",
+ "confidence": "documented",
+ "source": {
+  "note": "Taneyev, Tchaikovsky's pupil; Moscow premiere of Piano Concerto No. 1 (1875).",
+  "url": "https://en.wikipedia.org/wiki/Sergei_Taneyev"
+ }
+},
+
+{
+ "id": "tchaikovsky-rachmaninoff-trio",
+ "from": "tchaikovsky",
+ "to": "rachmaninoff",
+ "type": "modelled",
+ "year": 1893,
+ "idea": "Tchaikovsky's elegy for a great artist becomes the model for Rachmaninoff's elegy for Tchaikovsky.",
+ "tags": [
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "tchaikovsky",
+  "work": "trio"
+ },
+ "toPiece": {
+  "composer": "rachmaninoff",
+  "work": "trio2"
+ },
+ "listenFor": "Tchaikovsky's Trio, written for Nikolai Rubinstein, is a vast lament ending with a set of variations and a funeral march. Rachmaninoff's Trio élégiaque No. 2 follows its model, with the same dedication “to the memory of a great artist”, a central variation movement and a long, grieving piano part.",
+ "context": "Tchaikovsky had encouraged the young Rachmaninoff, predicting a great future, and helped get his first opera, Aleko, staged at the Bolshoi in 1893, attending its last rehearsals. When Tchaikovsky died that November, Rachmaninoff wrote the trio within weeks.",
+ "confidence": "documented",
+ "source": {
+  "note": "Trio élégiaque No. 2, Op. 9 (1893); Tchaikovsky and Aleko.",
+  "url": "https://en.tchaikovsky-research.net/pages/Rachmaninoff"
+ }
+},
+
+{
+ "id": "tchaikovsky-stravinsky-baiser",
+ "from": "tchaikovsky",
+ "to": "stravinsky",
+ "type": "modelled",
+ "year": 1928,
+ "idea": "A ballet woven from Tchaikovsky's songs and piano pieces, as a compatriot's homage.",
+ "tags": [
+  "neoclassicism",
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "tchaikovsky",
+  "work": "seasons",
+  "movement": "June: Barcarolle"
+ },
+ "toPiece": {
+  "composer": "stravinsky",
+  "work": "baiser"
+ },
+ "listenFor": "Stravinsky only used Tchaikovsky pieces that Tchaikovsky had never orchestrated: piano pieces such as the June Barcarolle and the Humoresque, Op. 10, and songs including None but the lonely heart. Listen for familiar Tchaikovsky melodies in Stravinsky's dry, clear neoclassical orchestra.",
+ "context": "Commissioned by Ida Rubinstein and first performed in Paris on 27 November 1928, close to the 35th anniversary of Tchaikovsky's death. Stravinsky called it a “compatriotic homage”; he had long defended Tchaikovsky against those who found him sentimental.",
+ "confidence": "documented",
+ "source": {
+  "note": "Le baiser de la fée (1928).",
+  "url": "https://en.wikipedia.org/wiki/Le_baiser_de_la_f%C3%A9e"
+ }
+},
+
+{
+ "id": "rimsky-stravinsky-teacher",
+ "from": "rimsky",
+ "to": "stravinsky",
+ "type": "taught",
+ "year": 1902,
+ "idea": "Rimsky-Korsakov's brilliant orchestra, learned privately over six years, lights up The Firebird.",
+ "tags": [
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "rimsky",
+  "work": "scheherazade"
+ },
+ "toPiece": {
+  "composer": "stravinsky",
+  "work": "firebird"
+ },
+ "listenFor": "Scheherazade glows with solo violin, harp, shimmering divided strings and exotic woodwind colours. The Firebird uses the same palette and the same fairy-tale contrast of magic chromatic music for the supernatural and folk-like tunes for the human characters, but its rhythms already point beyond Rimsky.",
+ "context": "In 1902 Rimsky-Korsakov advised Stravinsky not to enter the conservatory but to study privately; lessons became twice-weekly in 1905 and lasted until Rimsky's death in 1908, mainly in orchestration. Stravinsky's Symphony in E-flat, Op. 1, is dedicated “to my dear teacher”.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Stravinsky's private study with Rimsky-Korsakov, 1902–08.",
+  "url": "https://en.wikipedia.org/wiki/Symphony_in_E-flat_(Stravinsky)"
+ }
+},
+
+{
+ "id": "mussorgsky-rimsky-boris",
+ "from": "mussorgsky",
+ "to": "rimsky",
+ "type": "championed",
+ "year": 1896,
+ "idea": "Rimsky-Korsakov, once his roommate, smooths and reorchestrates Mussorgsky's Boris and carries it onto the world's stages.",
+ "tags": [
+  "orchestration",
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "mussorgsky",
+  "work": "boris"
+ },
+ "listenFor": "Compare a recording of Mussorgsky's own Boris with Rimsky-Korsakov's version: Rimsky polishes the harmony and gives it a brilliant, full orchestra; Mussorgsky's original is starker, darker and rougher, closer to speech.",
+ "context": "In the winter of 1871–72 the two shared a room and a piano, Mussorgsky working on Boris in the mornings and Rimsky on The Maid of Pskov in the afternoons. After Mussorgsky's death Rimsky edited and reorchestrated much of his music; his Boris, first staged in 1896, made the opera famous but was later attacked for taming it.",
+ "confidence": "documented",
+ "source": {
+  "note": "Rimsky-Korsakov's Boris Godunov (1896, rev. 1908); the shared room of 1871–72.",
+  "url": "https://en.wikipedia.org/wiki/Boris_Godunov_(opera)"
+ }
+},
+
+{
+ "id": "mussorgsky-debussy-boris",
+ "from": "mussorgsky",
+ "to": "debussy",
+ "type": "studied",
+ "year": 1889,
+ "idea": "Mussorgsky's speech-like vocal lines show Debussy how to set French in Pelléas.",
+ "tags": [
+  "art-song",
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "mussorgsky",
+  "work": "boris"
+ },
+ "toPiece": {
+  "composer": "debussy",
+  "work": "pelleas"
+ },
+ "listenFor": "In Boris the voices follow the rise and fall of spoken Russian rather than singing tunes. Pelléas does the same in French: the singers almost speak on pitch, rarely breaking into song, while the orchestra carries the colour and feeling.",
+ "context": "Debussy read the score of Boris, which Saint-Saëns had brought back from Russia, around 1889, and was absorbed in it when he began Pelléas in 1893. Exactly when he first knew it is uncertain; the influence on his vocal writing is widely accepted.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Debussy and Boris Godunov; Pelléas et Mélisande (1893–1902).",
+  "url": "https://arbiterrecords.org/debussys-ear-dives-into-boris/"
+ }
+},
+
+{
+ "id": "mussorgsky-ravel-pictures",
+ "from": "mussorgsky",
+ "to": "ravel",
+ "type": "modelled",
+ "year": 1922,
+ "idea": "A piano suite turned into one of the great showpieces of orchestration.",
+ "tags": [
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "mussorgsky",
+  "work": "pictures"
+ },
+ "toPiece": {
+  "composer": "ravel",
+  "work": "pictures"
+ },
+ "listenFor": "Mussorgsky's piano suite walks through a gallery of his friend Hartmann's pictures. Ravel gives each its own colour: a solo trumpet for the opening Promenade, an alto saxophone for The Old Castle, a lumbering solo tuba for the ox-cart Bydło, and the full orchestra with bells for The Great Gate of Kiev.",
+ "context": "Commissioned by Serge Koussevitzky, Ravel made the orchestration in 1922 and Koussevitzky premiered it in Paris that October. Until then Pictures was little known even as a piano piece.",
+ "confidence": "documented",
+ "source": {
+  "note": "Pictures at an Exhibition, orch. Ravel (1922).",
+  "url": "https://www.bso.org/works/pictures-at-an-exhibition"
+ }
+},
+
+{
+ "id": "mussorgsky-shostakovich-death",
+ "from": "mussorgsky",
+ "to": "shostakovich",
+ "type": "championed",
+ "year": 1940,
+ "idea": "Shostakovich reorchestrates Mussorgsky's operas and songs, and builds his own late song-symphony about death.",
+ "tags": [
+  "art-song",
+  "orchestration"
+ ],
+ "fromPiece": {
+  "composer": "mussorgsky",
+  "work": "songsdeath"
+ },
+ "toPiece": {
+  "composer": "shostakovich",
+  "work": "sym14"
+ },
+ "listenFor": "In Songs and Dances of Death, Death appears in four guises, as lullaby-singer, serenader, dancer and field marshal. Shostakovich's Fourteenth Symphony is also a cycle of songs about death for voices and a small orchestra of strings and percussion, its vocal lines as stark and speech-like as Mussorgsky's.",
+ "context": "Mussorgsky was one of Shostakovich's favourite composers. He reorchestrated Boris Godunov in 1939–40 and Khovanshchina in 1958–59, and orchestrated Songs and Dances of Death, one of his favourite works. The Fourteenth Symphony followed in 1969.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Shostakovich's Mussorgsky orchestrations (Boosey & Hawkes).",
+  "url": "https://www.boosey.com/cr/music/Modest-Mussorgsky-Songs-and-Dances-of-Death/5311"
+ }
+},
+
+{
+ "id": "liszt-borodin-weimar",
+ "from": "liszt",
+ "to": "borodin",
+ "type": "met",
+ "year": 1877,
+ "idea": "Liszt encourages the chemist who composed on Sundays and spreads his music in the West.",
+ "tags": [
+  "programme-music",
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "liszt",
+  "work": "preludes"
+ },
+ "toPiece": {
+  "composer": "borodin",
+  "work": "steppes"
+ },
+ "listenFor": "Borodin's In the Steppes of Central Asia is a short orchestral picture in Liszt's programme manner: a Russian tune and an Eastern tune approach, combine in counterpoint over a steady caravan rhythm, then fade into the distance.",
+ "context": "On a trip to Germany for his chemistry work in 1877, Borodin visited Liszt in Weimar; they played through his symphonies in duet versions, and Liszt performed the Scherzo of the Second at one of his matinées. Liszt then arranged performances of Borodin's symphonies in Germany, beginning his reputation abroad.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Borodin's visits to Liszt in Weimar (1877, 1881, 1885).",
+  "url": "https://en.wikipedia.org/wiki/Alexander_Borodin"
+ }
+},
+
+{
+ "id": "borodin-rimsky-igor",
+ "from": "borodin",
+ "to": "rimsky",
+ "type": "championed",
+ "year": 1887,
+ "idea": "Rimsky-Korsakov and Glazunov complete Borodin's unfinished Prince Igor.",
+ "tags": [
+  "orchestration",
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "borodin",
+  "work": "polovtsian"
+ },
+ "listenFor": "The Polovtsian Dances, with their slow, sinuous maidens' song and wild, galloping dances, were orchestrated by Rimsky-Korsakov from Borodin's material; the overture was written down by Glazunov from his memory of Borodin playing it at the piano.",
+ "context": "Borodin died in February 1887 with Prince Igor unfinished after nearly 20 years. Rimsky-Korsakov and Glazunov edited, completed and orchestrated it, and it was first staged in St Petersburg in 1890.",
+ "confidence": "documented",
+ "source": {
+  "note": "Prince Igor, completed by Rimsky-Korsakov and Glazunov (1887–90).",
+  "url": "https://en.wikipedia.org/wiki/Prince_Igor"
+ }
+},
+
+{
+ "id": "borodin-ravel-alamaniere",
+ "from": "borodin",
+ "to": "ravel",
+ "type": "modelled",
+ "year": 1913,
+ "idea": "A loving pastiche of Borodin's lyrical style.",
+ "tags": [
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "borodin",
+  "work": "quartet2"
+ },
+ "toPiece": {
+  "composer": "ravel",
+  "work": "alamaniere"
+ },
+ "listenFor": "Borodin's Second Quartet, famous for its Nocturne, sings with long, warm melodies and gentle chromatic harmony. Ravel's “À la manière de Borodine” is a short piano waltz in that style, affectionate imitation rather than parody.",
+ "context": "Ravel wrote two pastiches in 1912–13, “in the manner of” Borodin and Chabrier, for a series organised by the pianist Alfredo Casella. Ravel and his circle of friends admired the Russian Five, Borodin especially.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "À la manière de… Borodine, Chabrier, M. 63 (1913).",
+  "url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Maurice_Ravel"
+ }
+},
+
+{
+ "id": "haydn-prokofiev-classical",
+ "from": "haydn",
+ "to": "prokofiev",
+ "type": "modelled",
+ "year": 1917,
+ "idea": "A symphony written as Haydn might have written it had he lived in Prokofiev's day.",
+ "tags": [
+  "neoclassicism",
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "haydn",
+  "work": "sym101"
+ },
+ "toPiece": {
+  "composer": "prokofiev",
+  "work": "classical"
+ },
+ "listenFor": "Haydn's late symphonies are witty, compact and full of surprises, for a Classical orchestra of paired winds without trombones. Prokofiev's Classical Symphony uses the same orchestra and forms, but the tunes leap and the harmony slips sideways into unexpected keys, a Haydn joke in a modern accent.",
+ "context": "Prokofiev wrote it in 1916–17, partly without a piano, and gave it the name “Classical” himself, half as a tease. He conducted the premiere in Petrograd in April 1918. It is one of the first neoclassical works, years before Stravinsky's.",
+ "confidence": "documented",
+ "source": {
+  "note": "Symphony No. 1 in D, “Classical”, Op. 25 (1917).",
+  "url": "https://en.wikipedia.org/wiki/Symphony_No._1_(Prokofiev)"
+ }
+},
+
+{
+ "id": "tchaikovsky-prokofiev-cinderella",
+ "from": "tchaikovsky",
+ "to": "prokofiev",
+ "type": "modelled",
+ "year": 1944,
+ "idea": "A full-length classical ballet in the tradition of Tchaikovsky's, with waltzes, variations and pas de deux.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "fromPiece": {
+  "composer": "tchaikovsky",
+  "work": "sleeping"
+ },
+ "toPiece": {
+  "composer": "prokofiev",
+  "work": "cinderella"
+ },
+ "listenFor": "The Sleeping Beauty is a fairy tale told through set dances: fairy variations, waltzes, a grand pas de deux. Cinderella has the same plan, with a fairy godmother, fairies of the four seasons, a ball with waltzes and a midnight clock, but Prokofiev's harmony is bittersweet and his waltzes have a sardonic edge.",
+ "context": "Prokofiev wrote Cinderella between 1940 and 1944 and described it as a classical ballet with variations, adagios and pas de deux. He and his collaborators took Tchaikovsky's ballets as their model; it opened at the Bolshoi in November 1945.",
+ "confidence": "documented",
+ "source": {
+  "note": "Cinderella, Op. 87 (1940–44).",
+  "url": "https://en.wikipedia.org/wiki/Cinderella_(Prokofiev)"
+ }
+},
+
+{
+ "id": "webern-stravinsky-agon",
+ "from": "webern",
+ "to": "stravinsky",
+ "type": "studied",
+ "year": 1957,
+ "idea": "After Schoenberg's death, Stravinsky turns to the twelve-tone method through Webern.",
+ "tags": [
+  "twelve-tone"
+ ],
+ "fromPiece": {
+  "composer": "webern",
+  "work": "symphony"
+ },
+ "toPiece": {
+  "composer": "stravinsky",
+  "work": "agon"
+ },
+ "listenFor": "Webern's Symphony is spare and crystalline: tiny motifs passed between instruments, built on a twelve-note row in strict canons. Agon begins in Stravinsky's diatonic, Baroque-dance style and moves into twelve-tone writing as it goes, but keeps his bright, dry sound and dance rhythm.",
+ "context": "Robert Craft, who joined Stravinsky in 1948, introduced him to Schoenberg's and especially Webern's music. After Schoenberg died in July 1951 Stravinsky moved step by step into serial writing, from the Cantata (1951–52) through In Memoriam Dylan Thomas and Canticum sacrum to Agon (1957) and Threni.",
+ "confidence": "accepted",
+ "source": {
+  "note": "Stravinsky's serial period; Cambridge Companion to Stravinsky, “Stravinsky the serialist”.",
+  "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-stravinsky/stravinsky-the-serialist/2697A6C4033D1EC5196F601515F96600"
+ }
+}
+]}

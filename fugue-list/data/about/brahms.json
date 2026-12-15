@@ -1,0 +1,22 @@
+{
+ "sym1": {
+  "history": "Brahms worked on it, on and off, from about 1855 to 1876, held back by the sense of Beethoven's footsteps behind him. It was first performed in Karlsruhe on 4 November 1876 under Otto Dessoff.",
+  "listen": "It opens with the timpani pounding one note while the strings climb and the winds sink. The turning point is the slow introduction to the finale: after plucked strings that speed up nervously, a horn call rings out (Brahms had sent it to Clara Schumann on a postcard as an alphorn tune), then a quiet trombone chorale, and then the broad C major string tune that everyone noticed resembles the ‘Ode to Joy’. Brahms's answer was that any fool could see that."
+ },
+ "sym4": {
+  "history": "Composed in the summers of 1884 and 1885 at Mürzzuschlag in the Austrian Alps, and first performed at Meiningen on 25 October 1885 with Brahms conducting.",
+  "listen": "The first theme is a chain of falling thirds, and falling thirds keep returning through the work. The slow movement opens with horns in an archaic-sounding scale (the Phrygian mode), and the third movement is a boisterous scherzo with triangle. In the finale the winds and trombones state an eight-bar theme, one chord to a bar, and 30 variations follow over it without a break. Listen for the still centre, a slow flute solo, and for the trombones entering quietly like a chorale just after it."
+ },
+ "pc2": {
+  "history": "Begun after a trip to Italy in 1878 and finished in 1881; Brahms jokingly described it to a friend as a tiny little piano concerto with a tiny little wisp of a scherzo. He played the solo part himself at the premiere in Budapest on 9 November 1881.",
+  "listen": "It begins not with a bang but with a solo horn call, answered quietly by the piano, before the pianist plunges into a cadenza. The extra movement comes second: a stormy scherzo in D minor. The slow movement belongs at first to a solo cello, and the piano enters late, as if improvising around it; Brahms later reused the cello tune in a song. The finale is light and dancing, and leaves out the trumpets and drums altogether."
+ },
+ "vc": {
+  "history": "Written in the summer of 1878 at Pörtschach for his friend Joseph Joachim, who advised on the solo part and wrote the cadenza still most often played. Joachim gave the first performance in Leipzig on 1 January 1879, with Brahms conducting.",
+  "listen": "The orchestra sets out the themes for some minutes before the violin bursts in, in the minor, with a wild flourish. The slow movement opens with a long oboe melody over wind instruments alone; the violin never plays that tune straight, only decorates it. The finale is a rondo in the Hungarian style, a nod to Joachim's origins, with its theme in double stops (two strings at once)."
+ },
+ "requiem": {
+  "history": "Brahms chose the words himself from Luther's Bible and left out any mention of Christ's redemption; the deaths of Schumann in 1856 and of his own mother in 1865 lie behind it. Six movements were performed in Bremen Cathedral on Good Friday 1868. The fifth, with soprano solo, was added afterwards.",
+  "listen": "The first movement has no violins at all, so it glows darkly with violas and cellos. The second is a slow funeral march in triple time, ‘Denn alles Fleisch, es ist wie Gras’, that builds twice to a crushing climax. The third ends in a fugue over one bass note, D, held for its whole length. The fourth, ‘Wie lieblich sind deine Wohnungen’, is the gentle centre, and the last movement returns to the music and the first word of the opening: ‘Selig’, blessed."
+ }
+}

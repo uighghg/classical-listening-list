@@ -1,0 +1,696 @@
+{"links": [
+{
+ "id": "satie-debussy-gymnopedies",
+ "from": "satie",
+ "to": "debussy",
+ "type": "championed",
+ "year": 1897,
+ "idea": "Debussy orchestrates two of his friend's Gymnopédies and brings Satie's bare, static music into the concert hall.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "satie",
+  "work": "gymnopedies"
+ },
+ "listenFor": "Satie's Gymnopédies float a simple melody over a slow, swaying accompaniment of unresolved chords, with no development at all. Debussy's orchestration, for harp, strings and soft woodwinds, keeps that stillness, a quality his own music shares.",
+ "context": "Debussy orchestrated the first and third Gymnopédies in 1896, swapping their numbers, and they were first played at the Société nationale on 20 February 1897. The two had been friends since about 1891.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Gymnopédies, orch. Debussy (1896–97).",
+  "url": "https://en.wikipedia.org/wiki/Gymnop%C3%A9dies"
+ }
+},
+
+{
+ "id": "satie-ravel-fils",
+ "from": "satie",
+ "to": "ravel",
+ "type": "championed",
+ "year": 1911,
+ "idea": "Ravel presents the neglected Satie as a forerunner of modern French music.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "satie",
+  "work": "fils"
+ },
+ "toPiece": {
+  "composer": "ravel",
+  "work": "filsdesetoiles"
+ },
+ "listenFor": "Satie's preludes for Le fils des étoiles move in blocks of chords built in fourths, unrelated to any key, as early as 1891. Ravel's orchestration of the first prelude shows how far ahead of its time that harmony was.",
+ "context": "In 1911 Ravel and Debussy organised concerts presenting Satie as a precursor; at a Société musicale indépendante concert Ravel played Satie's music, including his own transcription of the Prelude to Le fils des étoiles. Satie, then studying counterpoint at the Schola Cantorum in his forties, suddenly became famous.",
+ "confidence": "documented",
+ "source": {
+  "note": "Cambridge, Music and Ultramodernism in France: “Ravel, Satie and the question of leadership”.",
+  "url": "https://www.cambridge.org/core/books/music-and-ultramodernism-in-france/musical-allegiances-and-factions-ravel-satie-and-the-question-of-leadership/5194F368F247881BAE831E8E8309CAA3"
+ }
+},
+
+{
+ "id": "satie-poulenc-six",
+ "from": "satie",
+ "to": "poulenc",
+ "type": "circle",
+ "year": 1918,
+ "idea": "Satie as the patron saint of Les Six: short, plain, witty music against Romantic and Impressionist excess.",
+ "tags": [
+  "french-modern",
+  "neoclassicism"
+ ],
+ "fromPiece": {
+  "composer": "satie",
+  "work": "parade"
+ },
+ "toPiece": {
+  "composer": "poulenc",
+  "work": "mouvements"
+ },
+ "listenFor": "Parade mixes music-hall tunes, ragtime and typewriters into short, deadpan numbers. Poulenc's Trois mouvements perpétuels, written the next year at 19, are just as simple and dry: an ostinato bass, a little tune, a few minutes, no development.",
+ "context": "Around 1917 the young composers who became Les Six adopted Satie as their patron saint, and Cocteau's manifesto Le Coq et l'Arlequin (1918) set out their aesthetic. Satie soon distanced himself from the group, but his influence on its early music was profound.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Les Six and Satie (Britannica).",
+  "url": "https://www.britannica.com/topic/Les-Six"
+ }
+},
+
+{
+ "id": "satie-milhaud-ameublement",
+ "from": "satie",
+ "to": "milhaud",
+ "type": "circle",
+ "year": 1920,
+ "idea": "Furniture music: music meant not to be listened to, performed by Satie and Milhaud together.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "satie",
+  "work": "salon"
+ },
+ "toPiece": {
+  "composer": "milhaud",
+  "work": "boeuf"
+ },
+ "listenFor": "Satie's furniture music is a short loop meant to repeat in the background, like wallpaper. Milhaud's Le bœuf sur le toit is a rondo in which one tune keeps coming back, fifteen times, between other melodies, cycling through all twelve keys.",
+ "context": "Satie coined “musique d'ameublement” in 1917. At its first public performance, at the Galerie Barbazanges in 1920, Milhaud was one of the performers and explained it to the audience, who frustrated the idea by falling silent to listen.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Furniture music (1917–20); Potter, Revue de musicologie (2015).",
+  "url": "https://en.wikipedia.org/wiki/Furniture_music"
+ }
+},
+
+{
+ "id": "satie-cage-vexations",
+ "from": "satie",
+ "to": "cage",
+ "type": "championed",
+ "year": 1948,
+ "idea": "Cage defends Satie and stages his music as a forerunner of a music built on time and repetition.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "satie",
+  "work": "vexations"
+ },
+ "toPiece": {
+  "composer": "cage",
+  "work": "433"
+ },
+ "listenFor": "Vexations is a short page of strange, rootless chords marked to be repeated 840 times. 4′33″ goes further in the same direction: a fixed span of time with no notes at all, in which the listener hears whatever happens.",
+ "context": "In 1948 Cage organised a Satie festival of some 25 concerts at Black Mountain College, introduced by his lecture “Defense of Satie”. On 9–10 September 1963 he organised the first complete performance of Vexations in New York, ten pianists taking turns for about 18 hours.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Cage's Satie festival (Black Mountain, 1948) and Vexations (New York, 1963).",
+  "url": "https://en.wikipedia.org/wiki/Vexations"
+ }
+},
+
+{
+ "id": "stravinsky-poulenc-biches",
+ "from": "stravinsky",
+ "to": "poulenc",
+ "type": "studied",
+ "year": 1924,
+ "idea": "Stravinsky's sharp, light neoclassicism, and his help, behind Poulenc's ballet for Diaghilev.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "fromPiece": {
+  "composer": "stravinsky",
+  "work": "pulcinella"
+ },
+ "toPiece": {
+  "composer": "poulenc",
+  "work": "biches"
+ },
+ "listenFor": "Pulcinella dresses 18th-century tunes in bright, clipped modern scoring. Les biches follows an 18th-century plan of overture and separate dances, and one movement is close to Pulcinella, though its tunes are Poulenc's own, flavoured with ragtime and music hall.",
+ "context": "The Rite of Spring made a deep impression on the young Poulenc, and Stravinsky helped get his first works published by Chester in London. Diaghilev commissioned Les biches in 1921; it opened in Monte Carlo in January 1924.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Les biches (1924); Moore on its sources.",
+  "url": "https://en.wikipedia.org/wiki/Les_biches"
+ }
+},
+
+{
+ "id": "debussy-messiaen-pelleas",
+ "from": "debussy",
+ "to": "messiaen",
+ "type": "studied",
+ "year": 1918,
+ "idea": "The score of Pelléas, given to a boy in Grenoble, as “probably the most decisive influence” on Messiaen.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "debussy",
+  "work": "pelleas"
+ },
+ "toPiece": {
+  "composer": "messiaen",
+  "work": "pre1"
+ },
+ "listenFor": "Pelléas floats on modal and whole-tone harmony and rich chords valued for their colour. Messiaen's first published piano Préludes (1928–29) begin in the same world: La colombe is a few bars of luminous chords and a gentle melody, already in his own modes.",
+ "context": "Messiaen's teacher Jehan de Gibon gave the young boy a score of Pelléas, which he called “a thunderbolt” and “probably the most decisive influence on me”. He went on teaching it in his Conservatoire classes for decades.",
+ "confidence": "documented",
+ "source": {
+  "note": "Messiaen on Pelléas (Messiaen's recollection).",
+  "url": "https://wikiwand.com/en/Olivier_Messiaen"
+ }
+},
+
+{
+ "id": "stravinsky-messiaen-rite",
+ "from": "stravinsky",
+ "to": "messiaen",
+ "type": "studied",
+ "year": 1939,
+ "idea": "Messiaen's analysis of The Rite of Spring gives him his “rhythmic characters”.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "stravinsky",
+  "work": "rite"
+ },
+ "toPiece": {
+  "composer": "messiaen",
+  "work": "quartet"
+ },
+ "listenFor": "In the Rite's sacrificial dance, short rhythmic cells grow longer and shorter against each other like characters in a fight. In the Quartet for the End of Time, the Danse de la fureur pours its rhythms out in unison, adding and subtracting small note values, a technique Messiaen traced partly to Stravinsky and partly to Indian rhythms.",
+ "context": "Messiaen first wrote on Stravinsky's rhythm in a 1939 article, and analysed The Rite in his famous Conservatoire classes. His Traité de rythme contains a long analysis of it, where he names the “personnages rythmiques”, rhythms that grow, shrink or stay fixed.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Messiaen, “Le rythme chez Igor Stravinsky” (1939); Traité de rythme, vol. II.",
+  "url": "https://resolve.cambridge.org/core/journals/tempo/article/messiaen-and-the-concept-of-personnages/7D4FEF2E1C30AE95911617A809F9CA38"
+ }
+},
+
+{
+ "id": "milhaud-villalobos-rio",
+ "from": "milhaud",
+ "to": "villalobos",
+ "type": "met",
+ "year": 1917,
+ "idea": "Milhaud, in Rio as Claudel's secretary, shows Villa-Lobos the new Paris music.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "milhaud",
+  "work": "boeuf"
+ },
+ "toPiece": {
+  "composer": "villalobos",
+  "work": "etudes"
+ },
+ "listenFor": "Le bœuf sur le toit is full of Brazilian tunes Milhaud heard in Rio, dressed in Parisian polytonality. Villa-Lobos's guitar Études, written in Paris, take the instrument into new territory with parallel chord shapes and modern harmony he absorbed from French music.",
+ "context": "Milhaud spent 1917–18 in Rio de Janeiro as secretary to the poet-diplomat Paul Claudel and met Villa-Lobos, bringing him music by Debussy, Satie and possibly Stravinsky. Villa-Lobos later spent much of the 1920s in Paris.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Milhaud in Rio, 1917–18, and Villa-Lobos.",
+  "url": "https://en.wikipedia.org/wiki/Heitor_Villa-Lobos"
+ }
+},
+
+{
+ "id": "bach-villalobos-bachianas",
+ "from": "bach",
+ "to": "villalobos",
+ "type": "modelled",
+ "year": 1938,
+ "idea": "Bach's counterpoint and forms fused with Brazilian song in nine Bachianas Brasileiras.",
+ "tags": [
+  "neoclassicism",
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "bach",
+  "work": "cello"
+ },
+ "toPiece": {
+  "composer": "villalobos",
+  "work": "bachianas5"
+ },
+ "listenFor": "Bach's cello suites weave a singing line full of implied harmony. Bachianas brasileiras No. 5 is scored for soprano and an orchestra of cellos: the cellos pluck and bow a Bach-like accompaniment while the voice spins a long, wordless Brazilian melody.",
+ "context": "Villa-Lobos wrote the nine Bachianas between 1930 and 1945, each pairing a Baroque title (prelude, aria, fugue, toccata) with a Brazilian one, as an attempt to adapt Bach's harmonic and contrapuntal procedures to Brazilian music.",
+ "confidence": "documented",
+ "source": {
+  "note": "Bachianas Brasileiras (1930–45).",
+  "url": "https://en.wikipedia.org/wiki/Bachianas_Brasileiras"
+ }
+},
+
+{
+ "id": "debussy-falla-homenaje",
+ "from": "debussy",
+ "to": "falla",
+ "type": "circle",
+ "year": 1920,
+ "idea": "Debussy's imagined Spain, and his support in Paris, answered with a guitar elegy that quotes it.",
+ "tags": [
+  "french-modern",
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "debussy",
+  "work": "est2"
+ },
+ "toPiece": {
+  "composer": "falla",
+  "work": "tombeaudebussy"
+ },
+ "listenFor": "Debussy's La soirée dans Grenade evokes Granada through a slow habanera rhythm and guitar-like strumming, though he hardly knew Spain. Falla's Homenaje, his only solo guitar piece, is a slow habanera too, and near its end it quotes La soirée dans Grenade.",
+ "context": "In Paris from 1907 to 1914 Falla played La vida breve to Debussy, who gave him support and advice; Debussy, Dukas and Ravel recommended his Pièces espagnoles to Durand. After Debussy's death Falla wrote the Homenaje for the memorial issue of La Revue musicale (December 1920).",
+ "confidence": "documented",
+ "source": {
+  "note": "Homenaje: Pour le tombeau de Claude Debussy (1920); Falla in Paris, 1907–14.",
+  "url": "https://www.manueldefalla.com/en/paris-1907-1914"
+ }
+},
+
+{
+ "id": "scarlatti-falla-harpsichord",
+ "from": "scarlatti",
+ "to": "falla",
+ "type": "modelled",
+ "year": 1926,
+ "idea": "Scarlatti, the Neapolitan who wrote his sonatas in Spain, as the model for a Spanish neoclassical concerto.",
+ "tags": [
+  "neoclassicism",
+  "keyboard-concerto"
+ ],
+ "fromPiece": {
+  "composer": "scarlatti",
+  "work": "sonatas"
+ },
+ "toPiece": {
+  "composer": "falla",
+  "work": "harpsichord"
+ },
+ "listenFor": "Scarlatti's sonatas crackle with Spanish guitar effects, crushed dissonances and rapid repeated notes. The finale of Falla's Harpsichord Concerto is cast in Scarlatti's style, the only movement with Baroque trills and mordents, its theme bright and dancing over the five accompanying instruments.",
+ "context": "Written for Wanda Landowska, who had played in Falla's El retablo de maese Pedro, and first performed in Barcelona on 5 November 1926. In the 1920s Falla followed Stravinsky's neoclassical lead, looking back to Scarlatti and the Spanish past.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Harpsichord Concerto (1923–26).",
+  "url": "https://en.wikipedia.org/wiki/Harpsichord_Concerto_(Falla)"
+ }
+},
+
+{
+ "id": "albeniz-falla-paris",
+ "from": "albeniz",
+ "to": "falla",
+ "type": "circle",
+ "year": 1907,
+ "idea": "The older Spanish master in Paris welcomes Falla, a model of Spanish music written in a modern French language.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "albeniz",
+  "work": "iberia"
+ },
+ "toPiece": {
+  "composer": "falla",
+  "work": "noches"
+ },
+ "listenFor": "Iberia, written in Paris and Nice, paints Andalusia in dense, glittering piano writing with French harmony. Falla's Nights in the Gardens of Spain, begun in Paris, does the same for piano and orchestra: Andalusian dance rhythms and guitar figures inside an impressionist haze.",
+ "context": "When Falla arrived in Paris in 1907, Albéniz was among the musicians who welcomed him, with Dukas, Debussy, Ravel and Viñes. Albéniz died in 1909, just after finishing Iberia.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Falla in Paris (1907–14), Archivo Manuel de Falla.",
+  "url": "https://www.manueldefalla.com/en/paris-1907-1914"
+ }
+},
+
+{
+ "id": "faure-nboulanger-teacher",
+ "from": "faure",
+ "to": "nboulanger",
+ "type": "taught",
+ "year": 1903,
+ "idea": "Fauré's composition class trains the teacher who would train half the 20th century.",
+ "tags": [
+  "french-modern"
+ ],
+ "fromPiece": {
+  "composer": "faure",
+  "work": "requiem"
+ },
+ "listenFor": "Fauré's Requiem is restrained, clear and gentle, every line placed with economy: the ideals of craft and clarity Boulanger later demanded of her own pupils.",
+ "context": "Nadia Boulanger entered the Paris Conservatoire as a child and studied composition with Fauré; in 1904 she won first prizes in organ, accompaniment and fugue. She became the most influential composition teacher of the century.",
+ "confidence": "documented",
+ "source": {
+  "note": "Nadia Boulanger at the Paris Conservatoire.",
+  "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+ }
+},
+
+{
+ "id": "monteverdi-nboulanger-1937",
+ "from": "monteverdi",
+ "to": "nboulanger",
+ "type": "championed",
+ "year": 1937,
+ "idea": "Boulanger's 1937 recordings launch the modern Monteverdi revival.",
+ "tags": [
+  "bach-revival"
+ ],
+ "fromPiece": {
+  "composer": "monteverdi",
+  "work": "zefiro"
+ },
+ "listenFor": "Listen to Monteverdi's madrigals and duets as Boulanger's small group of singers made them known in 1937: lively, rhythmic and expressive, with a piano continuo that sounds old-fashioned now but was revolutionary then.",
+ "context": "Recorded for HMV in Paris in February 1937 with a hand-picked group including Hugues Cuénod, the set of five 78s became a classic and is credited with much of the Monteverdi revival that followed. She recorded Monteverdi again for Decca in 1952–54.",
+ "confidence": "documented",
+ "source": {
+  "note": "Boulanger Ensemble, Monteverdi (HMV DB 5038–42, 1937).",
+  "url": "https://www.pristineclassical.com/products/paco011"
+ }
+},
+
+{
+ "id": "nboulanger-copland-paris",
+ "from": "nboulanger",
+ "to": "copland",
+ "type": "taught",
+ "year": 1921,
+ "idea": "Boulanger's first American pupil learns European craft and goes home to write American music.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "toPiece": {
+  "composer": "copland",
+  "work": "symorgan"
+ },
+ "listenFor": "Copland's Symphony for Organ and Orchestra, written for Boulanger to play on her American tour in 1925, shows her training: tight motivic construction, clear counterpoint and Stravinskian rhythms, with a jazzy edge that is already Copland's own.",
+ "context": "Copland went to France in the early 1920s and became Boulanger's first American composition pupil, studying with her for three years. She commissioned the organ symphony and played it with Walter Damrosch in New York in January 1925.",
+ "confidence": "documented",
+ "source": {
+  "note": "Copland's studies with Nadia Boulanger (1921–24).",
+  "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+ }
+},
+
+{
+ "id": "nboulanger-piazzolla-paris",
+ "from": "nboulanger",
+ "to": "piazzolla",
+ "type": "taught",
+ "year": 1954,
+ "idea": "Boulanger tells the Argentine composer that his real music is in his tangos.",
+ "tags": [
+  "neoclassicism"
+ ],
+ "toPiece": {
+  "composer": "piazzolla",
+  "work": "fuga"
+ },
+ "listenFor": "Fuga y misterio opens as a strict fugue, each instrument entering with the subject in turn, then dissolves into a tango: the classical craft Piazzolla learned and the music Boulanger told him to trust, in one piece.",
+ "context": "Piazzolla went to Paris in 1954 to study with Boulanger, hoping to become a classical composer. In his own often-told account, she heard his tangos and told him that this was the true Piazzolla; the episode changed his career.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Piazzolla's studies with Nadia Boulanger (1954–55).",
+  "url": "https://en.wikipedia.org/wiki/Astor_Piazzolla"
+ }
+},
+
+{
+ "id": "ginastera-piazzolla-lessons",
+ "from": "ginastera",
+ "to": "piazzolla",
+ "type": "taught",
+ "year": 1941,
+ "idea": "Ginastera teaches the young bandoneonist orchestration and the modern classics, Stravinsky and Bartók.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "ginastera",
+  "work": "danzas"
+ },
+ "toPiece": {
+  "composer": "piazzolla",
+  "work": "estaciones"
+ },
+ "listenFor": "Ginastera's Danzas argentinas take Argentine dance rhythms, sharp accents and guitar-string chords into concert piano music. Piazzolla's Four Seasons of Buenos Aires take the tango the same way into the concert hall, with driving rhythm, dissonant counterpoint and long lyrical slow sections.",
+ "context": "From 1941 Piazzolla studied privately with Ginastera in Buenos Aires for five or six years, alongside his work as a bandoneonist in tango orchestras.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Piazzolla's studies with Ginastera from 1941.",
+  "url": "https://en.wikipedia.org/wiki/Astor_Piazzolla"
+ }
+},
+
+{
+ "id": "copland-ginastera-tanglewood",
+ "from": "copland",
+ "to": "ginastera",
+ "type": "taught",
+ "year": 1946,
+ "idea": "Copland brings the Argentine composer to Tanglewood: a shared idea of an art music of the Americas.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "copland",
+  "work": "salon"
+ },
+ "toPiece": {
+  "composer": "ginastera",
+  "work": "estancia"
+ },
+ "listenFor": "El Salón México builds an orchestral showpiece from Mexican dance-hall tunes and shifting rhythms. Ginastera's Estancia does the same for the Argentine pampas, ending in the stamping Malambo, a gaucho dance of driving, irregular accents.",
+ "context": "Ginastera studied with Copland at the Berkshire Music Center at Tanglewood in 1946, during a stay in the United States in 1945–47.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Latin American students at Tanglewood (Boston Symphony Orchestra archives).",
+  "url": "https://www.bso.org/exhibits/latin-american-students-at-the-tanglewood-music-center"
+ }
+},
+
+{
+ "id": "ives-copland-yaddo",
+ "from": "ives",
+ "to": "copland",
+ "type": "championed",
+ "year": 1932,
+ "idea": "Copland programmes Ives's songs at Yaddo, a turning point in the recognition of the reclusive pioneer.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "ives",
+  "work": "songs114"
+ },
+ "listenFor": "Ives's 114 Songs, privately printed in 1922, range from hymn-like simplicity to clashing, polytonal collages of American tunes. Listen to them as the 1932 Yaddo audience heard them: an American who had done new things decades before anyone noticed.",
+ "context": "Copland was the main organiser of the first Yaddo Festival of contemporary American music in 1932, where a group of Ives's songs was sung; it marked a turning point in how critics received Ives. Copland never stated his reasons directly.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Yaddo Festival, 1932.",
+  "url": "https://pages.stolaf.edu/americanmusic/2017/11/06/yaddo-festival-brings-music-of-copland-and-ives-together/"
+ }
+},
+
+{
+ "id": "ives-bernstein-second",
+ "from": "ives",
+ "to": "bernstein",
+ "type": "championed",
+ "year": 1951,
+ "idea": "Bernstein premieres Ives's Second Symphony half a century after it was written.",
+ "tags": [
+  "symphony",
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "ives",
+  "work": "sym2"
+ },
+ "listenFor": "Ives's Second weaves American hymns, marches and popular songs into a European symphonic frame, ending with Columbia, the Gem of the Ocean and a famously rude, dissonant final chord.",
+ "context": "Bernstein conducted the New York Philharmonic in the premiere on 22 February 1951 at Carnegie Hall, broadcast nationally; Ives, then 76, did not attend. Bernstein made cuts and changes, and later scholars criticised the score he used.",
+ "confidence": "documented",
+ "source": {
+  "note": "Symphony No. 2 (Ives), premiered 22 February 1951.",
+  "url": "https://en.wikipedia.org/wiki/Symphony_No._2_(Ives)"
+ }
+},
+
+{
+ "id": "copland-bernstein-mentor",
+ "from": "copland",
+ "to": "bernstein",
+ "type": "circle",
+ "year": 1938,
+ "idea": "Copland, demanding and generous, as the young Bernstein's mentor and model of an American concert style.",
+ "tags": [
+  "national-voice"
+ ],
+ "fromPiece": {
+  "composer": "copland",
+  "work": "salon"
+ },
+ "toPiece": {
+  "composer": "bernstein",
+  "work": "dances"
+ },
+ "listenFor": "El Salón México, which the young Bernstein arranged for piano, is built on dance rhythms that shift between twos and threes. Bernstein's West Side Story dances use the same rhythmic energy and open, brassy scoring for New York streets.",
+ "context": "Bernstein wrote to Copland about El Salón México in October 1938 and made a piano arrangement of it, published around 1941. Copland became his mentor, a demanding but generous one, and the two remained close for life.",
+ "confidence": "documented",
+ "ideaStatus": "accepted",
+ "source": {
+  "note": "Aaron Copland and Leonard Bernstein (Leonard Bernstein Office).",
+  "url": "https://leonardbernstein.com/news/blog/310/aaron-copland-at-125-a-defining-musical-friendship"
+ }
+},
+
+{
+ "id": "beethoven-ives-concord",
+ "from": "beethoven",
+ "to": "ives",
+ "type": "modelled",
+ "year": 1915,
+ "idea": "Beethoven's four-note “oracle” at the heart of an American philosophical sonata.",
+ "tags": [
+  "quotation"
+ ],
+ "fromPiece": {
+  "composer": "beethoven",
+  "work": "sym5"
+ },
+ "toPiece": {
+  "composer": "ives",
+  "work": "concord"
+ },
+ "listenFor": "The opening four notes of Beethoven's Fifth appear in every movement of the Concord Sonata, woven into what Ives called the “human faith” melody: sometimes thundered, sometimes hidden, and in The Alcotts played gently as a parlour memory of Beethoven.",
+ "context": "Ives wrote in his Essays before a Sonata that the opening of the Fifth was an oracle carrying one of Beethoven's greatest messages; it is one of two quotations in the sonata he openly acknowledged.",
+ "confidence": "documented",
+ "source": {
+  "note": "Piano Sonata No. 2, “Concord, Mass., 1840–60” (1915); Ives, Essays before a Sonata.",
+  "url": "https://en.wikipedia.org/wiki/Piano_Sonata_No._2_(Ives)"
+ }
+},
+
+{
+ "id": "schoenberg-gershwin-tennis",
+ "from": "schoenberg",
+ "to": "gershwin",
+ "type": "circle",
+ "year": 1936,
+ "idea": "Tennis partners in Beverly Hills: the radical modernist and the Broadway composer admire each other.",
+ "tags": [
+  "twelve-tone"
+ ],
+ "fromPiece": {
+  "composer": "schoenberg",
+  "work": "op31"
+ },
+ "toPiece": {
+  "composer": "gershwin",
+  "work": "preludes"
+ },
+ "listenFor": "Schoenberg's Variations for Orchestra and Gershwin's Preludes have little in common in sound. What joined the two men was mutual respect: Gershwin studied modern scores and painted Schoenberg's portrait, and Schoenberg treated him as a fellow composer, not an entertainer.",
+ "context": "In 1936–37 the two played tennis on Gershwin's court in Beverly Hills, Gershwin painted a portrait of Schoenberg, and after Gershwin's death in July 1937 Schoenberg recorded a tribute mourning a friend whose amiable personality had been very dear to him.",
+ "confidence": "documented",
+ "ideaStatus": "unproven",
+ "source": {
+  "note": "Schoenberg and Gershwin in Los Angeles; Schoenberg's 1937 tribute.",
+  "url": "https://schoenberg.at/en/newsblog/george-gershwin-films-arnold-schoenberg"
+ }
+},
+
+{
+ "id": "berg-gershwin-wozzeck",
+ "from": "berg",
+ "to": "gershwin",
+ "type": "met",
+ "year": 1928,
+ "idea": "Gershwin meets Berg in Vienna, prizes his Wozzeck score, and writes an American folk opera.",
+ "tags": [
+  "music-drama"
+ ],
+ "fromPiece": {
+  "composer": "berg",
+  "work": "wozzeck"
+ },
+ "toPiece": {
+  "composer": "gershwin",
+  "work": "porgy"
+ },
+ "listenFor": "Wozzeck tells the story of a poor, exploited man in a string of short scenes, each built on a strict musical form, and uses a tavern band and popular-style tunes. Porgy and Bess also gives an opera to the poor and marginal, mixes popular song with operatic recitative, and, some scholars argue, borrows Wozzeck's scene structures.",
+ "context": "In Vienna in 1928 Berg had a string quartet play his Lyric Suite for Gershwin, who hesitated to play his own music afterwards; Berg told him “music is music”. Gershwin's score of Wozzeck was one of his prize possessions.",
+ "dispute": "Christopher Reynolds (Journal of the Society for American Music) argues that Porgy and Bess is heavily indebted to Wozzeck in its structures; Allen Forte doubted the story of lessons with Berg and how direct any influence was.",
+ "confidence": "disputed",
+ "source": {
+  "note": "Reynolds, “Porgy and Bess: An American Wozzeck”, JSAM.",
+  "url": "https://cambridge.org/core/journals/journal-of-the-society-for-american-music/article/abs/porgy-and-bess-an-american-wozzeck/EEF2F3995625A15D7135FC3A2C077D4E"
+ }
+},
+
+{
+ "id": "brahms-barber-cellosonata",
+ "from": "brahms",
+ "to": "barber",
+ "type": "studied",
+ "year": 1932,
+ "idea": "Brahms as the model for the young Barber's lyrical, tightly built chamber and symphonic music, taught by two Brahms admirers.",
+ "tags": [
+  "symphony"
+ ],
+ "fromPiece": {
+  "composer": "brahms",
+  "work": "cs2"
+ },
+ "toPiece": {
+  "composer": "barber",
+  "work": "cellosonata"
+ },
+ "listenFor": "Brahms's F major Cello Sonata surges with rich, deep piano writing and long, ardent cello lines. Barber's Cello Sonata, written at 22, has the same full piano voicing and Romantic pathos, and its middle movement folds a scherzo into an adagio, a device found in Brahms.",
+ "context": "Barber's development was guided by two admirers of Brahms: his uncle, the composer Sidney Homer, and his teacher at the Curtis Institute, Rosario Scalero, who stressed counterpoint and form and to whom the sonata is dedicated. A Duke dissertation (2024) traces a close dialogue with Brahms's symphonies in Barber's one-movement First Symphony (1936).",
+ "confidence": "accepted",
+ "source": {
+  "note": "Barber's Cello Sonata, Op. 6 (1932); Brahms and Barber's First Symphony (Duke dissertation, 2024).",
+  "url": "https://dukespace.lib.duke.edu/items/9ef4fc3a-eac7-4208-8c56-3fa999e4ab97"
+ }
+}
+]}

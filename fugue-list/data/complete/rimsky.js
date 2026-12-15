@@ -1,0 +1,155 @@
+// Nikolai Rimsky-Korsakov: works list. Source: https://en.wikipedia.org/wiki/List_of_compositions_by_Nikolai_Rimsky-Korsakov
+// Complete by genre for the operas, symphonies, orchestral works, concertante works, chamber music, choral works and piano works the source lists
+// (the source calls itself a partial list). Songs are one entry per opus, plus two of the best-known single songs; the two folk-song collections are one entry each.
+// Left out: his editions, completions and orchestrations of other composers' works (Borodin, Cui, Dargomyzhsky, Glinka, Mussorgsky),
+// the unstaged collaborative Mlada of 1872, and the song "In the blood burns the fire of desire" (provenance unknown).
+// The Serenade for cello and piano (1893) is the same piece as the Serenade Op. 37 and shares its entry.
+COMPLETE("rimsky", [
+  ["Operas", "opera", "opera", [
+    ["pskovityanka", "The Maid of Pskov (Pskovityanka)", "", "1868–72, rev. 1876–77, 1891–92"],
+    ["maynight", "May Night", "", "1878–79"],
+    ["snowmaiden", "The Snow Maiden (Snegurochka)", "", "1880–81, rev. c. 1895"],
+    ["mlada", "Mlada", "", "1889–90", "", "ballet"],
+    ["christmaseve", "Christmas Eve", "", "1894–95"],
+    ["sadkoopera", "Sadko", "", "1895–96"],
+    ["op48", "Mozart and Salieri", "Op. 48", "1897"],
+    ["op54", "The Noblewoman Vera Sheloga", "Op. 54", "1898"],
+    ["tsarsbride", "The Tsar's Bride", "", "1898"],
+    ["saltan", "The Tale of Tsar Saltan", "", "1899–1900"],
+    ["servilia", "Servilia", "", "1900–01"],
+    ["kashchey", "Kashchey the Immortal", "", "1901–02"],
+    ["panvoyevoda", "Pan Voyevoda", "", "1902–03"],
+    ["kitezh", "The Legend of the Invisible City of Kitezh and the Maiden Fevroniya", "", "1903–04"],
+    ["cockerel", "The Golden Cockerel", "", "1906–07"]
+  ]],
+  ["Orchestral works", "orch", "", [
+    ["scheherazade", "Scheherazade", "Op. 35", "1888"],
+    ["capriccio", "Capriccio espagnol", "Op. 34", "1887"],
+    ["easter", "Russian Easter Festival Overture", "Op. 36", "1888"],
+    ["op5", "Sadko, musical tableau", "Op. 5", "1867, rev. 1869, 1891–92", "", "programme"],
+    ["op28", "Overture on Three Russian Themes", "Op. 28", "1866, rev. 1879–80", "", "folk"],
+    ["op6", "Fantasy on Serbian Themes", "Op. 6", "1867, rev. 1886–87", "", "folk"],
+    ["op29", "Fairytale (Skazka)", "Op. 29", "1879–80", "", "programme"],
+    ["op31", "Sinfonietta on Russian Themes in A minor", "Op. 31", "1879–84", "", "folk"],
+    ["pskovmusic", "Music to Mei's drama The Maid of Pskov", "", "1877", "", "opera"],
+    ["op61", "On the Tomb, prelude in memory of Belaieff", "Op. 61", "1904", "", "lament"],
+    ["op62", "Dubinushka", "Op. 62", "1905, rev. 1906", "", "folk"],
+    ["zdravitsa", "Greeting (Zdravitsa)", "", "1907"],
+    ["op63", "Neapolitan Song (“Funiculì, funiculà”)", "Op. 63", "1907"],
+    ["russianvar4", "Variations on a Russian Theme: Theme and Variation No. 4 (collaborative)", "", "1903", "", "variations folk"]
+  ]],
+  ["Symphonies", "orch", "", [
+    ["sym1", "Symphony No. 1 in E minor", "Op. 1", "1861–65, rev. 1884"],
+    ["antar", "Antar (Symphony No. 2)", "Op. 9", "1868, rev. 1875, 1897", "", "programme"],
+    ["sym3", "Symphony No. 3 in C major", "Op. 32", "1866–73, rev. 1886"]
+  ]],
+  ["Orchestral suites from the operas", "orch", "opera", [
+    ["bumblebee", "Flight of the Bumblebee", "", "1900"],
+    ["op57", "The Tale of Tsar Saltan, suite (“Three Musical Pictures”)", "Op. 57", "1903"],
+    ["snowmaidensuite", "The Snow Maiden, suite", "", ""],
+    ["skomorokhi", "The Snow Maiden: Dance of the Skomorokhi (“Dance of the Tumblers”)", "", "1880–81", "", "dance"],
+    ["mladasuite", "Mlada, suite", "", ""],
+    ["mladaprocession", "Mlada: Procession of the Nobles", "", "1889–90"],
+    ["triglav", "Night on Mount Triglav", "", "1899–1901", "", "programme"],
+    ["christmasevesuite", "Christmas Eve, suite", "", ""],
+    ["christmasevepolonaise", "Christmas Eve: Polonaise", "", "1894–95", "", "polonaise"],
+    ["op59", "Pan Voyevoda, suite", "Op. 59", ""],
+    ["cockerelwedding", "The Golden Cockerel: Introduction and Wedding Procession", "", ""],
+    ["cockerelsuite", "The Golden Cockerel, suite (arr. Glazunov and Steinberg)", "", ""],
+    ["kitezhsuite", "The Legend of the Invisible City of Kitezh, suite (arr. Glazunov and Steinberg)", "", ""]
+  ]],
+  ["Concertos and concertante works", "conc", "", [
+    ["op30", "Piano Concerto in C♯ minor", "Op. 30", "1882–83", "", "folk"],
+    ["trombone", "Trombone Concerto in B♭ major, with military band", "", "1877"],
+    ["oboevar", "Variations on a Theme by Glinka in G minor, for oboe and military band", "", "1878", "", "variations"],
+    ["clarinet", "Konzertstück in E♭ major, for clarinet and military band", "", "1878"],
+    ["op33", "Fantasy on Two Russian Themes, for violin and orchestra", "Op. 33", "1886–87", "", "folk"],
+    ["polishmazurka", "Mazurka on Three Polish Folk Themes, for violin and orchestra (“Souvenir de trois chants polonais”)", "", "1888", "", "folk mazurka"],
+    ["op37", "Serenade for cello and orchestra (also for cello and piano)", "Op. 37", "1893, orch. 1903"]
+  ]],
+  ["Chamber music", "cham", "", [
+    ["op12", "String Quartet in F major", "Op. 12", "1875"],
+    ["sextet", "String Sextet in A major", "", "1876"],
+    ["quintet", "Quintet in B♭ major for flute, clarinet, horn, bassoon and piano", "", "1876"],
+    ["russianquartet", "String Quartet on Russian Themes", "", "1878–79", "", "folk"],
+    ["chorale", "Four Variations on a Chorale in G minor, for string quartet", "", "1885", "", "variations sacred"],
+    ["blaf", "String Quartet “B-la-F”, first movement (collaborative)", "", "1886"],
+    ["jourdefete", "Jour de fête (Imeniny), finale “Round Dance” (collaborative string quartet)", "", "1887", "", "dance"],
+    ["hornnocturne", "Nocturne in F major for four horns", "", "c. 1888"],
+    ["hornduets", "Two Duets in F major for two horns", "", "c. 1883–94"],
+    ["canzonetta", "Canzonetta and Tarantella for two clarinets", "", "c. 1883–94"],
+    ["quartetg", "String Quartet in G major", "", "1897"],
+    ["trio", "Piano Trio in C minor (completed by Maximilian Steinberg)", "", "1897"],
+    ["quartetvar", "Variations on a Russian Theme: Theme and Variation No. 4 in G major, for string quartet (collaborative)", "", "1898", "", "variations folk"],
+    ["vendredis", "Allegro in B♭ major for string quartet (from Les vendredis)", "", "1899"]
+  ]],
+  ["Choral works", "chor", "", [
+    ["op13", "Two Choruses for women's voices", "Op. 13", "1874"],
+    ["op14", "Four Variations and a Fughetta on the Russian Folksong “Nadoeli nochi”", "Op. 14", "1874", "", "variations fugue folk"],
+    ["op16", "Six Choruses", "Op. 16", "1875–76"],
+    ["op18", "Two Choruses for mixed voices", "Op. 18", "1876"],
+    ["op23", "Four Choruses for men's voices", "Op. 23", "1876"],
+    ["op20", "Poem about Alexei, Man of God", "Op. 20", "1878", "", "sacred"],
+    ["op19", "Fifteen Russian Folksongs for mixed chorus", "Op. 19", "1879", "", "folk"],
+    ["op21", "Glory (Slava), for mixed chorus and orchestra", "Op. 21", "", "", "folk"],
+    ["childrenchoruses", "Two Choruses for children's voices", "", "1884"],
+    ["op44", "Switezianka, cantata", "Op. 44", "1897"],
+    ["op58", "Song of Oleg the Wise, cantata", "Op. 58", "1899"],
+    ["op60", "From Homer, prelude-cantata", "Op. 60", "1901"]
+  ]],
+  ["Sacred choral works", "chor", "sacred", [
+    ["tebeboga", "Thee, O God, We Praise (Tebe Boga khvalim), for double chorus", "", "1883"],
+    ["op22", "Liturgy of St John Chrysostom: Eight Four-Voice Compositions", "Op. 22", "1883"],
+    ["op22b", "Six Sacred Arrangements of Chant Melodies", "Op. 22b", "1884"],
+    ["sacred23", "Collection of Sacred Compositions and Arrangements for Mixed Chorus (23 pieces)", "", "1883–84"]
+  ]],
+  ["Piano music", "key", "", [
+    ["op10", "Six Variations on the Theme B-A-C-H", "Op. 10", "1878", "", "variations"],
+    ["op11", "Four Pieces", "Op. 11", "1876–77"],
+    ["op15", "Three Pieces", "Op. 15", "1875–76"],
+    ["op17", "Six Fugues", "Op. 17", "1875", "", "fugue"],
+    ["op38", "Two Pieces", "Op. 38", "1894–97"],
+    ["fughettas", "Fugues and Fughettas", "", "1875–76", "", "fugue"],
+    ["fugue4h", "Fugue in C major for piano four hands", "", "1875", "", "fugue"],
+    ["paraphrases", "Paraphrases on a Constant Theme (collaborative)", "", "1878", "", "variations"],
+    ["mishavar", "Variations on a Theme by Misha", "", "c. 1878–79", "", "variations"],
+    ["quadrille", "Finale of the collective Joke-Quadrille, for piano four hands", "", "1890", "", "dance"],
+    ["allegretto", "Allegretto in C major", "", "1895"],
+    ["preludeg", "Prelude in G major", "", "1896"],
+    ["russianvar1", "Variations on a Russian Theme: Theme and First Variation (collaborative)", "", "1899", "", "variations folk"],
+    ["pesenka", "Song (Pesenka), Andantino", "", "1901"]
+  ]],
+  ["Songs", "song", "", [
+    ["butterfly", "Butterfly (Babochka), duet", "", "1855"],
+    ["signora", "Come out to me, signora", "", "1861"],
+    ["op2", "Four Songs (“Four Romances”)", "Op. 2", "1865–66"],
+    ["op2n2", "The Nightingale and the Rose (“Enslaved by the Rose, the Nightingale”)", "Op. 2 No. 2", "1865–66"],
+    ["op3", "Four Songs", "Op. 3", "1866"],
+    ["op4", "Four Songs", "Op. 4", "1866"],
+    ["op7", "Four Songs", "Op. 7", "1867"],
+    ["op8", "Six Songs", "Op. 8", "1868–70"],
+    ["op25", "Two Songs", "Op. 25", "1870"],
+    ["op26", "Four Songs", "Op. 26", "1882"],
+    ["op27", "Four Songs", "Op. 27", "1883"],
+    ["op49", "Two Songs for bass", "Op. 49", "1882–97"],
+    ["op49n2", "The Prophet", "Op. 49 No. 2", "1897"],
+    ["op39", "Four Songs", "Op. 39", "1897"],
+    ["op40", "Four Songs", "Op. 40", "1897"],
+    ["op41", "Four Songs", "Op. 41", "1897"],
+    ["op42", "Four Songs", "Op. 42", "1897"],
+    ["op43", "In Spring (Vesnoi), four songs", "Op. 43", "1897", "", "nature"],
+    ["op45", "To the Poet (Poetu), five songs", "Op. 45", "1897–99"],
+    ["op46", "By the Sea (U morya), five songs", "Op. 46", "1897", "", "nature"],
+    ["op47", "Two Duets", "Op. 47", "1897"],
+    ["op50", "Four Songs", "Op. 50", "1897–98"],
+    ["op51", "Five Songs", "Op. 51", "1898"],
+    ["op52", "Two Duets", "Op. 52", "1897–98"],
+    ["op53", "Dragonflies (Strekozy), for three sopranos", "Op. 53", "1897", "", "nature"],
+    ["op55", "Four Songs for tenor", "Op. 55", "1897–98"],
+    ["op56", "Two Songs for soprano", "Op. 56", "1898"]
+  ]],
+  ["Folk-song collections", "song", "folk", [
+    ["op24", "Collection of One Hundred Russian Folksongs", "Op. 24", "1875–76"],
+    ["folk40", "Forty Folksongs", "", "1875–82"]
+  ]]
+]);

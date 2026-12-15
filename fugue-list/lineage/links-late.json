@@ -1,0 +1,994 @@
+{
+"links": [
+{
+"id": "beethoven-wagner-ninth",
+"from": "beethoven",
+"to": "wagner",
+"type": "studied",
+"year": 1831,
+"idea": "The Ninth Symphony as Wagner's starting point: the symphony that bursts into words.",
+"tags": [
+"transcription",
+"music-drama"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "sym9"
+},
+"toPiece": {
+"title": "Wagner: Beethoven's Ninth Symphony arranged for piano (WWV 9)",
+"year": 1831,
+"external": true,
+"q": "Wagner piano transcription Beethoven Ninth Symphony"
+},
+"listenFor": "At eighteen Wagner squeezed the whole Ninth, chorus included, onto the piano. Hear how the finale's recitatives for cellos and basses, wordless “speech” before the baritone finally sings, survive even in black and white: the moment Wagner later called the end of purely instrumental music.",
+"context": "Wagner finished his piano score of the Ninth in 1831; it was printed only in the 20th-century complete edition. In his essays around 1849–50 he argued that Beethoven's turn to words in the choral finale pointed beyond the symphony toward the music drama.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Wagner, Sämtliche Werke vol. 20 (Schott): the 1830–31 piano arrangement of the Ninth.",
+"url": "https://www.classical-music.com/reviews/instrumental/beethoven-arr-wagner"
+}
+},
+{
+"id": "liszt-wagner-harmony",
+"from": "liszt",
+"to": "wagner",
+"type": "circle",
+"year": 1850,
+"idea": "Liszt's chromatic harmony absorbed by Wagner, in a friendship that became family.",
+"tags": [
+"chromatic-harmony"
+],
+"fromPiece": {
+"composer": "liszt",
+"work": "faust",
+"movement": "I. Faust"
+},
+"toPiece": {
+"composer": "wagner",
+"work": "tristan",
+"movement": "Prelude"
+},
+"listenFor": "The Faust Symphony opens with slow, rootless augmented chords sliding downward, harmony that refuses to settle. Tristan's prelude goes further: a rising chromatic line and an ambiguous chord (the “Tristan chord”) that keep resolving into more longing instead of a key.",
+"context": "Liszt conducted the premiere of Lohengrin at Weimar in 1850 while Wagner was in exile, and championed his music for years; Wagner later married Liszt's daughter Cosima. Wagner acknowledged in letters that his harmony had changed since he got to know Liszt's compositions.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Nicolas Dufetel, foreword to Liszt's writings on Wagner (Wagner acknowledging Liszt's harmonic influence).",
+"url": "https://halshs.archives-ouvertes.fr/halshs-01422228v1/file/Dufetel_Liszt%20and%20Wagner%20%28foreword%29.pdf"
+}
+},
+{
+"id": "wagner-liszt-gondola",
+"from": "wagner",
+"to": "liszt",
+"type": "family",
+"year": 1883,
+"idea": "Liszt's late, bare style as a memorial: tonality dissolving in grief.",
+"tags": [
+"chromatic-harmony"
+],
+"fromPiece": {
+"composer": "wagner",
+"work": "parsifal",
+"movement": "Grail bells motif"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "wagnergrab"
+},
+"listenFor": "Am Grabe Richard Wagners is a few minutes of sparse, hesitant harmony for string quartet and harp, ending with the Parsifal bell motif fading away in C♯ major. Liszt noted on the score that Wagner had once pointed out how much that motif resembled Liszt's own earlier “Excelsior!”.",
+"context": "Wagner, Liszt's son-in-law, died in Venice in February 1883; Liszt had written La lugubre gondola there two months earlier, as if in premonition. Liszt's inscription is the only evidence for Wagner's remark about Excelsior!.",
+"confidence": "documented",
+"source": {
+"note": "Liszt's inscription on Am Grabe Richard Wagners, S. 135 (IMSLP); Musical Borrowing database.",
+"url": "https://imslp.org/wiki/Am_Grabe_Richard_Wagners,_S.135_(Liszt,_Franz)"
+}
+},
+{
+"id": "palestrina-wagner-stabat",
+"from": "palestrina",
+"to": "wagner",
+"type": "championed",
+"year": 1848,
+"idea": "Renaissance polyphony edited for Romantic performance.",
+"tags": [
+"stile-antico",
+"transcription"
+],
+"fromPiece": {
+"composer": "palestrina",
+"work": "stabat"
+},
+"toPiece": {
+"title": "Wagner: Palestrina's Stabat Mater, edited for double chorus (WWV 79)",
+"year": 1848,
+"external": true,
+"q": "Wagner Palestrina Stabat Mater arrangement"
+},
+"listenFor": "Palestrina's double choir alternates chordal blocks between two groups, with very little imitation. Wagner adds detailed dynamics, tempo changes and solo-tutti contrasts, shaping the plain chords into swelling, Romantic phrases.",
+"context": "Wagner prepared the edition in 1848 for a historical concert in Dresden. On Liszt's recommendation it was published in 1878, and Liszt held it up as a model for editors.",
+"confidence": "documented",
+"source": {
+"note": "Zsuzsanna Domokos, Studia Musicologica (2006), on Wagner's edition.",
+"url": "https://real.mtak.hu/65338/"
+}
+},
+{
+"id": "wagner-bruckner-dedication",
+"from": "wagner",
+"to": "bruckner",
+"type": "met",
+"year": 1873,
+"idea": "Wagner's orchestra and harmony in the symphony.",
+"tags": [
+"chromatic-harmony",
+"symphony"
+],
+"fromPiece": {
+"composer": "wagner",
+"work": "ring"
+},
+"toPiece": {
+"composer": "bruckner",
+"work": "sym7",
+"movement": "II. Adagio"
+},
+"listenFor": "The Adagio opens with a quartet of Wagner tubas, the instruments Wagner invented for the Ring, in a dark chorale. After news of Wagner's death Bruckner added a coda that he called funeral music in Wagner's memory: the tubas return under a horn melody.",
+"context": "In 1873 Bruckner visited Wagner in Bayreuth and asked to dedicate a symphony to him; Wagner chose the Third, whose first version quoted Wagner's operas. Bruckner was finishing the Seventh's Adagio when Wagner died on 13 February 1883.",
+"confidence": "documented",
+"source": {
+"note": "Symphony No. 3 (Bruckner), dedication; Symphony No. 7 (Bruckner), Adagio and coda.",
+"url": "https://en.wikipedia.org/wiki/Symphony_No._7_(Bruckner)"
+}
+},
+{
+"id": "sechter-schubert-lesson",
+"from": "sechter",
+"to": "schubert",
+"type": "taught",
+"year": 1828,
+"idea": "A fugue lesson weeks before Schubert's death: the old strict craft, still sought by a master.",
+"tags": [
+"strict-counterpoint"
+],
+"toPiece": {
+"composer": "schubert",
+"work": "mass6"
+},
+"listenFor": "Written that summer, before the lesson, the E♭ Mass already reaches for strict fugue in its big closing sections (“Cum Sancto Spiritu”, “Et vitam venturi”): the craft Schubert still wanted to master.",
+"context": "On 4 November 1828 Schubert and his friend Joseph Lanz took a counterpoint lesson with Simon Sechter, Vienna's leading teacher of fugue. Schubert died on 19 November.",
+"confidence": "documented",
+"source": {
+"note": "Simon Sechter (biography); Stanford Libraries, “A Lesson in Counterpoint”.",
+"url": "https://library.stanford.edu/news/lesson-counterpoint"
+}
+},
+{
+"id": "sechter-bruckner-lessons",
+"from": "sechter",
+"to": "bruckner",
+"type": "taught",
+"year": 1855,
+"idea": "Strict harmony and counterpoint, drilled for six years before Bruckner allowed himself to compose freely.",
+"tags": [
+"strict-counterpoint",
+"fugal-finale"
+],
+"toPiece": {
+"composer": "bruckner",
+"work": "sym5",
+"movement": "IV. Finale"
+},
+"listenFor": "The finale of the Fifth combines a fugue, a brass chorale and the sonata form: in the coda the fugue subject and the chorale sound together, the strict craft of Sechter's lessons on a cathedral scale.",
+"context": "Bruckner studied with Sechter, largely by correspondence, from about 1855 to 1861, working through the exercises of Sechter's textbook; Sechter forbade free composition during the course.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "GMTH proceedings, “Anton Bruckner und Simon Sechter”.",
+"url": "https://www.gmth.de/proceedings/artikel/64.aspx"
+}
+},
+{
+"id": "palestrina-bruckner-osjusti",
+"from": "palestrina",
+"to": "bruckner",
+"type": "studied",
+"year": 1879,
+"idea": "The Cecilian ideal: church music restored to chant and Renaissance purity.",
+"tags": [
+"stile-antico",
+"modal-harmony"
+],
+"fromPiece": {
+"composer": "palestrina",
+"work": "sicut"
+},
+"toPiece": {
+"composer": "bruckner",
+"work": "motets",
+"movement": "Os justi (1879)"
+},
+"listenFor": "Os justi stays in the Lydian mode for its whole length, with not a single sharp or flat, the way Renaissance polyphony moved within its mode. Yet the slow swell to its climax and the rich spacing of the chords are Bruckner's own.",
+"context": "Bruckner wrote Os justi in 1879 for Ignaz Traumihler, choirmaster at St Florian and a fervent supporter of the Cecilian movement, which sought to restore Gregorian chant and Renaissance polyphony. Bruckner himself described the setting as without sharps, without flats.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Os justi (Bruckner), WAB 30.",
+"url": "https://en.wikipedia.org/wiki/Os_justi_(Bruckner)"
+}
+},
+{
+"id": "bach-brahms-passacaglia",
+"from": "bach",
+"to": "brahms",
+"type": "modelled",
+"year": 1885,
+"idea": "A Baroque [[chaconne]] bass as the finale of a Romantic symphony.",
+"tags": [
+"ostinato",
+"bach-revival"
+],
+"fromPiece": {
+"title": "Bach: Cantata “Nach dir, Herr, verlanget mich”, BWV 150 – final chorus (Ciaccona)",
+"year": 1708,
+"external": true,
+"q": "Bach BWV 150 Nach dir Herr verlanget mich ciaccona"
+},
+"toPiece": {
+"composer": "brahms",
+"work": "sym4",
+"movement": "IV. Allegro energico e passionato"
+},
+"listenFor": "Bach's closing chorus repeats a short bass line under the choir. Brahms takes it, adds one chromatic note, and lays it out as eight chords for winds and trombones; then come 30 variations, with a slow, quiet stretch in the middle for a solo flute, and a coda.",
+"context": "In 1880 Brahms played the bass line from Bach's cantata to friends and asked what they would think of a symphonic movement built on it. The Fourth Symphony was premiered at Meiningen on 25 October 1885.",
+"confidence": "documented",
+"source": {
+"note": "Symphony No. 4 (Brahms); Boston Symphony programme notes.",
+"url": "https://www.bso.org/works/symphony-no-4-brahms"
+}
+},
+{
+"id": "wagner-debussy-reaction",
+"from": "wagner",
+"to": "debussy",
+"type": "reacted",
+"year": 1889,
+"idea": "Against Wagnerism: music drama without [[leitmotif]] machinery, endless orchestral commentary or bombast.",
+"tags": [
+"music-drama",
+"french-modern"
+],
+"fromPiece": {
+"composer": "wagner",
+"work": "tristan"
+},
+"toPiece": {
+"composer": "debussy",
+"work": "pelleas"
+},
+"listenFor": "Tristan's love music swells in continuous orchestral waves. In Pelléas the voices sing in near-speech, the orchestra is mostly hushed, and at the climax in Act IV Pelléas's “Je t'aime” and Mélisande's reply are almost unaccompanied, the music falling silent where Wagner would surge.",
+"context": "Debussy went to Bayreuth in 1888 and 1889 and came back an anti-Wagnerian, writing sharp polemics against Wagner's influence on French music; only Parsifal kept his admiration. In Pelléas et Mélisande (1893–1902) he kept a few recurring motifs but rejected Wagner's dense leitmotif web and orchestral dominance, letting the French text set the pace. Critics have still heard Pelléas as Debussy's own Tristan.",
+"confidence": "documented",
+"source": {
+"note": "Claude Debussy (biography); Eastman School, The Prismatic Debussy.",
+"url": "https://en.wikipedia.org/wiki/Claude_Debussy"
+}
+},
+{
+"id": "chopin-debussy-etudes",
+"from": "chopin",
+"to": "debussy",
+"type": "studied",
+"year": 1915,
+"idea": "The [[concert étude]] reinvented: technical problems as pure sound.",
+"tags": [
+"concert-etude"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "etudes"
+},
+"toPiece": {
+"composer": "debussy",
+"work": "etudes"
+},
+"listenFor": "Like Chopin, Debussy builds each study on one technical problem, and names them for it: for thirds, for fourths, for eight fingers, for repeated notes. But where Chopin's figures carry a melody, Debussy's become colour and texture in themselves.",
+"context": "Debussy wrote the twelve Études in summer 1915 while editing Chopin's works for Durand, and dedicated them to Chopin's memory, after considering Couperin instead.",
+"confidence": "documented",
+"source": {
+"note": "Études (Debussy), dedication “à la mémoire de Frédéric Chopin”.",
+"url": "https://en.wikipedia.org/wiki/%C3%89tudes_(Debussy)"
+}
+},
+{
+"id": "debussy-ravel-quartet",
+"from": "debussy",
+"to": "ravel",
+"type": "modelled",
+"year": 1903,
+"idea": "The French string quartet in [[cyclic form]].",
+"tags": [
+"cyclic-form",
+"string-quartet"
+],
+"fromPiece": {
+"composer": "debussy",
+"work": "quartet"
+},
+"toPiece": {
+"composer": "ravel",
+"work": "quartet"
+},
+"listenFor": "Both quartets put a pizzicato-driven scherzo second and bring the first movement's theme back, transformed, in later movements. Ravel's return of themes is more overt, and his lines are clearer and more classical than Debussy's shifting textures.",
+"context": "Ravel's quartet (1903) took Debussy's of 1893 as its model; Debussy encouraged him, while the dedicatee Fauré criticised the finale.",
+"confidence": "accepted",
+"source": {
+"note": "String Quartet (Ravel).",
+"url": "https://en.wikipedia.org/wiki/String_Quartet_(Ravel)"
+}
+},
+{
+"id": "debussy-bartok-1907",
+"from": "debussy",
+"to": "bartok",
+"type": "studied",
+"year": 1907,
+"idea": "French harmony as one of the two roots of Bartók's style, beside folk song.",
+"tags": [
+"french-modern"
+],
+"fromPiece": {
+"composer": "debussy",
+"work": "quartet"
+},
+"toPiece": {
+"composer": "bartok",
+"work": "quartets",
+"movement": "No. 1 (1908–09)"
+},
+"listenFor": "Bartók's First Quartet opens with a slow, intertwining duet for the two violins in chromatic counterpoint and gradually brightens over three linked movements; its veiled, shifting textures owe much to the Debussy that Kodály had just brought back from Paris.",
+"context": "In 1907 Kodály returned from Paris with Debussy's scores. Bartók later described his music as growing from two roots: ancient folk song and the new French music.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Béla Bartók (biography); Studia UBB Musica on Kodály and Debussy.",
+"url": "https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k"
+}
+},
+{
+"id": "liszt-bartok-essays",
+"from": "liszt",
+"to": "bartok",
+"type": "studied",
+"year": 1911,
+"idea": "Liszt's late, bold harmony as a forerunner of 20th-century music.",
+"tags": [
+"chromatic-harmony"
+],
+"fromPiece": {
+"composer": "liszt",
+"work": "nuages"
+},
+"toPiece": {
+"composer": "bartok",
+"work": "barbaro"
+},
+"listenFor": "Nuages gris drifts on bare augmented chords and ends unresolved. Allegro barbaro hammers stark, clashing chords and modal melody; both refuse the lush Romantic harmony of their time, Liszt by thinning it, Bartók by striking it.",
+"context": "Bartók was taught piano by István Thomán, a favourite pupil of Liszt. In essays of 1911 and in his 1936 Academy lecture “Liszt Problems” he defended Liszt's innovative works against their detractors.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Bartók, “Liszt Problems” (1936); István Thomán.",
+"url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_Thom%C3%A1n"
+}
+},
+{
+"id": "scarlatti-bartok-edition",
+"from": "scarlatti",
+"to": "bartok",
+"type": "championed",
+"year": 1921,
+"idea": "Baroque keyboard music as a model for percussive, clear piano writing.",
+"tags": [
+"neoclassicism"
+],
+"fromPiece": {
+"composer": "scarlatti",
+"work": "k141"
+},
+"toPiece": {
+"composer": "bartok",
+"work": "sonata"
+},
+"listenFor": "Scarlatti's D minor sonata hammers repeated notes and crushed, dissonant chords imitating Spanish guitars. Bartók's 1926 Sonata treats the piano just as percussively: driving repeated notes, clusters and folk-dance rhythms.",
+"context": "Bartók played Scarlatti in public from about 1911 and published an edition of ten Scarlatti sonatas in 1921, part of a series of Baroque keyboard music he prepared for Budapest publishers.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Bartók's instructive editions (Documenta Bartókiana); Rozsnyai edition of ten Scarlatti sonatas (IMSLP).",
+"url": "https://imslp.org/wiki/Klavierst%C3%BCcke_(Scarlatti,_Domenico)"
+}
+},
+{
+"id": "bartok-ligeti-quartet",
+"from": "bartok",
+"to": "ligeti",
+"type": "studied",
+"year": 1954,
+"idea": "Bartók's quartets as the model for a young Hungarian under censorship.",
+"tags": [
+"string-quartet"
+],
+"fromPiece": {
+"composer": "bartok",
+"work": "quartets",
+"movement": "Nos. 3 and 4"
+},
+"toPiece": {
+"composer": "ligeti",
+"work": "quartet1"
+},
+"listenFor": "Like Bartók's Third and Fourth, Ligeti's “Métamorphoses nocturnes” runs as one continuous chain of contrasting sections built from one short motif, with glissandi, pizzicati and harsh chromatic clusters; Kurtág called it “Bartók's seventh quartet”.",
+"context": "In Budapest in 1953–54 Ligeti knew Bartók's later quartets only from scores, as performances were banned. He said the quartet was written under the direct influence of Bartók and Berg's Lyric Suite.",
+"confidence": "documented",
+"source": {
+"note": "String Quartets (Ligeti).",
+"url": "https://en.wikipedia.org/wiki/String_Quartets_(Ligeti)"
+}
+},
+{
+"id": "frescobaldi-ligeti-omaggio",
+"from": "frescobaldi",
+"to": "ligeti",
+"type": "modelled",
+"year": 1953,
+"idea": "The chromatic [[ricercar]], rebuilt with all twelve notes.",
+"tags": [
+"stile-antico"
+],
+"fromPiece": {
+"composer": "frescobaldi",
+"work": "fiori",
+"movement": "Recercar cromaticho post il Credo"
+},
+"toPiece": {
+"composer": "ligeti",
+"work": "ricercata",
+"movement": "No. 11, Omaggio a Girolamo Frescobaldi"
+},
+"listenFor": "Frescobaldi's chromatic ricercar threads a slow, sliding subject through four voices. Ligeti's last piece of Musica ricercata, after ten pieces using ever more notes, finally uses all twelve: a slow fugue on a twelve-note subject, each entry following straight after the last.",
+"context": "Musica ricercata (1951–53) adds one pitch per piece; Ligeti titled the eleventh “Omaggio a Girolamo Frescobaldi” and later arranged it for organ.",
+"confidence": "documented",
+"source": {
+"note": "Musica ricercata.",
+"url": "https://en.wikipedia.org/wiki/Musica_ricercata"
+}
+},
+{
+"id": "chopin-ligeti-etudes",
+"from": "chopin",
+"to": "ligeti",
+"type": "studied",
+"year": 1985,
+"idea": "The concert étude as a laboratory: one physical idea, pushed until it becomes music.",
+"tags": [
+"concert-etude"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "etudes"
+},
+"toPiece": {
+"composer": "ligeti",
+"work": "etudes",
+"movement": "Book 1, No. 1 “Désordre”"
+},
+"listenFor": "Chopin's études drive one pattern through a whole piece. Ligeti's “Désordre” sets the right hand on white keys and the left on black keys at the same speed, then lets their accents drift out of phase until the music spirals into chaos.",
+"context": "Ligeti openly acknowledged the piano works of Chopin, Schumann and Debussy as a presence behind his Études (from 1985), alongside Nancarrow's player-piano studies and African polyrhythm.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Hyperion notes on Ligeti's Études; Richard Steinitz on “Désordre”.",
+"url": "https://www.hyperion-records.co.uk/c.asp?c=C5913"
+}
+},
+{
+"id": "debussy-ligeti-etudes",
+"from": "debussy",
+"to": "ligeti",
+"type": "studied",
+"year": 1985,
+"idea": "Debussy's Études as a model of pure keyboard sonority.",
+"tags": [
+"concert-etude",
+"piano-colour"
+],
+"fromPiece": {
+"composer": "debussy",
+"work": "etudes"
+},
+"toPiece": {
+"composer": "ligeti",
+"work": "etudes",
+"movement": "Book 1, No. 5 “Arc-en-ciel”"
+},
+"listenFor": "Debussy's late études turn intervals and finger patterns into colour. Ligeti's “Arc-en-ciel” is a slow, jazz-tinged haze of overlapping chords and rhythms, closer to Debussy's sound world than any of his other études.",
+"context": "Ligeti named the “epochal collections” of Chopin's and Debussy's études as an inevitable presence behind his own.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Hyperion notes on Ligeti's Études.",
+"url": "https://www.hyperion-records.co.uk/c.asp?c=C5913"
+}
+},
+{
+"id": "taneyev-rachmaninoff",
+"from": "taneyev",
+"to": "rachmaninoff",
+"type": "taught",
+"year": 1886,
+"idea": "Strict counterpoint as the Moscow school's foundation.",
+"tags": [
+"strict-counterpoint"
+],
+"fromPiece": {
+"composer": "taneyev",
+"work": "op29"
+},
+"toPiece": {
+"composer": "rachmaninoff",
+"work": "vespers"
+},
+"listenFor": "Taneyev's G♯ minor fugue is rigorous, dense counterpoint. Rachmaninoff's All-Night Vigil weaves old Russian chant melodies into many-voiced choral textures, with lines imitating and overlapping beneath the tune, the polyphony he learned from Taneyev applied to Orthodox chant.",
+"context": "Rachmaninoff studied counterpoint with Taneyev at the Moscow Conservatory. Taneyev, who admired Ockeghem, Josquin, Lassus and Palestrina, wrote the treatise Convertible Counterpoint in the Strict Style.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Sergei Taneyev (Britannica; Etude, 1913).",
+"url": "https://www.britannica.com/biography/Sergey-Taneyev"
+}
+},
+{
+"id": "taneyev-scriabin",
+"from": "taneyev",
+"to": "scriabin",
+"type": "taught",
+"year": 1888,
+"idea": "Counterpoint lessons behind Scriabin's tightly built textures.",
+"tags": [
+"strict-counterpoint"
+],
+"fromPiece": {
+"composer": "taneyev",
+"work": "op29"
+},
+"toPiece": {
+"composer": "scriabin",
+"work": "sonata5"
+},
+"listenFor": "Scriabin's one-movement Fifth Sonata sounds improvised, but its few motifs are combined and recombined in several layers at once, the craft of a Taneyev pupil turned to ecstatic ends.",
+"context": "Taneyev taught Scriabin counterpoint privately and at the Moscow Conservatory.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "“Modern Masters in Russia”, Etude, March 1913; Sergei Taneyev.",
+"url": "https://en.wikipedia.org/wiki/Sergei_Taneyev"
+}
+},
+{
+"id": "taneyev-medtner",
+"from": "taneyev",
+"to": "medtner",
+"type": "taught",
+"year": 1900,
+"idea": "Counterpoint and classical form for a self-taught composer.",
+"tags": [
+"strict-counterpoint",
+"sonata"
+],
+"fromPiece": {
+"composer": "taneyev",
+"work": "quintet"
+},
+"toPiece": {
+"composer": "medtner",
+"work": "op22"
+},
+"listenFor": "Medtner's G minor Sonata is one continuous movement in which a handful of themes are developed contrapuntally and constantly recombined: the polyphonic density Taneyev's pupils share.",
+"context": "Medtner had no formal composition training apart from private consultations with Taneyev.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Sergei Taneyev; interlude.hk, “Taneyev and his students”.",
+"url": "https://interlude.hk/sergei-taneyev-died-on-june-19-1915-and-his-students-teaching-craft-not-style/"
+}
+},
+{
+"id": "rachmaninoff-medtner-dedications",
+"from": "rachmaninoff",
+"to": "medtner",
+"type": "circle",
+"year": 1926,
+"idea": "Two Russian pianist-composers in exile, answering each other with concertos.",
+"tags": [
+"keyboard-concerto"
+],
+"fromPiece": {
+"composer": "rachmaninoff",
+"work": "pc4"
+},
+"toPiece": {
+"composer": "medtner",
+"work": "pc2"
+},
+"listenFor": "Rachmaninoff's Fourth is restless and fragmentary, with jazz-age harmonies and sudden changes of mood. Medtner's Second answers with denser counterpoint and a long, singing Romanza, more classical in its architecture.",
+"context": "Rachmaninoff dedicated his Fourth Concerto (1926) to Medtner, who had encouraged him to finish it; Medtner dedicated his Second Concerto (1927) to Rachmaninoff.",
+"confidence": "documented",
+"source": {
+"note": "Piano Concerto No. 4 (Rachmaninoff), dedication.",
+"url": "https://en.wikipedia.org/wiki/Piano_Concerto_No._4_(Rachmaninoff)"
+}
+},
+{
+"id": "corelli-rachmaninoff-folia",
+"from": "corelli",
+"to": "rachmaninoff",
+"type": "modelled",
+"year": 1931,
+"idea": "[[La Folia]] again: an old ground as the theme for modern piano variations.",
+"tags": [
+"variation",
+"ostinato"
+],
+"fromPiece": {
+"composer": "corelli",
+"work": "op5n12"
+},
+"toPiece": {
+"composer": "rachmaninoff",
+"work": "corelli"
+},
+"listenFor": "Rachmaninoff states the Folia simply, as Corelli does, then gives it twenty variations that move from Baroque-like counterpoint to jazz-tinged chords and a stormy climax, before an intermezzo and a quiet coda in D♭.",
+"context": "Rachmaninoff took the theme from Corelli's Op. 5 No. 12, itself built on the older Folia, and dedicated the set (1931) to Fritz Kreisler.",
+"confidence": "documented",
+"source": {
+"note": "Variations on a Theme of Corelli.",
+"url": "https://en.wikipedia.org/wiki/Variations_on_a_Theme_of_Corelli"
+}
+},
+{
+"id": "chopin-rachmaninoff-op22",
+"from": "chopin",
+"to": "rachmaninoff",
+"type": "modelled",
+"year": 1903,
+"idea": "A Chopin prelude grown into a large set of variations.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "preludes",
+"movement": "No. 20 in C minor"
+},
+"toPiece": {
+"title": "Rachmaninoff: Variations on a Theme of Chopin, Op. 22",
+"year": 1903,
+"external": true,
+"q": "Rachmaninoff Variations on a Theme of Chopin Op. 22"
+},
+"listenFor": "Chopin's thirteen-bar prelude is a slow procession of heavy chords. Rachmaninoff's 22 variations turn it into études, a march, a nocturne and a grand finale in A major.",
+"confidence": "documented",
+"source": {
+"note": "Variations on a Theme of Chopin (Rachmaninoff).",
+"url": "https://en.wikipedia.org/wiki/Variations_on_a_Theme_of_Chopin_(Rachmaninoff)"
+}
+},
+{
+"id": "chopin-busoni-op22",
+"from": "chopin",
+"to": "busoni",
+"type": "modelled",
+"year": 1884,
+"idea": "The same C minor prelude, varied and crowned with a fugue.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"composer": "chopin",
+"work": "preludes",
+"movement": "No. 20 in C minor"
+},
+"toPiece": {
+"title": "Busoni: Variations and Fugue on Chopin's Prelude in C minor, Op. 22",
+"year": 1884,
+"external": true,
+"q": "Busoni Variations Chopin Prelude C minor Op. 22"
+},
+"listenFor": "The eighteen-year-old Busoni turns Chopin's chordal prelude into variations that end with a strict fugue, Bach's form grafted onto Chopin's theme; he revised the set in 1922 as a freer cycle.",
+"confidence": "documented",
+"source": {
+"note": "Variations and Fugue, BV 213 (IMSLP).",
+"url": "https://imslp.org/wiki/Variations_on_a_Prelude_by_Chopin,_BV_213_(Busoni,_Ferruccio)"
+}
+},
+{
+"id": "bach-busoni-chaconne",
+"from": "bach",
+"to": "busoni",
+"type": "studied",
+"year": 1893,
+"idea": "Bach's music re-imagined for the modern concert grand.",
+"tags": [
+"transcription",
+"bach-revival"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "chaconne"
+},
+"toPiece": {
+"composer": "busoni",
+"work": "chaconne"
+},
+"listenFor": "Bach's Chaconne for solo violin implies harmony with a few strings and broken chords. Busoni fills it out with octaves, full chords and organ-like registration, imagining how Bach might have written it for organ, then piano.",
+"context": "Busoni's Bach transcriptions and his edition of Bach's keyboard works made the “Bach–Busoni” name a fixture of piano recitals.",
+"confidence": "documented",
+"source": {
+"note": "List of adaptations by Ferruccio Busoni.",
+"url": "https://en.wikipedia.org/wiki/List_of_adaptations_by_Ferruccio_Busoni"
+}
+},
+{
+"id": "bach-hindemith-ludus",
+"from": "bach",
+"to": "hindemith",
+"type": "modelled",
+"year": 1942,
+"idea": "A 20th-century Well-Tempered Clavier, built on Hindemith's own tonal theory.",
+"tags": [
+"prelude-fugue",
+"key-cycle"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc1"
+},
+"toPiece": {
+"composer": "hindemith",
+"work": "ludus"
+},
+"listenFor": "Twelve fugues on the twelve notes, ordered by Hindemith's own ranking of their relation to C, linked by interludes that modulate from one fugue's key to the next. The closing Postludium is the opening Praeludium turned upside down and backwards.",
+"context": "Hindemith wrote Ludus Tonalis in 1942 in the United States as a counterpart to the Well-Tempered Clavier, applying the theory of his Craft of Musical Composition.",
+"confidence": "documented",
+"source": {
+"note": "Ludus Tonalis.",
+"url": "https://en.wikipedia.org/wiki/Ludus_Tonalis"
+}
+},
+{
+"id": "reger-hindemith",
+"from": "reger",
+"to": "hindemith",
+"type": "studied",
+"year": 1920,
+"idea": "Late-Romantic counterpoint as a living craft: fugue, variation and chorale.",
+"tags": [
+"prelude-fugue"
+],
+"fromPiece": {
+"composer": "reger",
+"work": "op132"
+},
+"toPiece": {
+"composer": "hindemith",
+"work": "metamorphosis"
+},
+"listenFor": "Reger's Mozart Variations end in a vast double fugue; Hindemith's Symphonic Metamorphosis takes another composer's themes (Weber's) and transforms them with the same contrapuntal ingenuity, including a fugato in the Turandot scherzo.",
+"context": "Hindemith was a great admirer of Reger, whose music influenced him.",
+"confidence": "accepted",
+"source": {
+"note": "Max Reger (Britannica: his work influenced Hindemith).",
+"url": "https://www.britannica.com/biography/Max-Reger"
+}
+},
+{
+"id": "bach-reger-alpha",
+"from": "bach",
+"to": "reger",
+"type": "studied",
+"year": 1900,
+"idea": "Bach as the beginning and end of all music: the chorale fantasia and the B-A-C-H fugue revived.",
+"tags": [
+"chorale-fantasia",
+"bach-revival"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "aof"
+},
+"toPiece": {
+"composer": "reger",
+"work": "op46"
+},
+"listenFor": "Reger's Fantasia and Fugue on B-A-C-H piles up chromatic harmony at full organ, then builds a long fugue on the four-note motto, accelerating to a thunderous end: Bach's signature seen through late-Romantic eyes.",
+"context": "Reger called Bach “the beginning and end of all music” and wrote chorale fantasias and variation-and-fugue sets on the Baroque model.",
+"confidence": "documented",
+"source": {
+"note": "Max Reger; Walter Frisch, “Reger's Bach and Historicist Modernism” (19th-Century Music, 2001).",
+"url": "https://en.wikipedia.org/wiki/Max_Reger"
+}
+},
+{
+"id": "bach-stravinsky-dumbarton",
+"from": "bach",
+"to": "stravinsky",
+"type": "modelled",
+"year": 1938,
+"idea": "The Brandenburg concerto as a template for [[neoclassicism]].",
+"tags": [
+"neoclassicism",
+"concerto-grosso"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "brandenburg",
+"movement": "No. 3 in G"
+},
+"toPiece": {
+"composer": "stravinsky",
+"work": "dumbarton"
+},
+"listenFor": "Like the Third Brandenburg, the Dumbarton Oaks Concerto drives forward in motoric, repeated rhythms for a small band of equal players, with a fugato for the violas in the first movement, but its harmonies are spiky and its rhythms jolt off the beat.",
+"context": "Stravinsky wrote that he played Bach regularly while composing it and was greatly attracted to the Brandenburg Concertos, calling it a little concerto in their style. Nadia Boulanger conducted the premiere at Dumbarton Oaks on 8 May 1938.",
+"confidence": "documented",
+"source": {
+"note": "Concerto in E-flat “Dumbarton Oaks”.",
+"url": "https://en.wikipedia.org/wiki/Concerto_in_E-flat_%22Dumbarton_Oaks%22"
+}
+},
+{
+"id": "debussy-stravinsky-tombeau",
+"from": "debussy",
+"to": "stravinsky",
+"type": "circle",
+"year": 1920,
+"idea": "Friendship and a farewell: blocks of sound instead of development.",
+"tags": [
+"french-modern"
+],
+"fromPiece": {
+"composer": "debussy",
+"work": "jeux"
+},
+"toPiece": {
+"title": "Stravinsky: Symphonies of Wind Instruments (in memory of Debussy)",
+"year": 1920,
+"external": true,
+"q": "Stravinsky Symphonies of Wind Instruments"
+},
+"listenFor": "Debussy's Jeux is a mosaic of short, constantly changing fragments. Stravinsky's memorial for him is built from stark blocks for wind instruments alone, set side by side without transition, ending in a slow chorale.",
+"context": "Stravinsky's piece began as his contribution to the 1920 Tombeau de Claude Debussy issue of La revue musicale and is dedicated to Debussy's memory.",
+"confidence": "documented",
+"ideaStatus": "unproven",
+"source": {
+"note": "Symphonies of Wind Instruments.",
+"url": "https://en.wikipedia.org/wiki/Symphonies_of_Wind_Instruments"
+}
+},
+{
+"id": "stravinsky-ravel-clarens",
+"from": "stravinsky",
+"to": "ravel",
+"type": "circle",
+"year": 1913,
+"idea": "Chamber songs for a small mixed ensemble, after Stravinsky showed Ravel Pierrot lunaire.",
+"tags": [
+"french-modern"
+],
+"fromPiece": {
+"title": "Stravinsky: Three Japanese Lyrics",
+"year": 1913,
+"external": true,
+"q": "Stravinsky Three Japanese Lyrics"
+},
+"toPiece": {
+"title": "Ravel: Trois poèmes de Stéphane Mallarmé",
+"year": 1913,
+"external": true,
+"q": "Ravel Trois poèmes de Mallarmé"
+},
+"listenFor": "Both cycles set short poems for voice with a handful of instruments (flutes, clarinets, piano, string quartet), the scoring of Schoenberg's Pierrot lunaire: fragile, transparent textures instead of an orchestra.",
+"context": "In March 1913 Ravel joined Stravinsky at Clarens to prepare Khovanshchina for Diaghilev; Stravinsky played him The Rite and showed him the Japanese Lyrics and Pierrot lunaire. Ravel finished “Soupir”, dedicated to Stravinsky, there.",
+"confidence": "documented",
+"source": {
+"note": "IRCAM catalogue; Trois poèmes de Mallarmé (programme notes).",
+"url": "https://www.hollywoodbowl.com/musicdb/pieces/4265/three-poems-of-stephane-mallarme"
+}
+},
+{
+"id": "bach-shostakovich-op87",
+"from": "bach",
+"to": "shostakovich",
+"type": "modelled",
+"year": 1950,
+"idea": "The WTC answered in Soviet Russia: 24 preludes and fugues in every key.",
+"tags": [
+"prelude-fugue",
+"key-cycle"
+],
+"fromPiece": {
+"composer": "bach",
+"work": "wtc1"
+},
+"toPiece": {
+"composer": "shostakovich",
+"work": "op87"
+},
+"listenFor": "Shostakovich's cycle runs round the [[circle of fifths]] like Chopin's, not chromatically like Bach's, but each prelude is paired with a fugue as in the WTC. Some fugues are austere and white-note, the first using no accidentals at all; others are tense and grotesque.",
+"context": "Shostakovich was on the jury of the Bach competition at the Leipzig bicentenary in 1950, where Tatiana Nikolayeva won with the WTC. He wrote the cycle between October 1950 and February 1951, and she premiered it in 1952.",
+"confidence": "documented",
+"source": {
+"note": "24 Preludes and Fugues (Shostakovich).",
+"url": "https://en.wikipedia.org/wiki/24_Preludes_and_Fugues_(Shostakovich)"
+}
+},
+{
+"id": "beethoven-shostakovich-op147",
+"from": "beethoven",
+"to": "shostakovich",
+"type": "studied",
+"year": 1975,
+"idea": "A last farewell quoting the Moonlight Sonata.",
+"tags": [
+"quotation"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "moonlight",
+"movement": "I. Adagio sostenuto"
+},
+"toPiece": {
+"composer": "shostakovich",
+"work": "viola",
+"movement": "III. Adagio"
+},
+"listenFor": "After a viola introduction, the piano begins the Moonlight's rocking triplets and the viola sings over them; Beethoven's ostinato becomes the ground for Shostakovich's own last thoughts, which also recall themes from all fifteen of his symphonies.",
+"context": "Shostakovich called the finale of his last work, finished weeks before his death in 1975, an “Adagio in memory of Beethoven”.",
+"confidence": "documented",
+"source": {
+"note": "Viola Sonata (Shostakovich).",
+"url": "https://en.wikipedia.org/wiki/Viola_Sonata_(Shostakovich)"
+}
+},
+{
+"id": "wagner-shostakovich-sym15",
+"from": "wagner",
+"to": "shostakovich",
+"type": "studied",
+"year": 1971,
+"idea": "Quotation as a coded farewell: Wagner's fate motif in a last symphony.",
+"tags": [
+"quotation"
+],
+"fromPiece": {
+"composer": "wagner",
+"work": "ring",
+"movement": "“Fate” (Annunciation of Death) motif"
+},
+"toPiece": {
+"composer": "shostakovich",
+"work": "sym15",
+"movement": "IV. Adagio – Allegretto"
+},
+"listenFor": "The finale opens with the brass playing Wagner's fate motif from the Ring, followed by the rhythm of Siegfried's funeral march on the timpani; a fragment of the Tristan prelude then leads into a melody recalling a Glinka romance. The first movement had already quoted Rossini's William Tell galop.",
+"confidence": "documented",
+"source": {
+"note": "Musical Borrowing database on Symphony No. 15; Boston Symphony programme notes.",
+"url": "https://www.bso.org/works/shostakovich-symphony-no-15"
+}
+}
+]
+}

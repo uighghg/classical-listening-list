@@ -1,0 +1,695 @@
+{
+ "places": {
+  "josquin": {
+   "region": "italy",
+   "born": "Born in the Franco-Flemish region (Hainaut or Picardy)",
+   "worked": "Milan, Rome (papal chapel), Ferrara, Condé-sur-l'Escaut"
+  },
+  "palestrina": {
+   "region": "italy",
+   "born": "Born in Palestrina, near Rome",
+   "worked": "Rome (St Peter's, St John Lateran)"
+  },
+  "sweelinck": {
+   "region": "france",
+   "born": "Born in Deventer",
+   "worked": "Amsterdam (Oude Kerk)"
+  },
+  "frescobaldi": {
+   "region": "italy",
+   "born": "Born in Ferrara",
+   "worked": "Rome (St Peter's), Florence"
+  },
+  "froberger": {
+   "region": "german",
+   "born": "Born in Stuttgart",
+   "worked": "Vienna (imperial court); travels to Rome, Paris, London"
+  },
+  "pachelbel": {
+   "region": "german",
+   "born": "Born in Nuremberg",
+   "worked": "Vienna, Eisenach, Erfurt, Stuttgart, Gotha, Nuremberg"
+  },
+  "buxtehude": {
+   "region": "german",
+   "born": "Born in Helsingborg (then Danish)",
+   "worked": "Helsingør, then Lübeck (Marienkirche) from 1668"
+  },
+  "fischer": {
+   "region": "german",
+   "born": "Born in Schönfeld, Bohemia",
+   "worked": "Rastatt (Baden court)"
+  },
+  "fux": {
+   "region": "german",
+   "born": "Born in Hirtenfeld, Styria",
+   "worked": "Vienna (imperial court)"
+  },
+  "zelenka": {
+   "region": "german",
+   "born": "Born in Louňovice, Bohemia",
+   "worked": "Prague, Vienna, Dresden (court church)"
+  },
+  "corelli": {
+   "region": "italy",
+   "born": "Born in Fusignano",
+   "worked": "Bologna, Rome"
+  },
+  "vivaldi": {
+   "region": "italy",
+   "born": "Born in Venice",
+   "worked": "Venice (Ospedale della Pietà), Mantua, Vienna"
+  },
+  "couperin": {
+   "region": "france",
+   "born": "Born in Paris",
+   "worked": "Paris (Saint-Gervais), Versailles"
+  },
+  "handel": {
+   "region": "britain",
+   "born": "Born in Halle",
+   "worked": "Hamburg, Italy, Hanover, then London from 1712"
+  },
+  "scarlatti": {
+   "region": "iberia",
+   "born": "Born in Naples",
+   "worked": "Naples, Rome, then Lisbon and Madrid from 1719"
+  },
+  "bach": {
+   "region": "german",
+   "born": "Born in Eisenach",
+   "worked": "Arnstadt, Mühlhausen, Weimar, Köthen, Leipzig"
+  },
+  "wfbach": {
+   "region": "german",
+   "born": "Born in Weimar",
+   "worked": "Dresden, Halle, Berlin"
+  },
+  "cpebach": {
+   "region": "german",
+   "born": "Born in Weimar",
+   "worked": "Berlin (Frederick the Great's court), Hamburg"
+  },
+  "jcbach": {
+   "region": "britain",
+   "born": "Born in Leipzig",
+   "worked": "Berlin, Milan, then London from 1762"
+  },
+  "haydn": {
+   "region": "german",
+   "born": "Born in Rohrau, Lower Austria",
+   "worked": "Vienna, Eisenstadt and Eszterháza; two London visits"
+  },
+  "mozart": {
+   "region": "german",
+   "born": "Born in Salzburg",
+   "worked": "Salzburg, then Vienna from 1781"
+  },
+  "beethoven": {
+   "region": "german",
+   "born": "Born in Bonn",
+   "worked": "Vienna from 1792"
+  },
+  "czerny": {
+   "region": "german",
+   "born": "Born in Vienna",
+   "worked": "Vienna"
+  },
+  "schubert": {
+   "region": "german",
+   "born": "Born in Vienna",
+   "worked": "Vienna"
+  },
+  "field": {
+   "region": "russia",
+   "born": "Born in Dublin",
+   "worked": "London, then St Petersburg and Moscow from 1802"
+  },
+  "mendelssohn": {
+   "region": "german",
+   "born": "Born in Hamburg",
+   "worked": "Berlin, Düsseldorf, Leipzig (Gewandhaus)"
+  },
+  "fanny": {
+   "region": "german",
+   "born": "Born in Hamburg",
+   "worked": "Berlin"
+  },
+  "chopin": {
+   "region": "france",
+   "born": "Born in Żelazowa Wola, Poland",
+   "worked": "Warsaw, then Paris from 1831"
+  },
+  "schumann": {
+   "region": "german",
+   "born": "Born in Zwickau",
+   "worked": "Leipzig, Dresden, Düsseldorf"
+  },
+  "cschumann": {
+   "region": "german",
+   "born": "Born in Leipzig",
+   "worked": "Leipzig, Dresden, Düsseldorf, Frankfurt; concert tours across Europe"
+  },
+  "liszt": {
+   "region": "german",
+   "born": "Born in Raiding (Doborján), Hungary",
+   "worked": "Vienna, Paris, Weimar (1848–61), Rome, Budapest"
+  },
+  "alkan": {
+   "region": "france",
+   "born": "Born in Paris",
+   "worked": "Paris"
+  },
+  "franck": {
+   "region": "france",
+   "born": "Born in Liège",
+   "worked": "Paris (Sainte-Clotilde, Conservatoire)"
+  },
+  "brahms": {
+   "region": "german",
+   "born": "Born in Hamburg",
+   "worked": "Hamburg, Düsseldorf, then Vienna from 1862"
+  },
+  "wagner": {
+   "region": "german",
+   "born": "Born in Leipzig",
+   "worked": "Dresden, Zurich (exile), Munich, Bayreuth"
+  },
+  "bruckner": {
+   "region": "german",
+   "born": "Born in Ansfelden, Upper Austria",
+   "worked": "St Florian, Linz, then Vienna from 1868"
+  },
+  "saintsaens": {
+   "region": "france",
+   "born": "Born in Paris",
+   "worked": "Paris"
+  },
+  "faure": {
+   "region": "france",
+   "born": "Born in Pamiers",
+   "worked": "Rennes, then Paris"
+  },
+  "taneyev": {
+   "region": "russia",
+   "born": "Born in Vladimir",
+   "worked": "Moscow (Conservatory)"
+  },
+  "rachmaninoff": {
+   "region": "russia",
+   "born": "Born in Semyonovo, Novgorod region",
+   "worked": "Moscow; from 1918 the United States and Switzerland"
+  },
+  "scriabin": {
+   "region": "russia",
+   "born": "Born in Moscow",
+   "worked": "Moscow; years in Western Europe"
+  },
+  "medtner": {
+   "region": "russia",
+   "born": "Born in Moscow",
+   "worked": "Moscow; from 1921 Paris, from 1935 London"
+  },
+  "reger": {
+   "region": "german",
+   "born": "Born in Brand, Bavaria",
+   "worked": "Weiden, Munich, Leipzig, Meiningen, Jena"
+  },
+  "busoni": {
+   "region": "german",
+   "born": "Born in Empoli, Italy",
+   "worked": "Leipzig, Helsinki, Moscow, Boston, then Berlin from 1894"
+  },
+  "debussy": {
+   "region": "france",
+   "born": "Born in Saint-Germain-en-Laye",
+   "worked": "Paris"
+  },
+  "ravel": {
+   "region": "france",
+   "born": "Born in Ciboure, Basque coast",
+   "worked": "Paris"
+  },
+  "hindemith": {
+   "region": "german",
+   "born": "Born in Hanau",
+   "worked": "Frankfurt, Berlin; from 1940 Yale; Zurich"
+  },
+  "bartok": {
+   "region": "russia",
+   "born": "Born in Nagyszentmiklós (now Sânnicolau Mare, Romania)",
+   "worked": "Budapest; New York from 1940"
+  },
+  "stravinsky": {
+   "region": "france",
+   "born": "Born in Oranienbaum, near St Petersburg",
+   "worked": "St Petersburg, Switzerland, Paris (Ballets Russes, 1910s–30s), then Hollywood from 1939"
+  },
+  "shostakovich": {
+   "region": "russia",
+   "born": "Born in St Petersburg",
+   "worked": "Leningrad, Moscow"
+  },
+  "barber": {
+   "region": "iberia",
+   "born": "Born in West Chester, Pennsylvania",
+   "worked": "Philadelphia (Curtis Institute), New York"
+  },
+  "kapustin": {
+   "region": "russia",
+   "born": "Born in Horlivka, Ukraine",
+   "worked": "Moscow"
+  },
+  "ligeti": {
+   "region": "german",
+   "born": "Born in Dicsőszentmárton (now Târnăveni, Romania)",
+   "worked": "Budapest, then Vienna, Cologne and Hamburg from 1956"
+  },
+  "lassus": {
+   "region": "german",
+   "born": "Born in Mons, Hainaut",
+   "worked": "Rome, Antwerp, then the Munich court from 1556"
+  },
+  "gabrieli": {
+   "region": "italy",
+   "born": "Born in Venice",
+   "worked": "Munich (c. 1575–79), then St Mark's, Venice"
+  },
+  "schutz": {
+   "region": "german",
+   "born": "Born in Köstritz, Thuringia",
+   "worked": "Venice (1609–12, 1628–29), Dresden court from 1617, Copenhagen"
+  },
+  "monteverdi": {
+   "region": "italy",
+   "born": "Born in Cremona",
+   "worked": "Mantua court, then St Mark's, Venice, from 1613"
+  },
+  "tallis": {
+   "region": "britain",
+   "born": "Born in England, probably Kent",
+   "worked": "Waltham Abbey, Canterbury, the Chapel Royal"
+  },
+  "byrd": {
+   "region": "britain",
+   "born": "Born in London",
+   "worked": "Lincoln Cathedral, the Chapel Royal, later Stondon Massey, Essex"
+  },
+  "dowland": {
+   "region": "britain",
+   "born": "Born probably in London",
+   "worked": "Paris, the Danish court (1598–1606), London as court lutenist from 1612"
+  },
+  "purcell": {
+   "region": "britain",
+   "born": "Born in Westminster",
+   "worked": "Westminster Abbey, the Chapel Royal, London theatres"
+  },
+  "ascarlatti": {
+   "region": "italy",
+   "born": "Born in Palermo",
+   "worked": "Rome and Naples"
+  },
+  "telemann": {
+   "region": "german",
+   "born": "Born in Magdeburg",
+   "worked": "Leipzig, Sorau, Eisenach, Frankfurt, then Hamburg from 1721"
+  },
+  "rameau": {
+   "region": "france",
+   "born": "Born in Dijon",
+   "worked": "Clermont and Lyon, then Paris from 1722"
+  },
+  "gluck": {
+   "region": "german",
+   "born": "Born in Erasbach, Upper Palatinate",
+   "worked": "Milan, London, Vienna, Paris (1774–79)"
+  },
+  "rossini": {
+   "region": "italy",
+   "born": "Born in Pesaro",
+   "worked": "Bologna, Venice, Naples, Paris from 1824"
+  },
+  "bellini": {
+   "region": "italy",
+   "born": "Born in Catania, Sicily",
+   "worked": "Naples, Milan, Paris (1833–35)"
+  },
+  "donizetti": {
+   "region": "italy",
+   "born": "Born in Bergamo",
+   "worked": "Naples, Milan, Paris, Vienna"
+  },
+  "verdi": {
+   "region": "italy",
+   "born": "Born in Le Roncole, near Busseto",
+   "worked": "Milan; his estate at Sant'Agata"
+  },
+  "puccini": {
+   "region": "italy",
+   "born": "Born in Lucca",
+   "worked": "Milan; Torre del Lago"
+  },
+  "mascagni": {
+   "region": "italy",
+   "born": "Born in Livorno",
+   "worked": "Cerignola, Pesaro, Rome"
+  },
+  "meyerbeer": {
+   "region": "france",
+   "born": "Born in Tasdorf, near Berlin",
+   "worked": "Italy, then the Paris Opéra from the late 1820s; Berlin"
+  },
+  "weber": {
+   "region": "german",
+   "born": "Born in Eutin, Holstein",
+   "worked": "Breslau, Stuttgart, Prague, then Dresden from 1817"
+  },
+  "offenbach": {
+   "region": "france",
+   "born": "Born in Cologne",
+   "worked": "Paris; his own Bouffes-Parisiens from 1855"
+  },
+  "sullivan": {
+   "region": "britain",
+   "born": "Born in London",
+   "worked": "Leipzig (student), then London"
+  },
+  "gounod": {
+   "region": "france",
+   "born": "Born in Paris",
+   "worked": "Paris; Rome (1840–42); London (1870–74)"
+  },
+  "bizet": {
+   "region": "france",
+   "born": "Born in Paris",
+   "worked": "Paris; Rome (1858–60)"
+  },
+  "massenet": {
+   "region": "france",
+   "born": "Born in Montaud, near Saint-Étienne",
+   "worked": "Paris; Conservatoire professor from 1878"
+  },
+  "paganini": {
+   "region": "italy",
+   "born": "Born in Genoa",
+   "worked": "Lucca, Italy, then touring Europe from 1828"
+  },
+  "berlioz": {
+   "region": "france",
+   "born": "Born in La Côte-Saint-André, Isère",
+   "worked": "Paris; tours of Germany, Russia and London"
+  },
+  "strauss2": {
+   "region": "german",
+   "born": "Born in Vienna",
+   "worked": "Vienna; summers at Pavlovsk near St Petersburg; American tour 1872"
+  },
+  "rstrauss": {
+   "region": "german",
+   "born": "Born in Munich",
+   "worked": "Meiningen, Munich, Weimar, Berlin, Vienna, Garmisch"
+  },
+  "mahler": {
+   "region": "german",
+   "born": "Born in Kaliště, Bohemia",
+   "worked": "Kassel, Prague, Leipzig, Budapest, Hamburg, Vienna Court Opera (1897–1907), New York"
+  },
+  "wolf": {
+   "region": "german",
+   "born": "Born in Windischgraz (now Slovenj Gradec, Slovenia)",
+   "worked": "Vienna"
+  },
+  "schoenberg": {
+   "region": "german",
+   "born": "Born in Vienna",
+   "worked": "Vienna and Berlin; Los Angeles from 1934"
+  },
+  "berg": {
+   "region": "german",
+   "born": "Born in Vienna",
+   "worked": "Vienna"
+  },
+  "webern": {
+   "region": "german",
+   "born": "Born in Vienna",
+   "worked": "Vienna and Mödling"
+  },
+  "weill": {
+   "region": "german",
+   "born": "Born in Dessau",
+   "worked": "Berlin; Paris (1933–35); New York from 1935"
+  },
+  "smetana": {
+   "region": "german",
+   "born": "Born in Litomyšl, Bohemia",
+   "worked": "Prague; Gothenburg, Sweden (1856–61)"
+  },
+  "dvorak": {
+   "region": "german",
+   "born": "Born in Nelahozeves, Bohemia",
+   "worked": "Prague; New York (1892–95)"
+  },
+  "janacek": {
+   "region": "german",
+   "born": "Born in Hukvaldy, Moravia",
+   "worked": "Brno"
+  },
+  "kodaly": {
+   "region": "russia",
+   "born": "Born in Kecskemét, Hungary",
+   "worked": "Budapest"
+  },
+  "martinu": {
+   "region": "france",
+   "born": "Born in Polička, Bohemia",
+   "worked": "Prague, Paris (1923–40), the United States (1941–53), Switzerland"
+  },
+  "tchaikovsky": {
+   "region": "russia",
+   "born": "Born in Votkinsk",
+   "worked": "St Petersburg, Moscow, Klin"
+  },
+  "rimsky": {
+   "region": "russia",
+   "born": "Born in Tikhvin",
+   "worked": "St Petersburg; naval officer, Conservatory professor from 1871"
+  },
+  "mussorgsky": {
+   "region": "russia",
+   "born": "Born in Karevo, Pskov region",
+   "worked": "St Petersburg"
+  },
+  "borodin": {
+   "region": "russia",
+   "born": "Born in St Petersburg",
+   "worked": "St Petersburg; chemist at the Medical-Surgical Academy"
+  },
+  "prokofiev": {
+   "region": "russia",
+   "born": "Born in Sontsovka, Ukraine",
+   "worked": "St Petersburg; the United States and Paris (1918–36); Moscow"
+  },
+  "elgar": {
+   "region": "britain",
+   "born": "Born in Lower Broadheath, near Worcester",
+   "worked": "Worcester, Malvern, London, Hereford"
+  },
+  "vaughanwilliams": {
+   "region": "britain",
+   "born": "Born in Down Ampney, Gloucestershire",
+   "worked": "London; Dorking"
+  },
+  "holst": {
+   "region": "britain",
+   "born": "Born in Cheltenham",
+   "worked": "London: St Paul's Girls' School and Morley College"
+  },
+  "britten": {
+   "region": "britain",
+   "born": "Born in Lowestoft, Suffolk",
+   "worked": "London; the United States (1939–42); Aldeburgh"
+  },
+  "walton": {
+   "region": "britain",
+   "born": "Born in Oldham, Lancashire",
+   "worked": "London; Ischia, Italy, from 1949"
+  },
+  "delius": {
+   "region": "france",
+   "born": "Born in Bradford, Yorkshire",
+   "worked": "Florida, Leipzig, Paris; Grez-sur-Loing from 1897"
+  },
+  "grainger": {
+   "region": "britain",
+   "born": "Born in Melbourne",
+   "worked": "London (1901–14); the United States from 1914"
+  },
+  "grieg": {
+   "region": "nordic",
+   "born": "Born in Bergen",
+   "worked": "Leipzig (student), Copenhagen, Christiania (Oslo), Bergen"
+  },
+  "sibelius": {
+   "region": "nordic",
+   "born": "Born in Hämeenlinna, Finland",
+   "worked": "Helsinki; Ainola, Järvenpää, from 1904"
+  },
+  "nielsen": {
+   "region": "nordic",
+   "born": "Born near Odense, Funen",
+   "worked": "Copenhagen"
+  },
+  "satie": {
+   "region": "france",
+   "born": "Born in Honfleur",
+   "worked": "Paris: Montmartre, then Arcueil"
+  },
+  "poulenc": {
+   "region": "france",
+   "born": "Born in Paris",
+   "worked": "Paris; Noizay, Touraine"
+  },
+  "milhaud": {
+   "region": "france",
+   "born": "Born in Marseille",
+   "worked": "Paris; Rio de Janeiro (1917–18); Mills College, California, from 1940"
+  },
+  "messiaen": {
+   "region": "france",
+   "born": "Born in Avignon",
+   "worked": "Paris: La Trinité and the Conservatoire"
+  },
+  "falla": {
+   "region": "iberia",
+   "born": "Born in Cádiz",
+   "worked": "Madrid, Paris (1907–14), Granada; Argentina from 1939"
+  },
+  "albeniz": {
+   "region": "iberia",
+   "born": "Born in Camprodon, Catalonia",
+   "worked": "Barcelona, Madrid, London, Paris"
+  },
+  "villalobos": {
+   "region": "iberia",
+   "born": "Born in Rio de Janeiro",
+   "worked": "Rio de Janeiro; Paris in the 1920s"
+  },
+  "piazzolla": {
+   "region": "iberia",
+   "born": "Born in Mar del Plata, Argentina",
+   "worked": "Buenos Aires; Paris; New York"
+  },
+  "ginastera": {
+   "region": "iberia",
+   "born": "Born in Buenos Aires",
+   "worked": "Buenos Aires; Geneva from 1971"
+  },
+  "gershwin": {
+   "region": "iberia",
+   "born": "Born in Brooklyn, New York",
+   "worked": "New York; Hollywood (1936–37)"
+  },
+  "copland": {
+   "region": "iberia",
+   "born": "Born in Brooklyn, New York",
+   "worked": "Paris (student), New York, Tanglewood"
+  },
+  "ives": {
+   "region": "iberia",
+   "born": "Born in Danbury, Connecticut",
+   "worked": "New York (insurance business); Redding, Connecticut"
+  },
+  "bernstein": {
+   "region": "iberia",
+   "born": "Born in Lawrence, Massachusetts",
+   "worked": "New York (New York Philharmonic 1958–69); Tanglewood"
+  },
+  "cage": {
+   "region": "iberia",
+   "born": "Born in Los Angeles",
+   "worked": "Los Angeles, Seattle, New York"
+  }
+ },
+ "bridges": [
+  {
+   "id": "vanswieten",
+   "name": "Gottfried van Swieten",
+   "short": "van Swieten",
+   "born": 1733,
+   "died": 1803,
+   "region": "german",
+   "role": "Diplomat and imperial librarian; patron of Haydn and Mozart, collector of Bach and Handel",
+   "bornIn": "Born in Leiden",
+   "worked": "Brussels, Paris, Berlin (ambassador 1770–77), Vienna"
+  },
+  {
+   "id": "scheidemann",
+   "name": "Heinrich Scheidemann",
+   "short": "Scheidemann",
+   "born": 1595,
+   "died": 1663,
+   "bornLabel": "c. 1595",
+   "region": "german",
+   "role": "Organist of St Katharinen, Hamburg; pupil of Sweelinck",
+   "bornIn": "Born in Wöhrden, Holstein",
+   "worked": "Amsterdam (study), Hamburg"
+  },
+  {
+   "id": "reincken",
+   "name": "Johann Adam Reincken",
+   "short": "Reincken",
+   "born": 1643,
+   "died": 1722,
+   "bornLabel": "1623 or 1643",
+   "region": "german",
+   "role": "Organist of St Katharinen, Hamburg; Scheidemann's pupil and successor",
+   "bornIn": "Born probably in Deventer",
+   "worked": "Hamburg"
+  },
+  {
+   "id": "jchristophbach",
+   "name": "Johann Christoph Bach",
+   "short": "J. Christoph Bach",
+   "born": 1671,
+   "died": 1721,
+   "region": "german",
+   "role": "Organist at Ohrdruf; pupil of Pachelbel and teacher of his younger brother Sebastian",
+   "bornIn": "Born in Erfurt",
+   "worked": "Ohrdruf"
+  },
+  {
+   "id": "sechter",
+   "name": "Simon Sechter",
+   "short": "Sechter",
+   "born": 1788,
+   "died": 1867,
+   "region": "german",
+   "role": "Court organist and Vienna's leading teacher of counterpoint",
+   "bornIn": "Born in Friedberg (Frymburk), Bohemia",
+   "worked": "Vienna"
+  },
+  {
+   "id": "zelter",
+   "name": "Carl Friedrich Zelter",
+   "short": "Zelter",
+   "born": 1758,
+   "died": 1832,
+   "region": "german",
+   "role": "Director of the Berlin Singakademie; teacher of Felix and Fanny Mendelssohn",
+   "bornIn": "Born in Berlin",
+   "worked": "Berlin"
+  },
+  {
+   "id": "nboulanger",
+   "name": "Nadia Boulanger",
+   "short": "N. Boulanger",
+   "born": 1887,
+   "died": 1979,
+   "region": "france",
+   "role": "Teacher, conductor and organist; taught generations of composers in Paris and at Fontainebleau",
+   "bornIn": "Born in Paris",
+   "worked": "Paris; Fontainebleau; the United States (1940–46)"
+  }
+ ]
+}

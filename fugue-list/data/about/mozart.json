@@ -1,0 +1,22 @@
+{
+ "requiem": {
+  "history": "Commissioned anonymously by Count Walsegg, who meant to pass it off as his own work in memory of his wife. Mozart died on 5 December 1791 with only the opening movement fully scored; his widow Constanze had it completed in secret, chiefly by Franz Xaver Süssmayr.",
+  "listen": "The sound is dark from the first bars: no flutes or oboes, but basset horns and bassoons. The Kyrie is a double fugue on a subject Handel had also used in Messiah. In the ‘Tuba mirum’ a solo trombone answers the bass singer. Mozart's own writing breaks off after eight bars of the ‘Lacrimosa’; what follows, including the Sanctus and Agnus Dei, is largely Süssmayr's, and the ending reuses Mozart's opening music and fugue."
+ },
+ "giovanni": {
+  "history": "Written with the librettist Lorenzo Da Ponte for Prague, where Figaro had been a triumph, and first performed there on 29 October 1787. Mozart called it a ‘dramma giocoso’, a playful drama, and it is truly both.",
+  "listen": "The overture opens with the terrifying D minor music of the stone guest, heard again when the statue arrives for supper in the last scene. In the Act 1 finale three small orchestras on stage play three different dances in three different metres at once. Leporello's ‘catalogue aria’ counts his master's conquests country by country. Don Giovanni himself has hardly any music of his own: he takes on the style of whoever he is seducing, as in the duet ‘Là ci darem la mano’."
+ },
+ "figaro": {
+  "history": "Based on a Beaumarchais play that was banned in Vienna for its politics; Da Ponte cut the politics and kept the intrigue. First performed at the Burgtheater in Vienna on 1 May 1786.",
+  "listen": "The action lives in the ensembles. The Act 2 finale runs for about twenty minutes without a break, growing from a duet into a septet as characters keep arriving. Cherubino's ‘Voi che sapete’ and the Countess's two arias, ‘Porgi, amor’ and ‘Dove sono’, stop the bustle for a moment of real feeling. In the last scene the Count kneels to ask forgiveness, and the music turns suddenly simple and hymn-like."
+ },
+ "sym41": {
+  "history": "The last of three symphonies Mozart wrote in the summer of 1788, within about six weeks. The nickname ‘Jupiter’ is not his; it probably came from the London impresario Johann Peter Salomon.",
+  "listen": "The finale begins with four long notes (C, D, F, E), an old formula that Mozart had used before. Four more themes follow, each treated in imitation, and in the coda all five are played at the same time, swapping between high and low instruments. Earlier, in the first movement, a comic tune from an aria he had written for someone else's opera turns up as the closing theme."
+ },
+ "pc20": {
+  "history": "First played by Mozart himself in Vienna on 11 February 1785, with his father Leopold in the audience. Beethoven admired it and wrote cadenzas for it, which most pianists still use, since Mozart's own do not survive.",
+  "listen": "The opening has no tune at all, only restless syncopated strings and growling basses. When the piano enters it does not repeat the orchestra's music but brings a new, lonely theme of its own. The slow movement, a Romance, is calm until a stormy G minor episode breaks in. The finale starts in the minor with a theme that shoots upward, and ends in a bright D major."
+ }
+}

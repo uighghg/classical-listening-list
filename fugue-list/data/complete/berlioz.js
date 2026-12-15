@@ -1,0 +1,162 @@
+// Hector Berlioz: works list. Source: https://en.wikipedia.org/wiki/List_of_compositions_by_Hector_Berlioz (redirects to https://en.wikipedia.org/wiki/List_of_works_by_Hector_Berlioz)
+// Format: COMPLETE(composerId, [[heading, defaultForm, defaultTags, [[id, title, catalogue, year, form?, tags?], …]], …])
+// An entry whose id matches a curated work (e.g. "fantastique") files that work under the heading instead of adding a row.
+// Entry tags add to the group's tags; "-tag" removes one.
+// Catalogue numbers are Holoman (H) numbers, with Berlioz's opus number first where he gave one. Lost and unfinished works are marked in the title.
+// The collections Irlande (H 38), Tristia (Op. 18), Vox populi (Op. 20), Feuillets d'album (Op. 19) and Fleurs des landes (Op. 13)
+// are listed through their pieces, each marked “from …”, not as separate set entries.
+// Left out: the literary writings, criticism and correspondence, and works Berlioz planned but never wrote.
+COMPLETE("berlioz", [
+  ["Symphonies", "orch", "", [
+    ["fantastique", "Symphonie fantastique", "Op. 14", "1830"],
+    ["harold", "Harold en Italie", "Op. 16", "1834"],
+    ["romeo", "Roméo et Juliette", "Op. 17", "1839"],
+    ["funebre", "Grande symphonie funèbre et triomphale", "Op. 15, H 80", "1840", "", "lament"]
+  ]],
+  ["Operas", "opera", "opera", [
+    ["estelle", "Estelle et Némorin (lost)", "H 17", "1823"],
+    ["francsjuges", "Les francs-juges (fragments)", "H 23", "1825–26"],
+    ["crideguerre", "Le cri de guerre du Brisgaw, intermezzo (unfinished)", "H 23C", "1833–34"],
+    ["cellini", "Benvenuto Cellini", "Op. 23, H 76", "1836–38"],
+    ["erigone", "Érigone, intermède antique (unfinished)", "H 77", "1835–39"],
+    ["nonne", "La nonne sanglante (unfinished)", "H 91", "1841–47"],
+    ["troyens", "Les Troyens", "", "1858"],
+    ["beatrice", "Béatrice et Bénédict", "Op. 27, H 138", "1860–62"]
+  ]],
+  ["Oratorios and dramatic works", "chor", "", [
+    ["passage", "Le passage de la mer Rouge, Latin oratorio (lost)", "H 18", "1823", "", "sacred"],
+    ["huitscenes", "Huit scènes de Faust", "H 33", "1828–29"],
+    ["lelio", "Lélio, ou Le retour à la vie, monodrame lyrique", "Op. 14bis, H 55", "1831–32", "", "programme"],
+    ["dernierjour", "Le dernier jour du monde, oratorio (unfinished)", "H 61", "1831–33"],
+    ["damnation", "La damnation de Faust", "Op. 24", "1846"],
+    ["enfance", "L'enfance du Christ, trilogie sacrée", "Op. 25, H 130", "1850–54", "", "sacred"]
+  ]],
+  ["Sacred works", "chor", "sacred", [
+    ["messe", "Messe solennelle", "H 20A", "1824"],
+    ["resurrexit", "Resurrexit", "H 20B", "1824"],
+    ["mages", "Marche religieuse des mages (lost)", "H 27", "1828"],
+    ["osalutaris", "O salutaris (lost)", "H 32", "1828–29"],
+    ["chantsacre", "Chant sacré (from “Irlande”)", "H 44", "1829"],
+    ["noel", "Chœur d'anges pour les fêtes de Noël (lost)", "H 58", "1831"],
+    ["meditation", "Méditation religieuse (from “Tristia”)", "Op. 18 No. 1, H 56B", "1831"],
+    ["maggi", "Quartetto e coro dei Maggi", "H 59", "1832"],
+    ["requiem", "Grande messe des morts (Requiem)", "Op. 5", "1837"],
+    ["priere", "Prière du matin (from “Feuillets d'album”)", "Op. 19 No. 4, H 112", "1846"],
+    ["tedeum", "Te Deum", "Op. 22, H 118", "1849"],
+    ["tabernacle", "Hymne pour la consécration du nouveau tabernacle", "H 135", "1859"],
+    ["venicreator", "Veni Creator, motet", "H 141", "c. 1861–68"],
+    ["tantumergo", "Tantum ergo, motet", "H 142", "c. 1861–68"]
+  ]],
+  ["Overtures and orchestral works", "orch", "", [
+    ["francsjugesov", "Les francs-juges, overture", "Op. 3", "1826"],
+    ["waverley", "Waverley, grande ouverture", "Op. 1, H 26", "1827–28"],
+    ["tempete", "Ouverture pour la Tempête de Shakespeare", "H 52", "1830", "", "programme"],
+    ["lear", "Le roi Lear, grande ouverture", "Op. 4, H 53", "1831", "", "programme"],
+    ["robroy", "Intrata di Rob-Roy Macgregor (Rob Roy overture)", "H 54", "1831"],
+    ["reverie", "Rêverie et caprice, romance for violin and orchestra", "Op. 8, H 88", "1841", "conc"],
+    ["carnaval", "Le carnaval romain", "Op. 9", "1844"],
+    ["corsaire", "Le corsaire, overture", "Op. 21, H 101", "1844"],
+    ["comedie", "Scène de la comédie, for Hamlet (lost)", "H 102", "1844"],
+    ["hamletmarch", "Marche funèbre pour la dernière scène d'Hamlet (from “Tristia”)", "Op. 18 No. 3, H 103", "1844", "", "lament programme"],
+    ["marchetroyenne", "Marche troyenne", "H 133B", "1864", "", "opera"]
+  ]],
+  ["Secular cantatas and choruses", "chor", "", [
+    ["chevalarabe", "Le cheval arabe, cantata (lost)", "H 12", "1822–23"],
+    ["canon3", "Canon à trois voix (lost)", "H 13", "1822–23", "", "fugue"],
+    ["beverley", "Beverley, ou Le joueur, dramatic scene (lost)", "H 19", "1824", "song"],
+    ["revolution", "La révolution grecque, scène héroïque", "H 21", "1825–26"],
+    ["balletombres", "Le ballet des ombres, ronde nocturne", "Op. 2, H 37", "1828"],
+    ["chantguerrier", "Chant guerrier (from “Irlande”)", "H 41", "1829"],
+    ["chansonaboire", "Chanson à boire (from “Irlande”)", "H 43", "1829"],
+    ["toutesvoix", "Chœur de toutes les voix (lost)", "H 57", "1831"],
+    ["sara", "Sara la baigneuse, ballade", "Op. 11, H 69", "1834"],
+    ["bretons", "Le chant des Bretons (from “Fleurs des landes”)", "Op. 13 No. 5, H 71", "1834"],
+    ["cinqmai", "Le cinq mai, chant sur la mort de l'Empereur Napoléon", "Op. 6, H 74", "1835", "", "lament"],
+    ["fetefunebre", "Fête musicale funèbre à la mémoire des hommes illustres de la France (unfinished, lost)", "H 72", "1835", "", "lament"],
+    ["hymnefrance", "Hymne à la France (from “Vox populi”)", "Op. 20 No. 2, H 97", "1844"],
+    ["cheminsdefer", "Le chant des chemins de fer, cantata (from “Feuillets d'album”)", "Op. 19 No. 3, H 110", "1846"],
+    ["menace", "La menace des Francs, marche et chœur (from “Vox populi”)", "Op. 20 No. 1, H 117", "1848"],
+    ["imperiale", "L'impériale, cantata", "Op. 26, H 129", "1854"],
+    ["temple", "Le temple universel", "Op. 28, H 137", "1861"]
+  ]],
+  ["Prix de Rome cantatas and fugues", "chor", "", [
+    ["fugue1826", "Fugue (Prix de Rome entry)", "H 22", "1826", "", "fugue"],
+    ["mortorphee", "La mort d'Orphée, monologue et bacchanale", "H 25", "1827"],
+    ["fugue1827", "Fugue (Prix de Rome entry, lost)", "H 24", "1827", "", "fugue"],
+    ["herminie", "Herminie, scène lyrique", "H 29", "1828", "song"],
+    ["fugue1829", "Fugue à trois sujets (Prix de Rome entry)", "H 35", "1829", "", "fugue"],
+    ["cleopatre", "Cléopâtre, scène lyrique", "H 36", "1829", "song"],
+    ["fugue1830", "Fugue (Prix de Rome entry, lost)", "H 49", "1830", "", "fugue"],
+    ["sardanapale", "Sardanapale (mostly lost)", "H 50", "1830"]
+  ]],
+  ["Songs", "song", "", [
+    ["depit", "Le dépit de la bergère, romance", "H 7", "c. 1818–22"],
+    ["maure", "Le maure jaloux, romance", "H 9", "c. 1818–22"],
+    ["amitie", "Amitié, reprends ton empire, romance", "H 10", "c. 1818–22"],
+    ["colette", "Pleure, pauvre Colette, romance", "H 11", "c. 1818–22"],
+    ["canonlibre", "Canon libre à la quinte", "H 14", "c. 1818–22", "", "fugue"],
+    ["montagnard", "Le montagnard exilé, chant élégiaque", "H 15", "c. 1822–23", "", "lament"],
+    ["toiqui", "Toi qui l'aimas, verse des pleurs, romance", "H 16", "c. 1822–23"],
+    ["estellesongs", "Estelle et Némorin, songs (lost)", "H 6", "1823"],
+    ["nocturne", "Nocturne", "H 31", "c. 1825–30"],
+    ["pecheur", "Le pêcheur, ballade", "", "c. 1828"],
+    ["roithule", "Le roi de Thulé, chanson gothique (from “Huit scènes de Faust”)", "H 33B", "1828"],
+    ["pirates", "Chanson de pirates (lost)", "H 34", "1829"],
+    ["coucher", "Le coucher du soleil, rêverie (from “Irlande”)", "H 39", "1829", "", "nature"],
+    ["helene", "Hélène, ballade (from “Irlande”)", "H 40", "1829"],
+    ["voyageuse", "La belle voyageuse, ballade (from “Irlande”)", "H 42A", "1829"],
+    ["harpe", "L'origine de la harpe, ballade (from “Irlande”)", "H 45", "1829"],
+    ["bessy", "Adieu Bessy, romance anglaise et française (from “Irlande”)", "H 46", "1829"],
+    ["elegie", "Élégie en prose (from “Irlande”)", "H 47", "1829", "", "lament"],
+    ["captive", "La captive, orientale", "Op. 12, H 60", "1832"],
+    ["patre", "Le jeune pâtre breton (from “Fleurs des landes”)", "Op. 13 No. 4, H 65", "1833"],
+    ["marietudor", "Romance de Marie Tudor (lost)", "H 66", "1833"],
+    ["champs", "Les champs, romance (from “Feuillets d'album”)", "Op. 19 No. 2, H 67", "1834"],
+    ["jecrois", "Je crois en vous, romance", "H 70", "1834"],
+    ["chansonnette", "Chansonnette", "H 73", "1835"],
+    ["aubade", "Aubade", "H 78", "1839"],
+    ["nuits", "Les nuits d'été", "Op. 7", "1841"],
+    ["villanelle", "Villanelle (from “Les nuits d'été”)", "Op. 7 No. 1", "1840–41", "", "nature"],
+    ["spectre", "Le spectre de la rose (from “Les nuits d'été”)", "Op. 7 No. 2", "1840–41"],
+    ["lagunes", "Sur les lagunes (from “Les nuits d'été”)", "Op. 7 No. 3", "1840–41", "", "lament"],
+    ["absence", "Absence (from “Les nuits d'été”)", "Op. 7 No. 4", "1840–41"],
+    ["cimetiere", "Au cimetière (from “Les nuits d'été”)", "Op. 7 No. 5", "1840–41"],
+    ["ileinconnue", "L'île inconnue (from “Les nuits d'été”)", "Op. 7 No. 6", "1840–41"],
+    ["ophelie", "La mort d'Ophélie, ballade (from “Tristia”)", "Op. 18 No. 2, H 92", "1842"],
+    ["isabeau", "La belle Isabeau, conte pendant l'orage (from “Feuillets d'album”)", "Op. 19 No. 5, H 94", "1843"],
+    ["chasseur", "Le chasseur danois (from “Feuillets d'album”)", "Op. 19 No. 6, H 104A", "1845"],
+    ["zaide", "Zaïde, boléro (from “Feuillets d'album”)", "Op. 19 No. 1, H 107", "1845", "", "spanish"],
+    ["trebuchet", "Le trébuchet (from “Fleurs des landes”)", "Op. 13 No. 3, H 113", "1846"],
+    ["matin", "Le matin (from “Fleurs des landes”)", "Op. 13 No. 1", ""],
+    ["petitoiseau", "Petit oiseau (from “Fleurs des landes”)", "Op. 13 No. 2", ""]
+  ]],
+  ["Chamber and keyboard works", "key", "", [
+    ["potpourri", "Potpourri concertant sur des thèmes italiens (lost)", "H 1", "c. 1818", "cham"],
+    ["quintets", "Two quintets (lost)", "H 2–3", "c. 1818", "cham"],
+    ["guitarvar", "Variations for guitar on “Là ci darem la mano” (lost)", "H 30", "1828", "inst", "variations opera"],
+    ["serenade", "Sérénade agreste à la Madone sur le thème des pifferari romains, for orgue-mélodium", "H 98", "1844", "", "folk"],
+    ["toccata", "Toccata in C major, for orgue-mélodium", "H 99", "1844"],
+    ["elevation", "Hymne pour l'élévation, for orgue-mélodium", "H 100", "1844", "", "sacred"],
+    ["albumleaf", "Albumleaf, for piano", "", "1844"]
+  ]],
+  ["Arrangements and orchestrations", "orch", "", [
+    ["fleuve", "Le fleuve du Tage (Pollet), with guitar accompaniment", "H 5", "c. 1817", "song"],
+    ["romances", "Guitar accompaniments for romances by various composers", "H 8", "c. 1818–21", "song"],
+    ["marseillaise", "La Marseillaise (Hymne des Marseillais), after Rouget de Lisle", "H 51", "1830", "chor"],
+    ["thermidor", "Chant du neuf Thermidor, after Rouget de Lisle", "H 51bis", "1830", "chor"],
+    ["lutzow", "La chasse de Lützow (Weber; lost)", "H 63", "1831", "chor"],
+    ["chamois", "Sur les Alpes, quel délice! (Le chasseur de chamois), after Ferdinand Huber", "H 64", "1833", "song"],
+    ["freischutz", "Der Freischütz (Weber): recitatives", "H 89", "1841", "opera", "opera"],
+    ["invitation", "L'invitation à la valse (Weber), orchestration", "H 90", "1841", "", "waltz ballet"],
+    ["marocaine", "Marche marocaine (Léopold de Meyer), orchestration", "H 105", "1845"],
+    ["isly", "Marche d'Isly (Léopold de Meyer; lost)", "H 108", "1845"],
+    ["rakoczi", "Marche de Rákóczi (Hungarian March)", "H 109", "1846", "", "folk"],
+    ["chantdepart", "Le chant du départ (Méhul; lost)", "H 115", "1848", "chor"],
+    ["mourons", "Mourons pour la patrie (Rouget de Lisle; lost)", "H 116", "1848", "chor"],
+    ["plaisir", "Plaisir d'amour (Martini), orchestration", "H 134", "1859", "song"],
+    ["orpheegluck", "Orphée (Gluck), arrangement", "", "1859", "opera", "opera"],
+    ["erlkonig", "Erlkönig (Schubert), orchestration", "H 136", "1860", "song"],
+    ["alceste", "Alceste (Gluck), arrangement", "", "1861", "opera", "opera"],
+    ["couperin", "Invitation à louer Dieu (Couperin), arrangement", "H 143", "c. 1861–68", "chor", "sacred"]
+  ]]
+]);

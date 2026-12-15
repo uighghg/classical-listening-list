@@ -1,0 +1,503 @@
+{
+"links": [
+{
+"id": "couperin-bach-bergeries",
+"from": "couperin",
+"to": "bach",
+"type": "studied",
+"year": 1725,
+"idea": "The French [[rondeau]] and clavecin manner in the Bach household.",
+"tags": [
+"keyboard-suite"
+],
+"fromPiece": {
+"composer": "couperin",
+"work": "clavecin",
+"movement": "Les Bergeries (6e Ordre)"
+},
+"toPiece": {
+"composer": "bach",
+"work": "partitas",
+"movement": "Partita No. 2 in C minor: Rondeaux"
+},
+"listenFor": "Couperin's rondeau returns to its gentle refrain between contrasting couplets, its melody dressed in tiny French ornaments over a drone-like bass. Bach's Rondeaux in the second Partita uses the same refrain-and-couplet plan but turns it into a nimble two-voice game of imitation.",
+"context": "Couperin's “Les Bergeries”, published in Paris in 1717, was copied into the 1725 Notebook for Anna Magdalena Bach as a rondeau in B♭. C.P.E. Bach also recalled that his father had studied “some old good French composers”.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Notebook for Anna Magdalena Bach (1725), BWV Anh. 183; C.P.E. Bach to Forkel, 13 January 1775.",
+"url": "https://en.wikipedia.org/wiki/Notebook_for_Anna_Magdalena_Bach"
+}
+},
+{
+"id": "handel-mozart-requiem",
+"from": "handel",
+"to": "mozart",
+"type": "studied",
+"year": 1789,
+"idea": "Handel's choral style absorbed through arranging him for van Swieten, then used for Mozart's own Requiem.",
+"tags": [
+"bach-revival"
+],
+"fromPiece": {
+"composer": "handel",
+"work": "hwv264",
+"movement": "“The ways of Zion do mourn”"
+},
+"toPiece": {
+"composer": "mozart",
+"work": "requiem",
+"movement": "Introitus: Requiem aeternam"
+},
+"listenFor": "Handel's anthem for Queen Caroline opens with a grave, sighing chorus over a steady bass. Mozart's Introit takes a theme from it, slows into the same processional tread with basset horns and bassoons, and lets the soprano soloist rise out of the choir at “Te decet hymnus”.",
+"context": "For Baron van Swieten's concerts Mozart arranged four Handel works in 1788–90, among them Messiah (K. 572, 1789) with added wind parts. Two years later, in the Requiem, specific movements of Handel's Funeral Anthem served as templates, and the Requiem's fugue countersubject comes from Handel's Dettingen Anthem.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Mozart's Handel arrangements K. 566, 572, 591, 592; Musical Borrowing database on the Requiem and HWV 264.",
+"url": "https://en.wikipedia.org/wiki/Funeral_Anthem_for_Queen_Caroline"
+}
+},
+{
+"id": "handel-haydn-creation",
+"from": "handel",
+"to": "haydn",
+"type": "studied",
+"year": 1791,
+"idea": "The large-scale Handel oratorio, with its tone-painting choruses, heard in London and remade in Vienna.",
+"tags": [
+"oratorio"
+],
+"fromPiece": {
+"composer": "handel",
+"work": "israel"
+},
+"toPiece": {
+"composer": "haydn",
+"work": "creation"
+},
+"listenFor": "Israel in Egypt paints its plagues in sound: hopping frogs in the violins, buzzing flies, hail in hammered chords. The Creation does the same with orchestral colour: the sudden fortissimo C major chord on “and there was light”, and animals from roaring lion to crawling worm.",
+"context": "Haydn attended the Handel festival in Westminster Abbey in 1791, with over a thousand performers, and heard Handel's oratorios by large forces on both London visits; Israel in Egypt was reportedly his favourite. The libretto of The Creation was itself said to have been meant for Handel; Salomon gave it to Haydn in 1795 and van Swieten translated it.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Handel Commemoration (1791); The Creation (genesis and Handel's influence).",
+"url": "https://en.wikipedia.org/wiki/The_Creation_(Haydn)"
+}
+},
+{
+"id": "handel-beethoven-consecration",
+"from": "handel",
+"to": "beethoven",
+"type": "studied",
+"year": 1822,
+"idea": "Handel as the late Beethoven's ideal: broad, ceremonial fugue in the old style.",
+"tags": [
+"fugal-finale"
+],
+"fromPiece": {
+"composer": "handel",
+"work": "messiah",
+"movement": "“Amen” chorus"
+},
+"toPiece": {
+"composer": "beethoven",
+"work": "op124"
+},
+"listenFor": "After a slow, stately introduction of spaced chords and fanfares, the overture's Allegro turns into a bustling fugue: the energy of a Handel chorus in Beethoven's orchestra.",
+"context": "Schindler (not always reliable) reported that Beethoven planned one theme of the 1822 overture “in Handel's manner”. Two years later the visiting harp-maker Stumpff recorded Beethoven calling Handel the greatest composer who ever lived, and in 1826 sent him Arnold's 40-volume Handel edition; Beethoven thanked him from his sickbed in February 1827.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Johann Andreas Stumpff (gift of the Handel edition); The Consecration of the House (Schindler's account).",
+"url": "https://en.wikipedia.org/wiki/The_Consecration_of_the_House_(overture)"
+}
+},
+{
+"id": "handel-mendelssohn-israel",
+"from": "handel",
+"to": "mendelssohn",
+"type": "championed",
+"year": 1833,
+"idea": "The Handelian choral oratorio revived, edited and rewritten for the 19th century.",
+"tags": [
+"oratorio",
+"bach-revival"
+],
+"fromPiece": {
+"composer": "handel",
+"work": "israel"
+},
+"toPiece": {
+"composer": "mendelssohn",
+"work": "elijah"
+},
+"listenFor": "Elijah's great choruses, like “Thanks be to God” with its rushing rain, take Handel's double-choir weight and pictorial energy and add Romantic harmony and orchestral colour; its arias, like “Is not his word like a fire?”, keep Handel's driving bass.",
+"context": "Mendelssohn conducted Israel in Egypt in Düsseldorf in 1833, adding wind parts because there was no organ, and returned to it repeatedly. In 1845–46 he edited it for the London Handel Society with a scrupulousness close to a modern critical edition. Elijah followed at Birmingham in August 1846.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Mendelssohn's Handel Society edition of Israel in Egypt (1845–46, Bodleian Library); Elijah (oratorio).",
+"url": "https://en.wikipedia.org/wiki/Elijah_(oratorio)"
+}
+},
+{
+"id": "handel-brahms-variations",
+"from": "handel",
+"to": "brahms",
+"type": "modelled",
+"year": 1861,
+"idea": "A Baroque air as the theme for a monumental set of Romantic variations, crowned by a fugue.",
+"tags": [
+"variation"
+],
+"fromPiece": {
+"title": "Handel: Suite in B♭, HWV 434 – Air with variations",
+"year": 1733,
+"external": true,
+"q": "Handel Suite B flat HWV 434 Aria"
+},
+"toPiece": {
+"composer": "brahms",
+"work": "handel"
+},
+"listenFor": "Handel's little air is a neat, ornamented tune with a few simple doubles. Brahms keeps its harmony and phrase lengths through 25 variations, from a Baroque musette to a Hungarian dance, then builds a huge fugue on the tune's opening notes, the climax Handel's original never had.",
+"context": "Written in September 1861 and given to Clara Schumann for her 42nd birthday; she gave the first performance in Hamburg that December.",
+"confidence": "documented",
+"source": {
+"note": "Variations and Fugue on a Theme by Handel, Op. 24.",
+"url": "https://en.wikipedia.org/wiki/Variations_and_Fugue_on_a_Theme_by_Handel"
+}
+},
+{
+"id": "cpebach-haydn-sonatas",
+"from": "cpebach",
+"to": "haydn",
+"type": "studied",
+"year": 1757,
+"idea": "The expressive North German keyboard sonata, learned at the instrument.",
+"tags": [
+"sonata"
+],
+"fromPiece": {
+"composer": "cpebach",
+"work": "prussian"
+},
+"toPiece": {
+"composer": "haydn",
+"work": "sonata20"
+},
+"listenFor": "C.P.E.'s Prussian Sonatas break their phrases with rests, sudden harmonic turns and recitative-like slow movements. Haydn's C minor sonata of about 1771 brings that [[empfindsamer Stil]] into his own writing: sighing figures, abrupt loud–soft contrasts and a long, searching Andante con moto.",
+"context": "Haydn told his biographer Griesinger that on finding Emanuel Bach's first six sonatas he did not leave the keyboard until he had played them all through, and that whoever knew him well would see he owed a great deal to Emanuel Bach. The timing of the encounter (Griesinger places it in the late 1750s) is uncertain.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "G.A. Griesinger, Biographische Notizen über Joseph Haydn (1810), quoted in C.P.E. Bach: The Complete Works.",
+"url": "https://cpebach.org/pdfs/introductions/I-1-Intro.pdf"
+}
+},
+{
+"id": "haydn-mozart-quartets",
+"from": "haydn",
+"to": "mozart",
+"type": "circle",
+"year": 1785,
+"idea": "The string quartet as a conversation of four equals, worked out between friends.",
+"tags": [
+"string-quartet",
+"fugal-finale"
+],
+"fromPiece": {
+"composer": "haydn",
+"work": "op33"
+},
+"toPiece": {
+"composer": "mozart",
+"work": "k387",
+"movement": "IV. Molto allegro"
+},
+"listenFor": "In Haydn's Op. 33 every instrument gets a share of the themes and the development grows from small motifs. Mozart's G major quartet, the first of the six he dedicated to Haydn, ends with a finale that opens as a fugue and then turns into a sonata movement, fusing learned and galant styles.",
+"context": "Haydn's Op. 33 appeared in 1781, the year Mozart moved to Vienna. Mozart's six quartets of 1782–85 were played for Haydn and published in 1785 with a dedication calling them his “children”. Haydn told Leopold Mozart that his son was the greatest composer he knew.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Mozart's dedication to Haydn (Artaria, 1 September 1785); Haydn Quartets (Mozart).",
+"url": "https://en.wikipedia.org/wiki/Haydn_Quartets_(Mozart)"
+}
+},
+{
+"id": "haydn-mozart-op20",
+"from": "haydn",
+"to": "mozart",
+"type": "studied",
+"year": 1773,
+"idea": "The fugal finale in the string quartet.",
+"tags": [
+"fugal-finale",
+"string-quartet"
+],
+"fromPiece": {
+"composer": "haydn",
+"work": "op20",
+"movement": "No. 5 in F minor, IV. Fuga a due soggetti"
+},
+"toPiece": {
+"composer": "mozart",
+"work": "viennese",
+"movement": "K. 173 in D minor, IV. Fuga"
+},
+"listenFor": "Three of Haydn's Op. 20 quartets end with strict fugues, played quietly (sotto voce) until a sudden forte close. Mozart, at seventeen, ends two of his six Vienna quartets of 1773 with fugues; the D minor's subject creeps down chromatically.",
+"confidence": "disputed",
+"dispute": "Since Otto Jahn, Haydn's Op. 20 has been seen as the model. Recent scholarship points out that fugal finales were a wider Viennese habit and argues that Ordóñez's quartets are a closer model.",
+"context": "Mozart was in Vienna in the summer of 1773, a year after Haydn's Op. 20 was written.",
+"source": {
+"note": "Viennese Quartets (Mozart); Musical Borrowing database on Haydn and Mozart.",
+"url": "https://en.wikipedia.org/wiki/Viennese_Quartets_(Mozart)"
+}
+},
+{
+"id": "haydn-beethoven-lessons",
+"from": "haydn",
+"to": "beethoven",
+"type": "taught",
+"year": 1793,
+"idea": "Counterpoint lessons from Haydn, and Haydn's sonata as the starting point for Beethoven's.",
+"tags": [
+"strict-counterpoint",
+"sonata"
+],
+"fromPiece": {
+"composer": "haydn",
+"work": "sonata52"
+},
+"toPiece": {
+"composer": "beethoven",
+"work": "op2n1"
+},
+"listenFor": "Beethoven's first published piano sonata, dedicated to Haydn, opens with a rocket-like rising arpeggio that is developed from its tiny motifs in Haydn's way, but the minor key, the fierce accents and the stormy Prestissimo finale are already his own.",
+"context": "Count Waldstein wrote in Beethoven's album in 1792 that he would receive “Mozart's spirit from Haydn's hands”. Haydn taught him counterpoint from Fux's Gradus during 1793 until leaving for London in January 1794; Beethoven dedicated the three Op. 2 sonatas to him.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Beethoven-Haus Bonn on the counterpoint studies; Waldstein's album entry (1792).",
+"url": "https://en.wikipedia.org/wiki/Beethoven_and_Mozart"
+}
+},
+{
+"id": "mozart-beethoven-k491",
+"from": "mozart",
+"to": "beethoven",
+"type": "studied",
+"year": 1799,
+"idea": "The tragic, minor-key piano concerto.",
+"tags": [
+"keyboard-concerto"
+],
+"fromPiece": {
+"composer": "mozart",
+"work": "pc24"
+},
+"toPiece": {
+"composer": "beethoven",
+"work": "pc3"
+},
+"listenFor": "Both C minor concertos open quietly in the strings with a theme built on the notes of the minor triad, and both keep the piano and orchestra in tense dialogue. In bar 9 of Beethoven's first movement the low strings even state the fragment C–E♭–A♭ from Mozart's theme.",
+"context": "J.B. Cramer later recalled Beethoven hearing K. 491 and exclaiming, “Cramer, we shall never be able to do anything like that!” Charles Rosen sees K. 491 as the model; Lewis Lockwood stresses how far the Third goes beyond it. Whether the sixteen-year-old Beethoven met Mozart in Vienna in 1787 is unproven.",
+"confidence": "accepted",
+"source": {
+"note": "Piano Concerto No. 3 (Beethoven), citing Rosen and Lockwood; Beethoven and Mozart.",
+"url": "https://en.wikipedia.org/wiki/Piano_Concerto_No._3_(Beethoven)"
+}
+},
+{
+"id": "mozart-schubert-sym5",
+"from": "mozart",
+"to": "schubert",
+"type": "studied",
+"year": 1816,
+"idea": "Mozart's classical symphony as a model of grace and economy.",
+"tags": [
+"symphony"
+],
+"fromPiece": {
+"composer": "mozart",
+"work": "sym40",
+"movement": "III. Menuetto"
+},
+"toPiece": {
+"composer": "schubert",
+"work": "sym5",
+"movement": "III. Menuetto"
+},
+"listenFor": "Schubert scores his Fifth like the first version of Mozart's 40th, without clarinets, trumpets or drums, and puts his minuet in G minor: a chromatic, slightly stormy dance that recalls Mozart's, though without its counterpoint.",
+"context": "In his diary for 13 June 1816, after hearing a Mozart string quintet, Schubert wrote “O Mozart, immortal Mozart!”. He wrote the Fifth Symphony that autumn.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Schubert's diary, 13 June 1816; Symphony No. 5 (Schubert).",
+"url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Schubert)"
+}
+},
+{
+"id": "beethoven-schubert-d959",
+"from": "beethoven",
+"to": "schubert",
+"type": "modelled",
+"year": 1828,
+"idea": "Beethoven's sonata-rondo as the frame for Schubert's last sonatas.",
+"tags": [
+"sonata"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "op31n1",
+"movement": "III. Rondo: Allegretto"
+},
+"toPiece": {
+"composer": "schubert",
+"work": "d959",
+"movement": "IV. Rondo: Allegretto"
+},
+"listenFor": "Both finales are leisurely Allegretto rondos whose song-like theme returns with ever richer accompaniment; near the end each breaks the theme into hesitant fragments separated by pauses, before a fast coda. Schubert follows Beethoven's layout section by section but fills it with his own long-breathed melody.",
+"context": "Schubert was a torchbearer at Beethoven's funeral in March 1827 and wrote his last three sonatas in September 1828, two months before his own death. Charles Rosen and Edward T. Cone showed the finale's formal debt to Op. 31 No. 1.",
+"confidence": "accepted",
+"source": {
+"note": "Charles Rosen, The Classical Style, pp. 456–58; Edward T. Cone (cited by Robert Hatten, Integral 7).",
+"url": "https://theory.esm.rochester.edu/integral/wp-content/uploads/2019/06/INTEGRAL_7_hatten.pdf"
+}
+},
+{
+"id": "beethoven-czerny-lessons",
+"from": "beethoven",
+"to": "czerny",
+"type": "taught",
+"year": 1801,
+"idea": "Beethoven's playing and teaching, passed on by the pupil who became the great piano pedagogue.",
+"tags": [
+"piano-method"
+],
+"fromPiece": {
+"composer": "beethoven",
+"work": "pathetique"
+},
+"toPiece": {
+"composer": "czerny",
+"work": "velocity"
+},
+"listenFor": "Czerny's School of Velocity drills the even scales, broken chords and finger independence that a sonata like the Pathétique demands at speed: Beethoven's demands turned into a method.",
+"context": "Czerny began lessons with Beethoven around 1801, at about ten; Beethoven told his father to buy C.P.E. Bach's Versuch and started with scales and legato technique. Czerny later wrote down how Beethoven played his own works.",
+"confidence": "documented",
+"source": {
+"note": "Carl Czerny (biography); Czerny, Erinnerungen an Beethoven.",
+"url": "https://en.wikipedia.org/wiki/Carl_Czerny"
+}
+},
+{
+"id": "cpebach-czerny-versuch",
+"from": "cpebach",
+"to": "czerny",
+"type": "treatise",
+"year": 1801,
+"idea": "C.P.E. Bach's Essay on the True Art of Playing Keyboard Instruments as the textbook for a new piano school.",
+"tags": [
+"piano-method"
+],
+"fromPiece": {
+"composer": "cpebach",
+"work": "kenner"
+},
+"toPiece": {
+"composer": "czerny",
+"work": "velocity"
+},
+"listenFor": "C.P.E.'s sonatas for connoisseurs and amateurs need a supple touch, clean fingering and expressive timing, the skills his Versuch teaches. Czerny's studies keep the fingering discipline but aim at brilliance on the louder, heavier Viennese piano.",
+"context": "When Czerny started lessons, Beethoven insisted that his father procure “Emanuel Bach's treatise”, and the lessons worked through it.",
+"confidence": "documented",
+"source": {
+"note": "Czerny's account of his lessons with Beethoven.",
+"url": "https://en.wikipedia.org/wiki/Carl_Czerny"
+}
+},
+{
+"id": "czerny-liszt-lessons",
+"from": "czerny",
+"to": "liszt",
+"type": "taught",
+"year": 1822,
+"idea": "The Viennese school of technique, from Beethoven's pupil to the boy who would redefine virtuosity.",
+"tags": [
+"piano-method"
+],
+"fromPiece": {
+"composer": "czerny",
+"work": "velocity"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "transcendental"
+},
+"listenFor": "Czerny's studies each isolate one difficulty. Liszt's Transcendental Études, which grew from an early set of studies published in 1826, take the same idea of one problem per piece and blow it up into poetry: storms, will-o'-the-wisps, a wild night ride.",
+"context": "Liszt studied with Czerny in Vienna in 1822–23, reportedly free of charge, and dedicated the 1852 Transcendental Études to him. He met Beethoven around this time; the story of Beethoven kissing him on the forehead at a concert is considered apocryphal.",
+"confidence": "documented",
+"source": {
+"note": "Carl Czerny; Franz Liszt (Britannica on the kiss legend).",
+"url": "https://www.britannica.com/biography/Franz-Liszt"
+}
+},
+{
+"id": "schubert-liszt-wanderer",
+"from": "schubert",
+"to": "liszt",
+"type": "studied",
+"year": 1851,
+"idea": "One theme transformed through a whole multi-movement work.",
+"tags": [
+"cyclic-form",
+"transcription"
+],
+"fromPiece": {
+"composer": "schubert",
+"work": "wanderer"
+},
+"toPiece": {
+"composer": "liszt",
+"work": "sonata"
+},
+"listenFor": "Schubert's Wanderer Fantasy plays four movements without a break, all grown from the rhythm of his song “Der Wanderer”, and ends with a fugue. Liszt's B minor Sonata does the same in one huge movement: a few motifs reappear as a march, a love song and a fugue, fused into slow and fast sections.",
+"context": "Liszt arranged the Wanderer Fantasy for piano and orchestra (S. 366, c. 1851) at about the time he wrote the Sonata (finished 1853), and had transcribed dozens of Schubert's songs, including Schwanengesang and Winterreise, in 1838–39.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Thematic transformation; dissertation “Schubert's ‘Wanderer’ Fantasie: a creative springboard to Liszt's Sonata in B minor” (University of Arizona).",
+"url": "https://en.wikipedia.org/wiki/Thematic_transformation"
+}
+},
+{
+"id": "schubert-schumann-great",
+"from": "schubert",
+"to": "schumann",
+"type": "championed",
+"year": 1839,
+"idea": "Schubert's “heavenly length”: the expansive Romantic symphony, rediscovered.",
+"tags": [
+"symphony"
+],
+"fromPiece": {
+"composer": "schubert",
+"work": "sym9"
+},
+"toPiece": {
+"composer": "schumann",
+"work": "sym1"
+},
+"listenFor": "Schubert's Great C major opens with a horn call alone, and its themes are long and repeated in broad blocks of colour. Schumann's Spring Symphony also opens with a brass fanfare and keeps the same exuberant, wind-rich sound.",
+"context": "Visiting Schubert's brother Ferdinand in Vienna, Schumann found the unperformed manuscript of the Great C major and sent it to Leipzig, where Mendelssohn conducted the premiere on 21 March 1839. Schumann praised its “heavenly length” in print and wrote his own First Symphony in 1841.",
+"confidence": "documented",
+"ideaStatus": "accepted",
+"source": {
+"note": "Symphony No. 9 (Schubert), premiere and Schumann's review.",
+"url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Schubert)"
+}
+}
+]
+}

@@ -1,0 +1,152 @@
+// Anton Webern: works list. Source: https://en.wikipedia.org/wiki/List_of_compositions_by_Anton_Webern
+// Catalogue numbers are Webern's opus numbers; the works without opus number have none. Years follow the page.
+// One entry per work. The song sets (Op. 3, 4, 8, 12, 13, 14, 15, 16, 17, 18, 23, 25), the choral Op. 19 and the
+// posthumously published song groups (Three Poems, Eight Early Songs, Three Songs after Avenarius, Five Songs after
+// Dehmel) are listed song by song; the song titles inside these sets are not on the page and come from the published
+// scores, with the set's years. The Four Songs on poems by Stefan George (1908–09) and the Three Orchestral Songs
+// (1913–14) stay single entries, as do the instrumental sets (Op. 5, 6, 7, 9, 10, 11) and the cantatas.
+// Folded: Webern's own later versions of Op. 5 (string orchestra, 1928–29) and Op. 6 (chamber orchestra, 1920) are
+// part of the main entries.
+// Format: COMPLETE(composerId, [[heading, defaultForm, defaultTags, [[id, title, catalogue, year, form?, tags?], …]], …])
+// An entry whose id matches a curated work (e.g. "passacaglia") files that work under the heading instead of adding a row.
+// Entry tags add to the group's tags; "-tag" removes one.
+COMPLETE("webern", [
+  ["Orchestral works", "orch", "", [
+    ["passacaglia", "Passacaglia", "Op. 1", "1908"],
+    ["op6", "Six Pieces for Orchestra", "Op. 6", "1909"],
+    ["op10", "Five Pieces for Orchestra", "Op. 10", "1911–13"],
+    ["symphony", "Symphony", "Op. 21", "1928"],
+    ["op30", "Variations for Orchestra", "Op. 30", "1940", "", "variations"],
+    ["sommerwind", "Im Sommerwind (In the Summer Wind), idyll for large orchestra", "", "1904", "", "programme nature"],
+    ["ostinato", "Three Studies on a Bass Ostinato", "", "1907", "", "variations"],
+    ["fragments", "Eight Fragments for orchestra", "", "1911–13"],
+    ["orch1913", "Orchestral Pieces (1913)", "", "1913"]
+  ]],
+  ["Chamber music", "cham", "", [
+    ["op5", "Five Movements for String Quartet", "Op. 5", "1909"],
+    ["op28", "String Quartet", "Op. 28", "1936–38"],
+    ["op20", "String Trio", "Op. 20", "1926–27"],
+    ["op24", "Concerto for Nine Instruments", "Op. 24", "1931–34"],
+    ["op22", "Quartet for clarinet, tenor saxophone, violin and piano", "Op. 22", "1928–30"],
+    ["op9", "Six Bagatelles for string quartet", "Op. 9", "1911, 1913"],
+    ["op7", "Four Pieces for violin and piano", "Op. 7", "1910, 1914"],
+    ["op11", "Three Little Pieces for cello and piano", "Op. 11", "1914"],
+    ["cellosonata", "Cello Sonata", "", "1914"],
+    ["langsamer", "Langsamer Satz (Slow Movement) for string quartet", "", "1905"],
+    ["sq1905", "String Quartet (1905)", "", "1905"],
+    ["rondo1906", "Rondo for string quartet", "", "1906"],
+    ["quintet", "Quintet for piano and string quartet", "", "1907"],
+    ["sq1907", "String Quartet (1907), reconstructed by Edwin Lyle Haugan", "", "1907"],
+    ["scherzotrio", "Scherzo and Trio for string quartet", "", "1904"],
+    ["cellopieces", "Two Pieces for cello and piano", "", "1899"],
+    ["mvt1920", "Movement for clarinet, trumpet and violin", "", "1920"],
+    ["ruhig", "Movement for string trio (“Ruhig”)", "", "1925"],
+    ["satz1925", "Satz for string trio", "", "1925"],
+    ["mvt1927", "Movement for string trio (1927)", "", "1927"]
+  ]],
+  ["Choral works", "chor", "", [
+    ["op29", "Cantata No. 1", "Op. 29", "1938–39"],
+    ["op31", "Cantata No. 2", "Op. 31", "1941–43"],
+    ["op26", "Das Augenlicht (The Eyes' Radiance)", "Op. 26", "1935"],
+    ["op2", "Entflieht auf leichten Kähnen (Escape in Light Boats)", "Op. 2", "1908", "", "fugue"],
+    ["op19n1", "Weiss wie Lilien", "Op. 19 No. 1", "1925–26"],
+    ["op19n2", "Ziehn die Schafe", "Op. 19 No. 2", "1925–26"]
+  ]],
+  ["Songs with ensemble or orchestra", "song", "", [
+    ["op8n1", "Du, der ichs nicht sage", "Op. 8 No. 1", "1921, 1925"],
+    ["op8n2", "Du machst mich allein", "Op. 8 No. 2", "1921, 1925"],
+    ["schmerz", "Schmerz immer, Blick nach oben, for voice and string quartet", "", "1913"],
+    ["orchsongs", "Three Orchestral Songs", "", "1913–14"],
+    ["op13n1", "Wiese im Park", "Op. 13 No. 1", "1914–18", "", "nature"],
+    ["op13n2", "Die Einsame", "Op. 13 No. 2", "1914–18"],
+    ["op13n3", "In der Fremde", "Op. 13 No. 3", "1914–18"],
+    ["op13n4", "Ein Winterabend", "Op. 13 No. 4", "1914–18"],
+    ["op14n1", "Die Sonne", "Op. 14 No. 1", "1917–22"],
+    ["op14n2", "Abendland I", "Op. 14 No. 2", "1917–22"],
+    ["op14n3", "Abendland II", "Op. 14 No. 3", "1917–22"],
+    ["op14n4", "Abendland III", "Op. 14 No. 4", "1917–22"],
+    ["op14n5", "Nachts", "Op. 14 No. 5", "1917–22"],
+    ["op14n6", "Gesang einer gefangenen Amsel", "Op. 14 No. 6", "1917–22"],
+    ["op15n1", "Das Kreuz, das musst' er tragen", "Op. 15 No. 1", "1917–22", "", "sacred"],
+    ["op15n2", "Morgenlied", "Op. 15 No. 2", "1917–22", "", "sacred"],
+    ["op15n3", "In Gottes Namen aufstehn", "Op. 15 No. 3", "1917–22", "", "sacred"],
+    ["op15n4", "Mein Weg geht jetzt vorüber", "Op. 15 No. 4", "1917–22", "", "sacred"],
+    ["op15n5", "Fahr hin, o Seel', zu deinem Gott", "Op. 15 No. 5", "1917–22", "", "sacred"],
+    ["op16n1", "Christus factus est (canon)", "Op. 16 No. 1", "1923–24", "", "sacred fugue"],
+    ["op16n2", "Dormi Jesu (canon)", "Op. 16 No. 2", "1923–24", "", "sacred fugue"],
+    ["op16n3", "Crux fidelis (canon)", "Op. 16 No. 3", "1923–24", "", "sacred fugue"],
+    ["op16n4", "Asperges me (canon)", "Op. 16 No. 4", "1923–24", "", "sacred fugue"],
+    ["op16n5", "Crucem tuam adoramus (canon)", "Op. 16 No. 5", "1923–24", "", "sacred fugue"],
+    ["op17n1", "Armer Sünder, du", "Op. 17 No. 1", "1924–25", "", "sacred folk"],
+    ["op17n2", "Liebste Jungfrau", "Op. 17 No. 2", "1924–25", "", "sacred folk"],
+    ["op17n3", "Heiland, unsre Missetaten", "Op. 17 No. 3", "1924–25", "", "sacred folk"],
+    ["op18n1", "Schatzerl klein", "Op. 18 No. 1", "1925"],
+    ["op18n2", "Erlösung", "Op. 18 No. 2", "1925", "", "sacred"],
+    ["op18n3", "Ave, Regina coelorum", "Op. 18 No. 3", "1925", "", "sacred"]
+  ]],
+  ["Songs with piano", "song", "", [
+    ["op3n1", "Dies ist ein Lied für dich allein", "Op. 3 No. 1", "1908–09"],
+    ["op3n2", "Im Windesweben", "Op. 3 No. 2", "1908–09"],
+    ["op3n3", "An Bachesranft", "Op. 3 No. 3", "1908–09"],
+    ["op3n4", "Im Morgentaun", "Op. 3 No. 4", "1908–09"],
+    ["op3n5", "Kahl reckt der Baum", "Op. 3 No. 5", "1908–09"],
+    ["op4n1", "Eingang", "Op. 4 No. 1", "1908–09"],
+    ["op4n2", "Noch zwingt mich Treue", "Op. 4 No. 2", "1908–09"],
+    ["op4n3", "Ja Heil und Dank dir", "Op. 4 No. 3", "1908–09"],
+    ["op4n4", "So ich traurig bin", "Op. 4 No. 4", "1908–09"],
+    ["op4n5", "Ihr tratet zu dem Herde", "Op. 4 No. 5", "1908–09"],
+    ["op12n1", "Der Tag ist vergangen", "Op. 12 No. 1", "1915–17", "", "sacred"],
+    ["op12n2", "Die geheimnisvolle Flöte", "Op. 12 No. 2", "1915–17"],
+    ["op12n3", "Schien mir's, als ich sah die Sonne", "Op. 12 No. 3", "1915–17"],
+    ["op12n4", "Gleich und gleich", "Op. 12 No. 4", "1915–17"],
+    ["op23n1", "Das dunkle Herz", "Op. 23 No. 1", "1933–34"],
+    ["op23n2", "Es stürzt aus Höhen Frische", "Op. 23 No. 2", "1933–34"],
+    ["op23n3", "Herr Jesus mein", "Op. 23 No. 3", "1933–34", "", "sacred"],
+    ["op25n1", "Wie bin ich froh!", "Op. 25 No. 1", "1934"],
+    ["op25n2", "Des Herzens Purpurvogel", "Op. 25 No. 2", "1934"],
+    ["op25n3", "Sterne, ihr silbernen Bienen", "Op. 25 No. 3", "1934"],
+    ["gedichte1", "Vorfrühling (from “Three Poems”)", "", "1899–1903", "", "nature"],
+    ["gedichte2", "Nachtgebet der Braut (from “Three Poems”)", "", "1899–1903"],
+    ["gedichte3", "Fromm (from “Three Poems”)", "", "1899–1903"],
+    ["vorfruhling2", "Vorfrühling II", "", "1900", "", "nature"],
+    ["wolkennacht", "Wolkennacht", "", "1900", "", "nature"],
+    ["wehmut", "Wehmut", "", "1901"],
+    ["early1", "Tief von fern (from “Eight Early Songs”)", "", "1901–04"],
+    ["early2", "Aufblick (from “Eight Early Songs”)", "", "1901–04"],
+    ["early3", "Blumengruss (from “Eight Early Songs”)", "", "1901–04"],
+    ["early4", "Bild der Liebe (from “Eight Early Songs”)", "", "1901–04"],
+    ["early5", "Sommerabend (from “Eight Early Songs”)", "", "1901–04", "", "nature"],
+    ["early6", "Heiter (from “Eight Early Songs”)", "", "1901–04"],
+    ["early7", "Der Tod (from “Eight Early Songs”)", "", "1901–04"],
+    ["early8", "Heimgang in der Frühe (from “Eight Early Songs”)", "", "1901–04"],
+    ["avenarius1", "Gefunden (from “Three Songs” after Avenarius)", "", "1903–04"],
+    ["avenarius2", "Gebet (from “Three Songs” after Avenarius)", "", "1903–04"],
+    ["avenarius3", "Freunde (from “Three Songs” after Avenarius)", "", "1903–04"],
+    ["hochsommernacht", "Hochsommernacht, for voices and piano", "", "1904", "", "nature"],
+    ["dehmel1", "Ideale Landschaft (from “Five Songs” after Dehmel)", "", "1906–08", "", "nature"],
+    ["dehmel2", "Am Ufer (from “Five Songs” after Dehmel)", "", "1906–08"],
+    ["dehmel3", "Himmelfahrt (from “Five Songs” after Dehmel)", "", "1906–08"],
+    ["dehmel4", "Nächtliche Scheu (from “Five Songs” after Dehmel)", "", "1906–08"],
+    ["dehmel5", "Helle Nacht (from “Five Songs” after Dehmel)", "", "1906–08"],
+    ["george4", "Four Songs on poems by Stefan George", "", "1908–09"]
+  ]],
+  ["Piano works", "key", "", [
+    ["op27", "Variations for Piano", "Op. 27", "1936"],
+    ["satz1906", "Satz for piano", "", "1906"],
+    ["sonatensatz", "Sonatensatz (Rondo) for piano", "", "1906"],
+    ["kinderstuck", "Kinderstück", "", "1924"],
+    ["klavierstuck", "Klavierstück", "", "1925"]
+  ]],
+  ["Arrangements", "orch", "", [
+    ["ricercar", "Ricercar a 6 (from Bach's Musical Offering)", "", "1935"],
+    ["deutschetanze", "Deutsche Tänze (German Dances), D. 820 (Schubert), orchestration", "", "1931", "", "landler"],
+    ["kammersym", "Chamber Symphony No. 1, Op. 9 (Schoenberg), arrangement for five players", "", "1922–23", "cham"],
+    ["schatzwalzer", "Schatz-Walzer (Treasure Waltz) (Johann Strauss II), arranged for string quartet, harmonium and piano", "", "1921", "cham", "waltz opera"],
+    ["arbeiterchor", "Arbeiterchor (Liszt), arranged for bass, chorus and orchestra", "", "1924", "chor"],
+    ["thranenregen", "Thränenregen (Schubert), arranged for voice and orchestra", "", "1903", "song"],
+    ["ihrbild", "Ihr Bild (Schubert), arranged for voice and orchestra", "", "1903", "song"],
+    ["rosamunde", "Romance from Rosamunde (Schubert), arranged for voice and orchestra", "", "1903", "song"],
+    ["wegweiser", "Der Wegweiser (Schubert), arranged for voice and orchestra", "", "1903", "song"],
+    ["dubistdieruh", "Du bist die Ruh' (Schubert), arranged for voice and orchestra", "", "1903", "song"]
+  ]]
+]);

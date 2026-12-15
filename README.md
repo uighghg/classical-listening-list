@@ -36,6 +36,14 @@ Start with the summaries. Each is one Markdown file, written from the data by `f
 | [review/curated-works.md](review/curated-works.md) | All 1,447 curated works, one line each, with their categories. |
 | [review/lineage.md](review/lineage.md) | The 49 ideas step by step, then all 282 links with type, confidence and source. |
 
+If your tool reads plain text more easily than GitHub's pages, the same files are at:
+
+- https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/composers.md
+- https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/top-works.md
+- https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/curated-works.md
+- https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/lineage.md
+- https://raw.githubusercontent.com/uighghg/classical-listening-list/main/fugue-list/README.md
+
 The source itself is in `fugue-list/` (the name is historical: the list began as a list of fugues).
 
 | Path | What it holds |

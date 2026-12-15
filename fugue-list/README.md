@@ -61,6 +61,7 @@ The build validates all of it. CLAUDE.md lists the research rules.
 - **`tools/tagcheck.mjs`:** lists titles that suggest a missing tag (Requiem without Lament, Valse without Waltz), dance types the title doesn't support, and catch-all entries that aren't real pieces. It also prints hints, not errors. Clair de lune and Rossini's overtures are kept on purpose: they are heard on their own far more than as part of the larger work.
 - **`tools/find.mjs`:** looks up work ids for Lineage pieces.
 - **`tools/preview.mjs`:** serves a local preview.
+- **`tools/digest.mjs`:** writes `../review/*.md`, four Markdown digests of the data (composers, top works, all curated works, Lineage) for a reader who can't run the page. Run it after changing data.
 
 ## Build
 

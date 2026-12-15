@@ -9,7 +9,7 @@ The source of the **Classical Music Listening List**. It is a single page with t
 - Main page, with the user's marks: https://claude.ai/artifact/9Gco4mmLKrdDH71Hm2cpwJ
 - Friend copy, with no marks and no database: https://claude.ai/artifact/SnAmCd3ykpzXhBhkM7eZs5
 
-The project is built on the `listening-list` skill template (`~/.claude/skills/listening-list`). `page.html`, `build.mjs` and `tools/` (apart from `tagcheck.mjs`) are copies of the template. Everything classical lives in `genre.json`, `data/`, `lineage/` and `legacy-links.json`.
+The project is built on the `listening-list` skill template (`~/.claude/skills/listening-list`). `page.html`, `build.mjs` and `tools/` (apart from `tagcheck.mjs` and `digest.mjs`) are copies of the template. Everything classical lives in `genre.json`, `data/`, `lineage/` and `legacy-links.json`.
 
 There is no package.json, no dependencies and no test suite. Everything runs as plain Node (ESM) scripts, and `node build.mjs --check` is the validation step. README.md documents the data formats; read it before editing data.
 
@@ -26,6 +26,7 @@ node tools/tagcheck.mjs [id …]          # hints: titles that suggest a missing
 node tools/dupcheck.mjs [id …]          # hints: complete-works entries that look like a curated work
 node tools/settags.mjs <tags.json> [stars.json]  # rewrite curated tags; given stars.json, every work NOT listed loses its star
 node tools/preview.mjs [port]           # local preview: main page on :8765, friend copy on :8766 (see Local preview)
+node tools/digest.mjs                   # rewrite ../review/*.md, the Markdown digests of the data for outside reviewers
 ```
 
 The tools take composer ids as separate arguments. In zsh an unquoted `$LIST` is not word-split, so pass an array (`"${IDS[@]}"`). Otherwise the tools silently treat the whole list as one id and report nothing.

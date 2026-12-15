@@ -11,7 +11,7 @@ This folder is the workspace for the **Classical Music Listening List**, a singl
 
 The source is in `fugue-list/`. The folder name is historical, from when the list was called the Fugue Listening List. **Read `fugue-list/CLAUDE.md` before working there.** It has the commands, the architecture, the data formats (with `fugue-list/README.md`) and the Lineage research rules.
 
-The list is built on the `listening-list` skill (`~/.claude/skills/listening-list`), which is also used for the user's lists in other genres. `page.html`, `build.mjs` and `tools/` (apart from `tagcheck.mjs`) are copies of the skill's template. Improve the template in the skill first, then copy it into the project. The skill's `examples/` include classical genre and category files, so keep them in step when the classical setup changes.
+The list is built on the `listening-list` skill (`~/.claude/skills/listening-list`), which is also used for the user's lists in other genres. `page.html`, `build.mjs` and `tools/` (apart from `tagcheck.mjs` and `digest.mjs`) are copies of the skill's template. Improve the template in the skill first, then copy it into the project. The skill's `examples/` include classical genre and category files, so keep them in step when the classical setup changes.
 
 ## Layout
 
@@ -19,6 +19,7 @@ The list is built on the `listening-list` skill (`~/.claude/skills/listening-lis
   - **Data:** `genre.json`, `data/` (curated era files, `complete/`, `categories.json`, `ranking.json`), `lineage/` and `legacy-links.json`.
   - **Code:** `page.html`, `build.mjs` and `tools/`.
   - **Built pages:** `classical-listening-list.html` and `classical-listening-list-friends.html`.
+- `README.md` and `review/` are for outside reviewers (see "GitHub repository" below). `review/` holds four Markdown digests of the data, written by `node tools/digest.mjs`, and six screenshots.
 - `fugue-list-backup-before-skill.zip` is the project as it was before the move to the skill template.
 - `.claude/launch.json` holds preview servers for this list and for the sibling lists:
   - `classical-preview` on :8765, with the friend copy on :8766;
@@ -27,7 +28,16 @@ The list is built on the `listening-list` skill (`~/.claude/skills/listening-lis
   - `guitar-preview` on :8795;
   - `bach-preview` on :8805.
 
-There is no git repository, no package.json and no test suite. Everything is plain Node (ESM).
+There is no package.json and no test suite. Everything is plain Node (ESM).
+
+## GitHub repository
+
+This folder is a git repository, pushed to the **public** repository https://github.com/uighghg/classical-listening-list (made 2026-12-15). The user made it so that other assistants (ChatGPT, Gemini) can read the list and give remarks on it.
+
+- **It is public, so keep private things out.** No marks or scores, no name, no email. Commits use the account's GitHub noreply address, set in this repository's own git config.
+- **Not in the repository** (see `.gitignore`): the built pages, `fugue-list/preview/`, `fugue-list/trial/`, the backup zip, `listening-list.skill`, `.claude/` and `AGENTS.md`.
+- **`README.md` is the brief for reviewers:** what the list is, where things are, what kind of remarks are wanted, and what was decided on purpose. Keep its "What is already decided" list in step with the State section here.
+- **After changing data, run `node tools/digest.mjs`** from `fugue-list/` so that `review/*.md` match, then commit. Push only when the user asks.
 
 ## Common commands
 
@@ -40,7 +50,7 @@ node build.mjs                   # validate, then write both built pages
 node tools/preview.mjs           # local preview: main page on :8765, friend copy on :8766
 ```
 
-`fugue-list/CLAUDE.md` lists the other tools: `curated`, `find`, `tagcheck`, `dupcheck` and `settags`.
+`fugue-list/CLAUDE.md` lists the other tools: `curated`, `find`, `tagcheck`, `dupcheck`, `settags` and `digest`.
 
 ## Rules that protect the user's data
 

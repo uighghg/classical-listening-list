@@ -116,12 +116,12 @@ These are the rules for every new or changed link:
 
 ## Rules that protect the user's data
 
-- **Never rename composer ids or curated work ids.** Pieces marked from the catalogue are stored under document id `c.<composerId>.<workId>`. Older pieces have free-form ids, mapped through `legacy-links.json`: `link` means the same work, `part` means a movement of it. When a complete-works entry is added for something saved as a `part`, move it to `link`.
-- **Lineage only reads marks.** It never writes to `pieces` and never changes the database schema.
-- **Small change? Patch the live page; don't rebuild.** Read the live page with `read_artifact`, change only the lines needed with `edit_version` (both in the `claude-artifacts` MCP server), and make the same change in the source. Ask the user before a full build plus republish, since it can carry unrelated template changes onto the live page.
-- **Publish the main page** (only after the user agrees to a full republish): use `publish_files` with `classical-listening-list.html` as `index.html` and the main URL. Omit `capabilities` so the database and Spotify declarations carry forward.
-- **After publishing the main page:** list the `pieces` collection with `db_list` and confirm that no document id from before the publish is missing. The count only grows as the user adds pieces.
-- **Publish the friend copy:** use `classical-listening-list-friends.html` and the friends URL, again omitting `capabilities`. Publishing it doesn't share it; the user shares it themselves.
+The global rules in `~/.claude/CLAUDE.md` and this list's rules in `../CLAUDE.md` apply. Only the details that belong to this folder are here:
+
+- **Older pieces have free-form ids,** mapped through `legacy-links.json`: `link` means the same work, `part` means a movement of it. When a complete-works entry is added for something saved as a `part`, move it to `link`.
+- **Main page:** `publish_files` with `classical-listening-list.html` as `index.html`, to the main URL.
+- **Friend copy:** `classical-listening-list-friends.html`, to the friends URL.
+- **The count of `pieces` documents only grows** as the user adds pieces.
 
 ## Local preview
 

@@ -54,19 +54,13 @@ node tools/preview.mjs           # local preview: main page on :8765, friend cop
 
 ## Rules that protect the user's data
 
-- **Never rename composer ids or curated work ids.** Marks are stored in the artifact's `pieces` collection under `c.<composerId>.<workId>`.
-- **Leave the stored data alone.** Never change `RAW`, the database schema or the user's marks. Lineage only reads marks.
+The global rules in `~/.claude/CLAUDE.md` ("Protect stored data on published pages") apply. Only what is specific to this list is here:
+
+- **Ids that must never be renamed:** composer ids and curated work ids. Marks are stored in the artifact's `pieces` collection under `c.<composerId>.<workId>`; that is the collection to check with `db_list` after a publish.
+- **Stored data here means** `RAW`, the database schema and the user's marks. Lineage only reads marks.
 - **Catalogue and Ratings must keep working exactly as before** when other parts of the page change.
-- **Small change? Patch the live page; don't rebuild.**
-  - Read the live page with `read_artifact`, change only the lines needed with `edit_version`, and make the same change in the source so a later build keeps it.
-  - Ask the user before any full `node build.mjs` plus republish. A rebuild can carry unrelated template changes onto the live page.
-- **Republishing:** leave `capabilities` out so the database and the Spotify connector carry forward. The tools are in the `claude-artifacts` MCP server:
-  - `get_artifact` and `read_artifact` to read the page;
-  - `edit_version` for patches;
-  - `publish_files` or `publish_version` for a whole page;
-  - `db_list` for the data.
-- **After publishing the main page:** list the `pieces` collection with `db_list` and confirm that no document id from before the publish is missing.
-- **Publishing the friend copy doesn't share it.** The user shares it themselves.
+- **A full rebuild here is** `node build.mjs` plus a republish. It can carry unrelated template changes onto the live page.
+- **Tools** are in the `claude-artifacts` MCP server: `get_artifact` for the page's state, `publish_files` or `publish_version` for a whole page, `db_list` for the data.
 - **Keep the user's email private.** Never send it to an outside service.
 
 ## Lineage research, in short

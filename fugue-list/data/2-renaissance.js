@@ -17,11 +17,11 @@ ERA("renaissance", [
 ["josquin", "Josquin des Prez", "Josquin", "c.1450", 1521, "Franco-Flemish", "The most celebrated composer of his age; Luther called him ‘master of the notes’.", [
   ["pange", "Missa Pange lingua", "", "c. 1515", "chor", "e top sacred", "A late Mass paraphrasing the Corpus Christi hymn through every voice.", ["The Tallis Scholars · Peter Phillips (1986)"]],
   ["avemaria", "Ave Maria… virgo serena", "", "c. 1485", "chor", "e top sacred", "A four-voice motet whose clear, imitative dialogue became the model for a generation.", ["The Tallis Scholars"]],
-  ["homme", "Missa L'homme armé super voces musicales", "", "c. 1490s", "chor", "fugue sacred", "The ‘armed man’ tune climbs one step higher in each movement; the second Agnus Dei is a mensuration canon.", ["The Tallis Scholars"]],
-  ["nymphes", "Nymphes des bois (Déploration sur la mort d'Ockeghem)", "", "1497", "chor", "sacred lament", "A lament for Ockeghem, sung over the chant of the Requiem.", []],
+  ["homme", "Missa L'homme armé super voces musicales", "", "c. 1490s", "chor", "e top fugue sacred", "The ‘armed man’ tune climbs one step higher in each movement; the second Agnus Dei is a mensuration canon.", ["The Tallis Scholars"]],
+  ["nymphes", "Nymphes des bois (Déploration sur la mort d'Ockeghem)", "", "1497", "chor", "e top sacred lament", "A lament for Ockeghem, sung over the chant of the Requiem.", []],
   ["miserere", "Miserere mei, Deus", "", "c. 1503", "chor", "sacred", "Psalm 51 for the Duke of Ferrara, with the word ‘Miserere’ returning on a new pitch each time.", []],
   ["grillo", "El grillo", "", "c. 1500", "song", "", "A frottola in which the voices imitate a chirping cricket.", []],
-  ["mille", "Mille regretz", "", "c. 1520", "song", "", "A grave four-voice chanson, reputedly a favourite of Emperor Charles V.", []]
+  ["mille", "Mille regretz", "", "c. 1520", "song", "e top", "A grave four-voice chanson, reputedly a favourite of Emperor Charles V.", []]
 ]],
 ["obrecht", "Jacob Obrecht", "Obrecht", "c.1457", 1505, "Franco-Flemish", "Josquin's great contemporary, a builder of vast, architectural Masses.", [
   ["maria", "Missa Maria zart", "", "c. 1500", "chor", "e top sacred", "An hour-long Mass, one of the longest polyphonic settings of the era.", ["The Tallis Scholars"]]
@@ -56,15 +56,15 @@ ERA("renaissance", [
 ]],
 ["palestrina", "Giovanni Pierluigi da Palestrina", "Palestrina", "c.1525", 1594, "Italian", "The model of smooth, singable counterpoint; later centuries taught ‘strict style’ from his music.", [
   ["marcelli", "Missa Papae Marcelli", "", "1562", "chor", "e top sacred", "Legend says this clear six-voice Mass persuaded the Council of Trent not to ban polyphony.", ["The Tallis Scholars (1980)"]],
-  ["sicut", "Sicut cervus", "", "1584", "chor", "sacred", "A setting of Psalm 42 and a model of balanced imitation between four voices.", []],
-  ["stabat", "Stabat Mater", "", "c. 1590", "chor", "sacred lament", "A double-choir setting that Wagner edited and performed.", []],
-  ["canticum", "Canticum canticorum (Song of Songs motets)", "", "1584", "chor", "sacred", "29 sensuous motets on texts from the Song of Songs.", []]
+  ["sicut", "Sicut cervus", "", "1584", "chor", "e top sacred", "A setting of Psalm 42 and a model of balanced imitation between four voices.", []],
+  ["stabat", "Stabat Mater", "", "c. 1590", "chor", "e top sacred lament", "A double-choir setting that Wagner edited and performed.", []],
+  ["canticum", "Canticum canticorum (Song of Songs motets)", "", "1584", "chor", "e top sacred", "29 sensuous motets on texts from the Song of Songs.", []]
 ]],
 ["lassus", "Orlande de Lassus", "Lassus", 1532, 1594, "Franco-Flemish", "Prolific master of every genre, from Latin motets to bawdy songs: more than 2,000 works.", [
   ["lagrime", "Lagrime di San Pietro", "", "1594", "chor", "e top sacred", "His last work: 21 spiritual madrigals on Peter's remorse and a closing motet.", ["Collegium Vocale Gent · Philippe Herreweghe"]],
-  ["sibyl", "Prophetiae Sibyllarum", "", "c. 1550", "chor", "sacred", "Visions of the Sibyls in chromatic harmony that still sounds startling.", []],
-  ["matona", "Matona mia cara", "", "1581", "song", "", "A comic villanella mocking a German soldier's serenade.", []],
-  ["tristis", "Tristis est anima mea", "", "1565", "chor", "sacred", "A Holy Week motet of deep sorrow.", []]
+  ["sibyl", "Prophetiae Sibyllarum", "", "c. 1550", "chor", "e top sacred", "Visions of the Sibyls in chromatic harmony that still sounds startling.", []],
+  ["matona", "Matona mia cara", "", "1581", "song", "e top", "A comic villanella mocking a German soldier's serenade.", []],
+  ["tristis", "Tristis est anima mea", "", "1565", "chor", "e top sacred", "A Holy Week motet of deep sorrow.", []]
 ]],
 ["gabrieli", "Giovanni Gabrieli", "Gabrieli", "c.1554", 1612, "Italian", "Organist of St Mark's, Venice, and master of music for divided choirs and brass.", [
   ["pianforte", "Sonata pian' e forte", "", "1597", "cham", "e top", "Among the first pieces to mark loud and soft dynamics, for two answering groups of instruments.", []],
@@ -77,11 +77,11 @@ ERA("renaissance", [
 ]],
 ["byrd", "William Byrd", "Byrd", "c.1540", 1623, "English", "A Catholic at a Protestant court; England's great keyboard and choral master.", [
   ["mass4", "Mass for Four Voices", "", "c. 1592", "chor", "e top sacred", "Published secretly for recusant Catholic worship.", ["The Tallis Scholars"]],
-  ["mass5", "Mass for Five Voices", "", "c. 1595", "chor", "sacred", "The richest of his three Mass settings.", ["The Tallis Scholars"]],
-  ["ave", "Ave verum corpus", "", "1605", "chor", "sacred", "A short Eucharistic motet of great intimacy.", []],
+  ["mass5", "Mass for Five Voices", "", "c. 1595", "chor", "e top sacred", "The richest of his three Mass settings.", ["The Tallis Scholars"]],
+  ["ave", "Ave verum corpus", "", "1605", "chor", "e top sacred", "A short Eucharistic motet of great intimacy.", []],
   ["nevell", "My Ladye Nevells Booke", "", "1591", "key", "e top renaissancedance variations", "A manuscript of 42 keyboard pieces: pavans, galliards, grounds and a battle suite.", ["Christopher Hogwood"]],
   ["bells", "The Bells", "", "c. 1590", "key", "variations", "Variations over a two-note bass that peal like church bells.", []],
-  ["muses", "Ye Sacred Muses (Elegy on Tallis)", "", "1585", "song", "lament", "A consort song for his teacher: ‘Tallis is dead, and Music dies’.", []]
+  ["muses", "Ye Sacred Muses (Elegy on Tallis)", "", "1585", "song", "e top lament", "A consort song for his teacher: ‘Tallis is dead, and Music dies’.", []]
 ]],
 ["morley", "Thomas Morley", "Morley", 1557, 1602, "English", "Popularised the light Italian madrigal in England.", [
   ["maying", "Now is the month of maying", "", "1595", "song", "e top nature", "A cheerful ‘ballett’ with fa-la-la refrains.", []]
@@ -89,12 +89,12 @@ ERA("renaissance", [
 ["dowland", "John Dowland", "Dowland", 1563, 1626, "English", "Lutenist and songwriter whose motto was ‘semper Dowland, semper dolens’.", [
   ["flow", "Flow, my tears", "", "1600", "song", "e top lament", "His most famous lute song; its falling four-note ‘tear’ motif became a European emblem of melancholy.", ["Andreas Scholl", "Sting · Edin Karamazov (2006)"]],
   ["lachrimae", "Lachrimae, or Seaven Teares", "", "1604", "cham", "e top variations lament renaissancedance", "Seven pavans for viols and lute, each a variation on the tear motif.", ["Hespèrion XX · Jordi Savall", "Fretwork"]],
-  ["darkness", "In darkness let me dwell", "", "1610", "song", "lament", "One of the bleakest songs ever written, ending unresolved.", []],
-  ["comeagain", "Come again, sweet love doth now invite", "", "1597", "song", "", "A lute air with a famous rising line.", []],
-  ["pavan", "Lachrimae Pavan (solo lute)", "", "c. 1596", "inst", "lament renaissancedance", "The original lute version of the tune that conquered Europe.", ["Julian Bream", "Paul O'Dette"]]
+  ["darkness", "In darkness let me dwell", "", "1610", "song", "e top lament", "One of the bleakest songs ever written, ending unresolved.", []],
+  ["comeagain", "Come again, sweet love doth now invite", "", "1597", "song", "e top", "A lute air with a famous rising line.", []],
+  ["pavan", "Lachrimae Pavan (solo lute)", "", "c. 1596", "inst", "e top lament renaissancedance", "The original lute version of the tune that conquered Europe.", ["Julian Bream", "Paul O'Dette"]]
 ]],
 ["weelkes", "Thomas Weelkes", "Weelkes", 1576, 1623, "English", "Madrigalist and cathedral organist.", [
-  ["david", "When David heard", "", "1622", "chor", "e top sacred lament", "An anthem of grief for Absalom with harrowing repetitions of ‘O my son’.", []]
+  ["david", "When David heard", "", "by 1616", "chor", "e top sacred lament", "An anthem of grief for Absalom with harrowing repetitions of ‘O my son’.", []]
 ]],
 ["gesualdo", "Carlo Gesualdo", "Gesualdo", 1566, 1613, "Italian", "Prince of Venosa, who killed his wife and her lover, and wrote the most harmonically extreme madrigals of his time.", [
   ["tenebrae", "Tenebrae Responsories", "", "1611", "chor", "e top sacred", "Holy Week music of tortured, chromatic intensity.", ["Hilliard Ensemble (ECM, 1991)"]],
@@ -118,6 +118,6 @@ ERA("renaissance", [
   ["hosanna", "Hosanna to the Son of David", "", "c. 1620", "chor", "sacred", "A brilliant six-voice anthem for Palm Sunday.", []]
 ]],
 ["allegri", "Gregorio Allegri", "Allegri", 1582, 1652, "Italian", "Singer in the Sistine Chapel choir, remembered for one piece.", [
-  ["miserere", "Miserere mei, Deus", "", "c. 1638", "chor", "e top sacred", "Guarded by the Vatican until the 14-year-old Mozart wrote it down from memory; famous for the treble's high C.", ["The Tallis Scholars (1980)", "King's College Choir · David Willcocks (1963)"]]
+  ["miserere", "Miserere mei, Deus", "", "c. 1638", "chor", "e top sacred", "Sung in the Sistine Chapel in Holy Week; the 14-year-old Mozart wrote it down after hearing it in 1770, though copies already existed outside Rome. The famous treble high C is not Allegri's: it comes from a 19th-century copying error.", ["The Tallis Scholars (1980)", "King's College Choir · David Willcocks (1963)"]]
 ]]
 ]);

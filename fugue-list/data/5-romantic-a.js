@@ -1,8 +1,8 @@
 ERA("romantic", [
 ["paganini", "Niccolò Paganini", "Paganini", 1782, 1840, "Italian", "The demonic virtuoso who redefined the violin and inspired Liszt to do the same for the piano.", [
   ["caprices", "24 Caprices for solo violin", "Op. 1", "1802–17", "inst", "e top virtuoso", "No. 24 supplied the theme that Brahms, Liszt, Rachmaninoff and Lutosławski all varied.", ["Michael Rabin (1958)", "Itzhak Perlman (1972)", "Salvatore Accardo"]],
-  ["vc1", "Violin Concerto No. 1 in D", "Op. 6", "c. 1817", "conc", "virtuoso", "Operatic melody and fireworks in equal measure.", ["Itzhak Perlman"]],
-  ["vc2", "Violin Concerto No. 2 in B minor (“La Campanella”)", "Op. 7", "1826", "conc", "virtuoso", "The bell-like rondo that Liszt turned into a piano étude.", []]
+  ["vc1", "Violin Concerto No. 1 in D", "Op. 6", "c. 1817", "conc", "e top virtuoso", "Operatic melody and fireworks in equal measure.", ["Itzhak Perlman"]],
+  ["vc2", "Violin Concerto No. 2 in B minor (“La Campanella”)", "Op. 7", "1826", "conc", "e top virtuoso", "The bell-like rondo that Liszt turned into a piano étude.", []]
 ]],
 ["spohr", "Louis Spohr", "Spohr", 1784, 1859, "German", "Violinist, conductor and one of the most admired composers of his time.", [
   ["nonet", "Nonet in F", "Op. 31", "1813", "cham", "e top", "Strings and winds in sunny conversation.", []]
@@ -12,8 +12,8 @@ ERA("romantic", [
 ]],
 ["weber", "Carl Maria von Weber", "Weber", 1786, 1826, "German", "Founder of German Romantic opera.", [
   ["freischutz", "Der Freischütz", "", "1821", "opera", "e top opera", "Magic bullets, a midnight Wolf's Glen scene and the dawn of German Romantic opera.", ["Carlos Kleiber · Staatskapelle Dresden (1973)"]],
-  ["clarinet1", "Clarinet Concerto No. 1 in F minor", "Op. 73", "1811", "conc", "", "Written for the clarinettist Heinrich Baermann.", ["Sabine Meyer"]],
-  ["invitation", "Invitation to the Dance", "Op. 65", "1819", "key", "waltz programme", "A concert waltz with a spoken-word frame, later orchestrated by Berlioz.", []]
+  ["clarinet1", "Clarinet Concerto No. 1 in F minor", "Op. 73", "1811", "conc", "e top", "Written for the clarinettist Heinrich Baermann.", ["Sabine Meyer"]],
+  ["invitation", "Invitation to the Dance", "Op. 65", "1819", "key", "e top waltz programme", "A concert waltz with a spoken-word frame, later orchestrated by Berlioz.", []]
 ]],
 ["czerny", "Carl Czerny", "Czerny", 1791, 1857, "Austrian", "Beethoven's pupil and Liszt's teacher; the great pedagogue of the piano.", [
   ["velocity", "The School of Velocity", "Op. 299", "1833", "key", "e top virtuoso", "Forty studies that generations of pianists have practised.", []]
@@ -23,11 +23,11 @@ ERA("romantic", [
 ]],
 ["rossini", "Gioachino Rossini", "Rossini", 1792, 1868, "Italian", "The king of comic opera, who retired from the stage at 37.", [
   ["barbiere", "Il barbiere di Siviglia", "", "1816", "opera", "e top opera", "Comic opera at its most effervescent, with Figaro's ‘Largo al factotum’.", ["Claudio Abbado (1971)", "Maria Callas · Tito Gobbi (1957)"]],
-  ["cenerentola", "La Cenerentola", "", "1817", "opera", "opera", "Cinderella without magic, ending in a dazzling rondo.", ["Cecilia Bartoli · Riccardo Chailly"]],
+  ["cenerentola", "La Cenerentola", "", "1817", "opera", "e top opera", "Cinderella without magic, ending in a dazzling rondo.", ["Cecilia Bartoli · Riccardo Chailly"]],
   ["tell", "Guillaume Tell: Overture", "", "1829", "orch", "e top opera programme nature screen", "A cello dawn, a storm, a pastorale and the gallop that became the Lone Ranger theme.", []],
-  ["italiana", "L'italiana in Algeri", "", "1813", "opera", "opera", "A clever Italian woman outwits a bey.", []],
+  ["italiana", "L'italiana in Algeri", "", "1813", "opera", "e top opera", "A clever Italian woman outwits a bey.", []],
   ["gazza", "La gazza ladra: Overture", "", "1817", "orch", "opera screen", "Opens with snare-drum rolls; used in A Clockwork Orange.", []],
-  ["stabat", "Stabat Mater", "", "1841", "chor", "fugue sacred lament", "Operatic in style, ending in a vigorous ‘Amen’ fugue.", []],
+  ["stabat", "Stabat Mater", "", "1841", "chor", "e top fugue sacred lament", "Operatic in style, ending in a vigorous ‘Amen’ fugue.", []],
   ["petite", "Petite messe solennelle", "", "1863", "chor", "fugue sacred", "Scored for twelve singers, two pianos and harmonium; he called it the last of his ‘sins of old age’.", []]
 ]],
 ["berwald", "Franz Berwald", "Berwald", 1796, 1868, "Swedish", "An original whose symphonies were ignored until long after his death.", [
@@ -46,10 +46,10 @@ ERA("romantic", [
   ["sym9", "Symphony No. 9 in C (“Great”)", "D. 944", "1826", "orch", "e", "Schumann praised its ‘heavenly length’.", ["Wilhelm Furtwängler · Berlin Philharmonic (1951)", "Josef Krips · London Symphony (1958)"]],
   ["sym5", "Symphony No. 5 in B♭", "D. 485", "1816", "orch", "", "A Mozartian symphony for small orchestra.", []],
   ["quintet", "String Quintet in C", "D. 956", "1828", "cham", "e top", "With two cellos; written in his last weeks, and for many the greatest chamber work ever composed.", ["Melos Quartet · Mstislav Rostropovich (1977)", "Emerson String Quartet · Mstislav Rostropovich"]],
-  ["death", "String Quartet No. 14 in D minor (“Death and the Maiden”)", "D. 810", "1824", "cham", "e top", "The slow movement varies his song of Death coming for a girl.", ["Busch Quartet (1936)", "Alban Berg Quartett", "Quartetto Italiano"]],
+  ["death", "String Quartet No. 14 in D minor (“Death and the Maiden”)", "D. 810", "1824", "cham", "e top variations", "The slow movement varies his song of Death coming for a girl.", ["Busch Quartet (1936)", "Alban Berg Quartett", "Quartetto Italiano"]],
   ["rosamunde", "String Quartet No. 13 in A minor (“Rosamunde”)", "D. 804", "1824", "cham", "", "Its slow movement borrows his incidental music for Rosamunde.", []],
   ["d887", "String Quartet No. 15 in G", "D. 887", "1826", "cham", "", "His last and most visionary quartet, trembling between major and minor.", []],
-  ["trout", "Piano Quintet in A (“Trout”)", "D. 667", "1819", "cham", "e", "A summer piece whose fourth movement varies his song ‘Die Forelle’.", ["Clifford Curzon · Vienna Octet (1958)"]],
+  ["trout", "Piano Quintet in A (“Trout”)", "D. 667", "1819", "cham", "e variations", "A summer piece whose fourth movement varies his song ‘Die Forelle’.", ["Clifford Curzon · Vienna Octet (1958)"]],
   ["trio2", "Piano Trio No. 2 in E♭", "D. 929", "1827", "cham", "screen", "Its slow movement is heard throughout the film Barry Lyndon.", []],
   ["trio1", "Piano Trio No. 1 in B♭", "D. 898", "1827", "cham", "", "Sunny and spacious.", []],
   ["octet", "Octet in F", "D. 803", "1824", "cham", "", "Modelled on Beethoven's Septet, an hour of companionable music.", []],
@@ -66,18 +66,18 @@ ERA("romantic", [
 ]],
 ["donizetti", "Gaetano Donizetti", "Donizetti", 1797, 1848, "Italian", "Wrote some 70 operas in quick succession, comic and tragic.", [
   ["lucia", "Lucia di Lammermoor", "", "1835", "opera", "e top opera", "Contains the famous Mad Scene, originally with glass harmonica.", ["Maria Callas · Herbert von Karajan (Berlin, 1955)", "Joan Sutherland"]],
-  ["elisir", "L'elisir d'amore", "", "1832", "opera", "opera", "A comic opera with the tenor aria ‘Una furtiva lagrima’.", ["Luciano Pavarotti · Joan Sutherland"]],
-  ["pasquale", "Don Pasquale", "", "1843", "opera", "opera", "The last great opera buffa.", []],
-  ["fille", "La fille du régiment", "", "1840", "opera", "opera", "‘Ah! mes amis’ gives the tenor nine high Cs.", ["Luciano Pavarotti · Joan Sutherland (1967)"]]
+  ["elisir", "L'elisir d'amore", "", "1832", "opera", "e top opera", "A comic opera with the tenor aria ‘Una furtiva lagrima’.", ["Luciano Pavarotti · Joan Sutherland"]],
+  ["pasquale", "Don Pasquale", "", "1843", "opera", "e top opera", "The last great opera buffa.", []],
+  ["fille", "La fille du régiment", "", "1840", "opera", "e top opera", "‘Ah! mes amis’ gives the tenor nine high Cs.", ["Luciano Pavarotti · Joan Sutherland (1967)"]]
 ]],
 ["berlioz", "Hector Berlioz", "Berlioz", 1803, 1869, "French", "A Romantic visionary who wrote the book on modern orchestration.", [
   ["fantastique", "Symphonie fantastique", "Op. 14", "1830", "orch", "e top programme", "An artist's opium dream: a ball, a march to the scaffold and a witches' sabbath with the Dies irae.", ["Charles Munch · Boston Symphony", "Colin Davis · Concertgebouw Orchestra (1974)", "John Eliot Gardiner"]],
-  ["harold", "Harold en Italie", "Op. 16", "1834", "conc", "programme", "A symphony with solo viola, written for Paganini.", []],
+  ["harold", "Harold en Italie", "Op. 16", "1834", "conc", "e top programme", "A symphony with solo viola, written for Paganini.", []],
   ["romeo", "Roméo et Juliette", "Op. 17", "1839", "chor", "programme", "A ‘dramatic symphony’ with voices.", []],
-  ["nuits", "Les nuits d'été", "Op. 7", "1841", "song", "e", "Six songs on poems by Gautier, later orchestrated.", ["Régine Crespin · Ernest Ansermet (1963)", "Janet Baker · John Barbirolli"]],
+  ["nuits", "Les nuits d'été", "Op. 7", "1841", "song", "e top", "Six songs on poems by Gautier, later orchestrated.", ["Régine Crespin · Ernest Ansermet (1963)", "Janet Baker · John Barbirolli"]],
   ["damnation", "La damnation de Faust", "Op. 24", "1846", "chor", "programme", "A ‘dramatic legend’ including the Hungarian March and the ride to the abyss.", []],
   ["troyens", "Les Troyens", "", "1858", "opera", "e top opera", "A five-act epic on Virgil's Aeneid, not staged complete until long after his death.", ["Colin Davis (1969)"]],
-  ["requiem", "Grande messe des morts (Requiem)", "Op. 5", "1837", "chor", "sacred lament", "Four brass bands at the corners of the hall for the Tuba mirum.", ["Colin Davis"]],
+  ["requiem", "Grande messe des morts (Requiem)", "Op. 5", "1837", "chor", "e top sacred lament", "Four brass bands at the corners of the hall for the Tuba mirum.", ["Colin Davis"]],
   ["carnaval", "Le carnaval romain", "Op. 9", "1844", "orch", "opera tarantella", "A concert overture with a whirling saltarello.", []]
 ]],
 ["adam", "Adolphe Adam", "Adam", 1803, 1856, "French", "Composer of ballets and comic operas.", [
@@ -107,7 +107,7 @@ ERA("romantic", [
   ["msnd", "A Midsummer Night's Dream", "Op. 21 & 61", "1826/1842", "orch", "e top programme", "The overture was written at 17; the Wedding March came 16 years later.", ["Otto Klemperer · Philharmonia Orchestra", "André Previn · London Symphony"]],
   ["italian", "Symphony No. 4 in A (“Italian”)", "Op. 90", "1833", "orch", "e", "Sunlight in the opening, a saltarello for a finale.", ["Claudio Abbado · London Symphony"]],
   ["scottish", "Symphony No. 3 in A minor (“Scottish”)", "Op. 56", "1842", "orch", "folk", "Inspired by a visit to Holyrood Palace in the mist.", []],
-  ["hebrides", "The Hebrides (Fingal's Cave)", "Op. 26", "1830", "orch", "e top programme nature", "A seascape overture sketched after a trip to the island of Staffa.", []],
+  ["hebrides", "The Hebrides (Fingal's Cave)", "Op. 26", "1830", "orch", "e top programme nature", "A seascape overture sketched after a trip to the island of Staffa.", ["Claudio Abbado · London Symphony Orchestra"]],
   ["octet", "Octet in E♭", "Op. 20", "1825", "cham", "e top fugue", "Written at 16; the finale opens with a fugue that climbs through all eight instruments.", ["Academy of St Martin in the Fields Chamber Ensemble"]],
   ["op80", "String Quartet No. 6 in F minor", "Op. 80", "1847", "cham", "lament", "A requiem for his sister Fanny, written months before his own death.", []],
   ["trio1", "Piano Trio No. 1 in D minor", "Op. 49", "1839", "cham", "", "Schumann called him ‘the Mozart of the 19th century’ on hearing it.", []],
@@ -115,7 +115,7 @@ ERA("romantic", [
   ["serieuses", "Variations sérieuses", "Op. 54", "1841", "key", "e variations", "Seventeen variations written for an album to fund a Beethoven monument.", []],
   ["op35", "Preludes and Fugues (No. 1 in E minor)", "Op. 35", "1837", "key", "fugue", "Six piano fugues in Bach's spirit; the first builds to a chorale.", [], "Prelude and Fugue in E minor Op. 35"],
   ["organ", "Organ Sonatas", "Op. 65", "1845", "key", "fugue sacred", "Six sonatas built on chorales and fugues, a cornerstone of the organ repertoire.", []],
-  ["elijah", "Elijah", "Op. 70", "1846", "chor", "e top sacred", "A dramatic oratorio written for the Birmingham Festival.", []],
+  ["elijah", "Elijah", "Op. 70", "1846", "chor", "e top sacred", "A dramatic oratorio written for the Birmingham Festival.", ["Wolfgang Sawallisch · Gewandhausorchester Leipzig (1968)"]],
   ["pc1", "Piano Concerto No. 1 in G minor", "Op. 25", "1831", "conc", "", "Brief and brilliant, with linked movements.", []]
 ]],
 ["chopin", "Frédéric Chopin", "Chopin", 1810, 1849, "Polish-French", "Poet of the piano: almost everything he wrote involves it.", [
@@ -142,7 +142,7 @@ ERA("romantic", [
   ["pc", "Piano Concerto in A minor", "Op. 54", "1845", "conc", "e top", "Written for Clara: intimate, lyrical and closely woven.", ["Dinu Lipatti · Herbert von Karajan (1948)", "Sviatoslav Richter · Lovro von Matačić", "Radu Lupu · André Previn"]],
   ["kinderszenen", "Kinderszenen", "Op. 15", "1838", "key", "e top programme", "Thirteen ‘scenes from childhood’, including ‘Träumerei’.", ["Martha Argerich", "Vladimir Horowitz"]],
   ["kreisleriana", "Kreisleriana", "Op. 16", "1838", "key", "e top", "Eight fantasies after E.T.A. Hoffmann's mad Kapellmeister Kreisler.", ["Martha Argerich", "Vladimir Horowitz"]],
-  ["fantasie", "Fantasie in C", "Op. 17", "1836", "key", "e top", "A love letter to Clara and a tribute to Beethoven, ending in a slow, glowing march to the stars.", ["Sviatoslav Richter", "Maurizio Pollini"]],
+  ["fantasie", "Fantasie in C", "Op. 17", "1836", "key", "e top", "A love letter to Clara and a tribute to Beethoven; after a triumphant march it ends, against custom, with a slow, hushed finale.", ["Sviatoslav Richter", "Maurizio Pollini"]],
   ["carnaval", "Carnaval", "Op. 9", "1835", "key", "programme", "Masked characters at a ball, built on the notes A-S-C-H.", ["Arturo Benedetti Michelangeli"]],
   ["davids", "Davidsbündlertänze", "Op. 6", "1837", "key", "dance", "Eighteen dances signed by his two alter egos, Florestan and Eusebius.", []],
   ["symphonic", "Symphonic Études", "Op. 13", "1837", "key", "variations virtuoso", "Variations on a theme by an amateur, symphonic in scope.", []],
@@ -182,7 +182,7 @@ ERA("romantic", [
   ["totentanz", "Totentanz", "S. 126", "1849/1859", "conc", "variations virtuoso", "A dance of death: variations on the Dies irae for piano and orchestra.", []],
   ["faust", "A Faust Symphony", "S. 108", "1857", "orch", "programme", "Portraits of Faust, Gretchen and Mephistopheles, who mocks Faust's themes.", ["Leonard Bernstein"]],
   ["preludes", "Les préludes", "S. 97", "1854", "orch", "programme", "The most popular of his symphonic poems.", []],
-  ["bach", "Fantasy and Fugue on B-A-C-H", "S. 529", "1855/1870", "key", "e fugue", "A chromatic storm on Bach's name, for organ and later for piano.", []],
+  ["bach", "Fantasy and Fugue on B-A-C-H", "S. 260 / S. 529", "1855/1870", "key", "e fugue", "A chromatic storm on Bach's name, for organ and later for piano.", []],
   ["adnos", "Fantasy and Fugue on “Ad nos, ad salutarem undam”", "S. 259", "1850", "key", "fugue opera", "A half-hour organ epic on a chorale from Meyerbeer's Le prophète.", []],
   ["weinen", "Variations on “Weinen, Klagen, Sorgen, Zagen”", "S. 180", "1862", "key", "variations lament", "Variations on Bach's chromatic lament bass, written after the death of his daughter.", []],
   ["nuages", "Nuages gris", "S. 199", "1881", "key", "", "A bleak late sketch that points straight to the 20th century.", []]

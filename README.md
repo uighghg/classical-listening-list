@@ -8,7 +8,7 @@ A personal listening list for classical music: one web page with a catalogue of 
 
 It is a single HTML file with three tabs.
 
-- **Catalogue.** 319 composers from plainchant to today, with 1,447 hand-picked works. Each work has a one-line note, a recording to start with, and links to YouTube, Spotify and the score. 486 of them are starred as the "top works" to hear first. For the 100 highest-ranked composers there is also a complete-works list (14,242 entries). 102 works have a longer History and Listening guide.
+- **Catalogue.** 319 composers from plainchant to today, with 1,447 hand-picked works. Each work has a one-line note, a recording to start with, and links to YouTube, Spotify and the score. 666 of them are starred as the "top works" to hear first. For the 100 highest-ranked composers there is also a complete-works list (14,242 entries). 105 works have a longer History and Listening guide.
 - **Ratings.** The owner marks a work as heard and scores it from 1 to 10. The tab shows how composers, eras, forms and categories score against the owner's average, suggests what to hear next, and keeps a listening log.
 - **Lineage.** A map of composers by region and time, with 282 researched links: who taught, studied, copied or championed whom, and which idea passed between them. The links are grouped into 49 "ideas" (for example the 24-key cycle from Fischer to Bach to Chopin to Shostakovich), each of which can be followed as a listening path.
 

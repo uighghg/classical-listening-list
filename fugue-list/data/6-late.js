@@ -1,15 +1,15 @@
 ERA("late", [
 ["faure", "Gabriel Fauré", "Fauré", 1845, 1924, "French", "Organist, teacher of Ravel and the most refined voice in French music between Gounod and Debussy.", [
   ["requiem", "Requiem", "Op. 48", "1888/1900", "chor", "e top sacred lament", "A gentle Requiem without a Dies irae, ending ‘In Paradisum’.", ["André Cluytens (1962)", "Philippe Herreweghe"]],
-  ["pavane", "Pavane", "Op. 50", "1887", "orch", "renaissancedance", "A slow, melancholy dance with a famous flute melody.", []],
-  ["elegie", "Élégie for cello", "Op. 24", "1880", "cham", "lament", "A grieving melody that rises to a passionate climax.", []],
+  ["pavane", "Pavane", "Op. 50", "1887", "orch", "e top renaissancedance", "A slow, melancholy dance with a famous flute melody.", []],
+  ["elegie", "Élégie for cello", "Op. 24", "1880", "cham", "e top lament", "A grieving melody that rises to a passionate climax.", []],
   ["reve", "Après un rêve", "Op. 7 No. 1", "c. 1877", "song", "", "A dream of love, transcribed for every instrument imaginable.", []],
   ["clairdelune", "Clair de lune (song)", "Op. 46 No. 2", "1887", "song", "", "Verlaine's moonlit masks, the piano carrying a minuet.", []],
   ["cantique", "Cantique de Jean Racine", "Op. 11", "1865", "chor", "sacred", "Written at 19, already in his mature, serene style.", []],
   ["pelleas", "Pelléas et Mélisande Suite (with Sicilienne)", "Op. 80", "1898", "orch", "", "Incidental music for Maeterlinck's play.", []],
-  ["quartet1", "Piano Quartet No. 1 in C minor", "Op. 15", "1879", "cham", "e", "Ardent outer movements around a feather-light scherzo.", ["Domus"]],
+  ["quartet1", "Piano Quartet No. 1 in C minor", "Op. 15", "1879", "cham", "e top", "Ardent outer movements around a feather-light scherzo.", ["Domus"]],
   ["vsonata1", "Violin Sonata No. 1 in A", "Op. 13", "1876", "cham", "", "Youthful, generous and lyrical.", []],
-  ["nocturnes", "Nocturnes", "", "1875–1921", "key", "", "Thirteen nocturnes, darkening and deepening with age.", []],
+  ["nocturnes", "Nocturnes", "", "1875–1921", "key", "e top", "Thirteen nocturnes, darkening and deepening with age.", []],
   ["dolly", "Dolly Suite", "Op. 56", "1894–97", "key", "", "Six pieces for piano duet written for a little girl.", []],
   ["bonne", "La bonne chanson", "Op. 61", "1894", "song", "", "Nine Verlaine songs of happiness in love.", []]
 ]],
@@ -47,17 +47,17 @@ ERA("late", [
 ["elgar", "Edward Elgar", "Elgar", 1857, 1934, "English", "A self-taught provincial who became the voice of Edwardian England.", [
   ["enigma", "Enigma Variations", "Op. 36", "1899", "orch", "e top variations programme", "Fourteen portraits of ‘my friends pictured within’; ‘Nimrod’ is the most famous.", []],
   ["cello", "Cello Concerto in E minor", "Op. 85", "1919", "conc", "e top", "An elegiac work written after the First World War.", ["Jacqueline du Pré · John Barbirolli (1965)"]],
-  ["vc", "Violin Concerto in B minor", "Op. 61", "1910", "conc", "", "Inscribed with a riddle about whose soul is enshrined in it.", ["Yehudi Menuhin · Edward Elgar (1932)", "Nigel Kennedy · Vernon Handley (1984)"]],
+  ["vc", "Violin Concerto in B minor", "Op. 61", "1910", "conc", "e top", "Inscribed with a riddle about whose soul is enshrined in it.", ["Yehudi Menuhin · Edward Elgar (1932)", "Nigel Kennedy · Vernon Handley (1984)"]],
   ["pomp", "Pomp and Circumstance March No. 1", "Op. 39", "1901", "orch", "", "Its trio became ‘Land of Hope and Glory’.", []],
   ["sym1", "Symphony No. 1 in A♭", "Op. 55", "1908", "orch", "", "Opens with a noble march theme that returns in glory at the end.", []],
-  ["intro", "Introduction and Allegro for strings", "Op. 47", "1905", "orch", "fugue", "String quartet against string orchestra, with what Elgar called ‘a devil of a fugue’.", ["John Barbirolli · Sinfonia of London (1962)"]],
+  ["intro", "Introduction and Allegro for strings", "Op. 47", "1905", "orch", "e top fugue", "String quartet against string orchestra, with what Elgar called ‘a devil of a fugue’.", ["John Barbirolli · Sinfonia of London (1962)"]],
   ["gerontius", "The Dream of Gerontius", "Op. 38", "1900", "chor", "e top sacred", "An oratorio following a soul through death to judgement.", ["John Barbirolli · Janet Baker (1964)", "Benjamin Britten · Peter Pears (1971)"]],
   ["seapictures", "Sea Pictures", "Op. 37", "1899", "song", "nature", "Five songs of the sea for contralto and orchestra.", ["Janet Baker · John Barbirolli"]],
   ["serenade", "Serenade for Strings in E minor", "Op. 20", "1892", "orch", "", "Early, gentle and already unmistakably Elgar.", []],
   ["salut", "Salut d'amour", "Op. 12", "1888", "cham", "", "An engagement present for his future wife.", []]
 ]],
 ["leoncavallo", "Ruggero Leoncavallo", "Leoncavallo", 1857, 1919, "Italian", "A one-hit master of verismo.", [
-  ["pagliacci", "Pagliacci", "", "1892", "opera", "e top opera", "A clown kills his wife on stage; ‘Vesti la giubba’ was the first record to sell a million copies.", ["Enrico Caruso (1907)"]]
+  ["pagliacci", "Pagliacci", "", "1892", "opera", "e top opera", "A clown kills his wife on stage; ‘Vesti la giubba’ was the first record to sell a million copies.", ["Maria Callas · Giuseppe Di Stefano · Tullio Serafin (1954)", "Enrico Caruso: ‘Vesti la giubba’ (1907)"]]
 ]],
 ["chaminade", "Cécile Chaminade", "Chaminade", 1857, 1944, "French", "A best-selling composer of salon music and the first woman composer awarded the Légion d'honneur.", [
   ["concertino", "Flute Concertino", "Op. 107", "1902", "conc", "e top", "A Paris Conservatoire test piece that every flautist plays.", ["James Galway"]]
@@ -72,7 +72,7 @@ ERA("late", [
   ["tosca", "Tosca", "", "1900", "opera", "e top opera", "A singer, a painter and a police chief in Rome, with ‘Vissi d'arte’ and ‘E lucevan le stelle’.", ["Victor de Sabata · Maria Callas (1953)"]],
   ["butterfly", "Madama Butterfly", "", "1904", "opera", "e top opera", "A geisha waits for an American officer; contains ‘Un bel dì’.", ["John Barbirolli · Renata Scotto (1966)", "Herbert von Karajan · Mirella Freni (1974)"]],
   ["turandot", "Turandot", "", "1926", "opera", "e top opera", "Left unfinished at his death; contains ‘Nessun dorma’.", ["Zubin Mehta · Luciano Pavarotti · Joan Sutherland (1972)"]],
-  ["schicchi", "Gianni Schicchi", "", "1918", "opera", "opera", "A one-act comedy containing ‘O mio babbino caro’.", []],
+  ["schicchi", "Gianni Schicchi", "", "1918", "opera", "e top opera", "A one-act comedy containing ‘O mio babbino caro’.", []],
   ["lescaut", "Manon Lescaut", "", "1893", "opera", "opera", "His first great success.", []],
   ["fanciulla", "La fanciulla del West", "", "1910", "opera", "opera", "A gold-rush western, premiered at the Met.", []],
   ["crisantemi", "Crisantemi", "", "1890", "cham", "lament", "An elegy for string quartet whose themes he reused in Manon Lescaut.", []]
@@ -99,12 +99,12 @@ ERA("late", [
 ]],
 ["wolf", "Hugo Wolf", "Wolf", 1860, 1903, "Austrian", "Wrote hundreds of songs in feverish bursts before illness silenced him.", [
   ["italienisches", "Italienisches Liederbuch", "", "1890–96", "song", "e top", "46 miniature love songs.", ["Elisabeth Schwarzkopf · Dietrich Fischer-Dieskau · Gerald Moore"]],
-  ["morike", "Mörike-Lieder", "", "1888", "song", "", "53 songs on Mörike, written in a few months.", []],
-  ["serenade", "Italian Serenade", "", "1887", "cham", "", "A sparkling single movement for string quartet.", []]
+  ["morike", "Mörike-Lieder", "", "1888", "song", "e top", "53 songs on Mörike, written in a few months.", []],
+  ["serenade", "Italian Serenade", "", "1887", "cham", "e top", "A sparkling single movement for string quartet.", []]
 ], "Hugo Wolf"],
 ["albeniz", "Isaac Albéniz", "Albéniz", 1860, 1909, "Spanish", "Child prodigy and the father of modern Spanish piano music.", [
   ["iberia", "Iberia", "", "1905–08", "key", "e top folk virtuoso", "Twelve impressions of Spain, fiendishly difficult and gloriously coloured.", ["Alicia de Larrocha"]],
-  ["asturias", "Asturias (Leyenda)", "Op. 47 No. 5", "1892", "key", "folk", "Piano music that sounds like guitar, and is now usually played on one.", ["Andrés Segovia (guitar)", "John Williams (guitar)"]]
+  ["asturias", "Asturias (Leyenda)", "Op. 232 No. 1", "1892", "key", "e top folk", "Piano music that sounds like guitar, and is now usually played on one. Published as the Prélude of Chants d'Espagne; the name Asturias and its place in the Suite española (Op. 47 No. 5) were a publisher's doing after his death.", ["Andrés Segovia (guitar)", "John Williams (guitar)"]]
 ]],
 ["macdowell", "Edward MacDowell", "MacDowell", 1860, 1908, "American", "The first American composer widely respected in Europe.", [
   ["woodland", "Woodland Sketches (To a Wild Rose)", "Op. 51", "1896", "key", "e top nature", "Ten piano miniatures of New England woods.", []]
@@ -114,8 +114,8 @@ ERA("late", [
 ]],
 ["delius", "Frederick Delius", "Delius", 1862, 1934, "English", "A Bradford-born composer of nature rhapsodies who lived in France.", [
   ["cuckoo", "On Hearing the First Cuckoo in Spring", "", "1912", "orch", "e top folk nature", "A small orchestral idyll on a Norwegian folk song.", ["Thomas Beecham"]],
-  ["brigg", "Brigg Fair", "", "1907", "orch", "variations folk", "Variations on an English folk song.", ["Thomas Beecham"]],
-  ["paradise", "The Walk to the Paradise Garden", "", "1907", "orch", "opera", "The interlude from A Village Romeo and Juliet.", []]
+  ["brigg", "Brigg Fair", "", "1907", "orch", "e top variations folk", "Variations on an English folk song.", ["Thomas Beecham"]],
+  ["paradise", "The Walk to the Paradise Garden", "", "1907", "orch", "e top opera", "The interlude from A Village Romeo and Juliet.", []]
 ]],
 ["mascagni", "Pietro Mascagni", "Mascagni", 1863, 1945, "Italian", "Launched verismo opera overnight.", [
   ["cavalleria", "Cavalleria rusticana", "", "1890", "opera", "e top opera screen", "Sicilian jealousy on Easter Sunday; the Intermezzo opens the film Raging Bull.", []]
@@ -149,9 +149,9 @@ ERA("late", [
 ["nielsen", "Carl Nielsen", "Nielsen", 1865, 1931, "Danish", "Denmark's great symphonist.", [
   ["sym4", "Symphony No. 4 (“The Inextinguishable”)", "Op. 29", "1916", "orch", "e top", "Written in wartime; two timpanists duel in the finale.", ["Herbert Blomstedt · San Francisco Symphony"]],
   ["sym5", "Symphony No. 5", "Op. 50", "1922", "orch", "e top fugue", "A snare drummer improvises to disrupt the orchestra; the second movement draws strength from fugues.", ["Leonard Bernstein · New York Philharmonic (1962)", "Herbert Blomstedt"]],
-  ["sym3", "Symphony No. 3 (“Sinfonia espansiva”)", "Op. 27", "1911", "orch", "", "Wordless voices in a pastoral slow movement.", []],
-  ["quintet", "Wind Quintet", "Op. 43", "1922", "cham", "", "Written for friends, each part a character portrait.", []],
-  ["clarinet", "Clarinet Concerto", "Op. 57", "1928", "conc", "", "A strange, combative concerto with a snare drum.", []]
+  ["sym3", "Symphony No. 3 (“Sinfonia espansiva”)", "Op. 27", "1911", "orch", "e top", "Wordless voices in a pastoral slow movement.", []],
+  ["quintet", "Wind Quintet", "Op. 43", "1922", "cham", "e top", "Written for friends, each part a character portrait.", []],
+  ["clarinet", "Clarinet Concerto", "Op. 57", "1928", "conc", "e top", "A strange, combative concerto with a snare drum.", []]
 ]],
 ["sibelius", "Jean Sibelius", "Sibelius", 1865, 1957, "Finnish", "Finland's national composer, whose symphonies grow from fragments into organic wholes.", [
   ["vc", "Violin Concerto in D minor", "Op. 47", "1905", "conc", "e top", "Icy, rhapsodic and fiery, his only concerto.", ["Jascha Heifetz · Walter Hendl (1959)", "Ginette Neveu", "David Oistrakh"]],
@@ -205,11 +205,11 @@ ERA("late", [
 ]],
 ["scriabin", "Alexander Scriabin", "Scriabin", 1872, 1915, "Russian", "A mystic who began as a Chopinist and ended at the edge of atonality.", [
   ["sonata5", "Piano Sonata No. 5", "Op. 53", "1907", "key", "e top", "One ecstatic movement, written in six days.", ["Sviatoslav Richter", "Vladimir Horowitz"]],
-  ["sonata9", "Piano Sonata No. 9 (“Black Mass”)", "Op. 68", "1913", "key", "", "Sinister and hypnotic.", ["Vladimir Horowitz"]],
+  ["sonata9", "Piano Sonata No. 9 (“Black Mass”)", "Op. 68", "1913", "key", "e top", "Sinister and hypnotic.", ["Vladimir Horowitz"]],
   ["etude812", "Étude in D♯ minor", "Op. 8 No. 12", "1894", "key", "e top virtuoso", "A passionate, leaping study and a Horowitz encore.", ["Vladimir Horowitz"]],
-  ["ecstasy", "Poem of Ecstasy", "Op. 54", "1908", "orch", "", "Twenty minutes of rising orchestral rapture.", []],
+  ["ecstasy", "Poem of Ecstasy", "Op. 54", "1908", "orch", "e top", "Twenty minutes of rising orchestral rapture.", []],
   ["prometheus", "Prometheus: The Poem of Fire", "Op. 60", "1910", "orch", "", "Includes a part for a colour organ.", []],
-  ["flamme", "Vers la flamme", "Op. 72", "1914", "key", "", "A late poem building from darkness to blinding light.", ["Vladimir Horowitz"]],
+  ["flamme", "Vers la flamme", "Op. 72", "1914", "key", "e top", "A late poem building from darkness to blinding light.", ["Vladimir Horowitz"]],
   ["pc", "Piano Concerto in F♯ minor", "Op. 20", "1896", "conc", "", "His only concerto, lyrical and Chopinesque.", ["Vladimir Ashkenazy · Lorin Maazel"]],
   ["preludes", "24 Preludes", "Op. 11", "1888–96", "key", "", "A Chopin-style cycle through all the keys.", []]
 ]],
@@ -218,12 +218,12 @@ ERA("late", [
 ]],
 ["reger", "Max Reger", "Reger", 1873, 1916, "German", "A fugue-obsessed late Romantic who saw himself as Bach's heir.", [
   ["op81", "Variations and Fugue on a Theme of J.S. Bach", "Op. 81", "1904", "key", "e top fugue variations", "Fourteen dense variations on a Bach cantata aria, ending in a monumental fugue.", ["Marc-André Hamelin"], "Bach Variations Op. 81"],
-  ["op134", "Variations and Fugue on a Theme of Telemann", "Op. 134", "1914", "key", "fugue variations", "Lighter and more classical than the Bach set, with a sparkling fugue.", ["Marc-André Hamelin"], "Telemann Variations Op. 134"],
+  ["op134", "Variations and Fugue on a Theme of Telemann", "Op. 134", "1914", "key", "e top fugue variations", "Lighter and more classical than the Bach set, with a sparkling fugue.", ["Marc-André Hamelin"], "Telemann Variations Op. 134"],
   ["op132", "Variations and Fugue on a Theme of Mozart", "Op. 132", "1914", "orch", "e top fugue variations", "Variations on the opening theme of Mozart's A major Sonata K. 331, ending in a radiant double fugue.", [], "Mozart Variations Op. 132"],
   ["op46", "Fantasia and Fugue on B-A-C-H", "Op. 46", "1900", "key", "e top fugue", "A torrent of chromatic organ counterpoint on Bach's name.", []],
   ["op40", "Chorale Fantasia “Wie schön leuchtet der Morgenstern”", "Op. 40 No. 1", "1899", "key", "fugue sacred", "A vast organ fantasia on the chorale, ending in a fugue.", []],
   ["op127", "Introduction, Passacaglia and Fugue in E minor", "Op. 127", "1913", "key", "fugue variations", "Written for the new organ of the Breslau Centennial Hall.", []],
-  ["op100", "Variations and Fugue on a Theme of Hiller", "Op. 100", "1907", "orch", "fugue variations", "Orchestral variations with a long, exuberant fugue.", []],
+  ["op100", "Variations and Fugue on a Theme of Hiller", "Op. 100", "1907", "orch", "e top fugue variations", "Orchestral variations with a long, exuberant fugue.", []],
   ["op131c", "Suites for solo cello", "Op. 131c", "1915", "inst", "baroquedance", "Three suites in homage to Bach.", []]
 ]],
 ["rachmaninoff", "Sergei Rachmaninoff", "Rachmaninoff", 1873, 1943, "Russian", "One of the greatest pianists of all time and the last great Russian Romantic.", [

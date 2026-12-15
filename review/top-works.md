@@ -30,7 +30,7 @@ Pushed every form to its limits and wrote his greatest works while profoundly de
 
 - **Symphony No. 3 in E♭ (“Eroica”)**, Op. 55 (1804, Orchestral) · guide: Once dedicated to Napoleon; the funeral march contains a fugato and the finale is variations with fugues. *Recording: Otto Klemperer · Philharmonia Orchestra.*
 - **Symphony No. 5 in C minor**, Op. 67 (1808, Orchestral) · guide: Four notes that became the most famous motif in music. *Recording: Carlos Kleiber · Vienna Philharmonic (1974).*
-- **Symphony No. 9 in D minor (“Choral”)**, Op. 125 (1824, Orchestral) · guide: The first symphony with voices; the finale sets Schiller's Ode to Joy and builds to a double fugue. *Recording: Wilhelm Furtwängler · Bayreuth (1951).*
+- **Symphony No. 9 in D minor (“Choral”)**, Op. 125 (1824, Orchestral) · guide: The symphony that brought voices into the genre for good; the finale sets Schiller's Ode to Joy and builds to a double fugue. *Recording: Wilhelm Furtwängler · Bayreuth (1951).*
 - **Piano Sonata No. 14 in C♯ minor (“Moonlight”)**, Op. 27 No. 2 (1801, Keyboard) · guide: A ‘sonata quasi una fantasia’ that begins with its slow movement and ends in a storm. *Recording: Wilhelm Kempff.*
 - **String Quartet No. 14 in C♯ minor**, Op. 131 (1826, Chamber) · guide: Seven linked movements opening with a slow fugue; Beethoven's own favourite. *Recording: Busch Quartet.*
 
@@ -62,6 +62,7 @@ Reinvented opera as music drama and pushed tonal harmony to its breaking point.
 - **Der Ring des Nibelungen** (1876, Stage) · guide: Four operas, about 15 hours, built from a web of leitmotifs. *Recording: Georg Solti · Vienna Philharmonic (1958–65).*
 - **Die Meistersinger von Nürnberg** (1868, Stage) · guide: A comedy about a song contest; the prelude combines three themes at once and Act 2 ends in a riot fugue. *Recording: Herbert von Karajan · Staatskapelle Dresden (1970).*
 - **Parsifal** (1882, Stage) · guide: His last work, a slow, luminous ‘festival play’ of the Grail. *Recording: Hans Knappertsbusch (Bayreuth, 1962).*
+- **Siegfried Idyll** (1870, Orchestral) · guide: A birthday serenade for Cosima, first played on the staircase of their home.
 
 ## Giuseppe Verdi (1813–1901) · no. 7
 
@@ -80,7 +81,7 @@ Opera and oratorio master of London; Beethoven called him the greatest composer 
 - **Messiah**, HWV 56 (1741, Choral) · guide: Composed in about three weeks; its choruses include the ‘Hallelujah’ and a closing ‘Amen’ fugue. *Recording: Academy of Ancient Music · Christopher Hogwood (1980).*
 - **Water Music**, HWV 348–350 (1717, Orchestral) · guide: Three suites first played on a barge for George I on the Thames. *Recording: The English Concert · Trevor Pinnock.*
 - **Music for the Royal Fireworks**, HWV 351 (1749, Orchestral) · guide: Written for a London celebration of peace; the fireworks pavilion caught fire. *Recording: Le Concert Spirituel · Hervé Niquet (2002).*
-- **Zadok the Priest**, HWV 258 (1727, Choral) · guide: A coronation anthem sung at every British coronation since 1727, famous for its slowly building introduction.
+- **Zadok the Priest**, HWV 258 (1727, Choral) · guide: A coronation anthem sung at every British coronation since 1727, famous for its slowly building introduction. *Recording: The Sixteen · Harry Christophers (2009).*
 - **Giulio Cesare in Egitto**, HWV 17 (1724, Stage) · guide: His most popular opera; Cleopatra's arias are among the finest he wrote. *Recording: René Jacobs (1991).*
 
 ## Joseph Haydn (1732–1809) · no. 9
@@ -88,7 +89,7 @@ Opera and oratorio master of London; Beethoven called him the greatest composer 
 ‘Father of the symphony and the string quartet’, for decades in the service of the Esterházy princes.
 
 - **Symphony No. 104 in D (“London”)**, Hob. I:104 (1795, Orchestral) · guide: His last symphony, written for Salomon's London concerts. *Recording: Colin Davis · Concertgebouw Orchestra.*
-- **Symphony No. 94 in G (“Surprise”)**, Hob. I:94 (1791, Orchestral) · guide: The ‘surprise’ is a fortissimo chord in the quiet slow movement.
+- **Symphony No. 94 in G (“Surprise”)**, Hob. I:94 (1791, Orchestral) · guide: The ‘surprise’ is a fortissimo chord in the quiet slow movement. *Recording: Antal Doráti · Philharmonia Hungarica.*
 - **The Creation (Die Schöpfung)**, Hob. XXI:2 (1798, Choral) · guide: Opens with a ‘Representation of Chaos’ that bursts into C major at ‘Let there be light’; several choruses end in fugues. *Recording: Herbert von Karajan · Berlin Philharmonic (1966–69).*
 - **String Quartet in C (“Emperor”)**, Op. 76 No. 3 (1797, Chamber) · guide: The slow movement is variations on his own hymn, now the German national anthem. *Recording: Takács Quartet.*
 - **Trumpet Concerto in E♭**, Hob. VIIe:1 (1796, Concerto) · guide: Written for the new keyed trumpet, which could play melodies in its low register. *Recording: Wynton Marsalis (1983).*
@@ -111,7 +112,7 @@ Russia's great melodist, master of symphony, ballet and opera.
 - **Piano Concerto No. 1 in B♭ minor**, Op. 23 (1875, Concerto) · guide: Its famous opening chords never return. *Recording: Martha Argerich · Kirill Kondrashin (1980).*
 - **Violin Concerto in D**, Op. 35 (1878, Concerto) · guide: Called unplayable at first; now one of the most played. *Recording: Jascha Heifetz · Fritz Reiner (1957).*
 - **Swan Lake**, Op. 20 (1877, Orchestral) · guide: The ballet of the swan queen and her rival, the black swan. *Recording: André Previn · London Symphony.*
-- **The Nutcracker**, Op. 71 (1892, Orchestral) · guide: A Christmas ballet with the celesta's Sugar Plum Fairy.
+- **The Nutcracker**, Op. 71 (1892, Orchestral) · guide: A Christmas ballet with the celesta's Sugar Plum Fairy. *Recording: Valery Gergiev · Kirov Orchestra (1998).*
 
 ## Franz Liszt (1811–1886) · no. 12
 
@@ -130,7 +131,7 @@ Composer and critic, champion of Chopin and Brahms; his piano music teems with l
 - **Piano Concerto in A minor**, Op. 54 (1845, Concerto) · guide: Written for Clara: intimate, lyrical and closely woven. *Recording: Dinu Lipatti · Herbert von Karajan (1948).*
 - **Kinderszenen**, Op. 15 (1838, Keyboard) · guide: Thirteen ‘scenes from childhood’, including ‘Träumerei’. *Recording: Martha Argerich.*
 - **Kreisleriana**, Op. 16 (1838, Keyboard) · guide: Eight fantasies after E.T.A. Hoffmann's mad Kapellmeister Kreisler. *Recording: Martha Argerich.*
-- **Fantasie in C**, Op. 17 (1836, Keyboard) · guide: A love letter to Clara and a tribute to Beethoven, ending in a slow, glowing march to the stars. *Recording: Sviatoslav Richter.*
+- **Fantasie in C**, Op. 17 (1836, Keyboard) · guide: A love letter to Clara and a tribute to Beethoven; after a triumphant march it ends, against custom, with a slow, hushed finale. *Recording: Sviatoslav Richter.*
 - **Dichterliebe**, Op. 48 (1840, Song) · guide: Sixteen Heine songs of love and disillusion; the piano has the last word. *Recording: Fritz Wunderlich · Hubert Giesen.*
 
 ## Claude Debussy (1862–1918) · no. 14
@@ -151,15 +152,17 @@ Heir to Verdi and master of theatrical timing and melody.
 - **Tosca** (1900, Stage) · guide: A singer, a painter and a police chief in Rome, with ‘Vissi d'arte’ and ‘E lucevan le stelle’. *Recording: Victor de Sabata · Maria Callas (1953).*
 - **Madama Butterfly** (1904, Stage) · guide: A geisha waits for an American officer; contains ‘Un bel dì’. *Recording: John Barbirolli · Renata Scotto (1966).*
 - **Turandot** (1926, Stage) · guide: Left unfinished at his death; contains ‘Nessun dorma’. *Recording: Zubin Mehta · Luciano Pavarotti · Joan Sutherland (1972).*
+- **Gianni Schicchi** (1918, Stage) · guide: A one-act comedy containing ‘O mio babbino caro’.
 
 ## Igor Stravinsky (1882–1971) · no. 16
 
 Changed music three times: Russian primitivism, neoclassicism and late serialism.
 
 - **The Rite of Spring** (1913, Orchestral) · guide: A pagan sacrifice whose 1913 premiere caused a riot; the century's most influential score. *Recording: Pierre Boulez · Cleveland Orchestra (1969).*
-- **Petrushka** (1911, Orchestral) · guide: A puppet comes to life at a Shrovetide fair.
+- **Petrushka** (1911, Orchestral) · guide: A puppet comes to life at a Shrovetide fair. *Recording: Pierre Boulez · Cleveland Orchestra (1991).*
 - **The Firebird** (1910, Orchestral) · guide: The ballet that made him famous overnight. *Recording: Antal Doráti · London Symphony (1959).*
 - **Symphony of Psalms** (1930, Choral) · guide: Psalm settings for choir and an orchestra without violins or violas; the second movement is a double fugue. *Recording: Igor Stravinsky.*
+- **Pulcinella** (1920, Orchestral) · guide: 18th-century Neapolitan music with a modern twist; neoclassicism begins.
 
 ## Felix Mendelssohn (1809–1847) · no. 17
 
@@ -167,9 +170,9 @@ Prodigy, conductor, and the man who revived Bach's St Matthew Passion in 1829.
 
 - **Violin Concerto in E minor**, Op. 64 (1844, Concerto) · guide: The violin enters at once, and the three movements run without a break. *Recording: Jascha Heifetz · Charles Munch (1959).*
 - **A Midsummer Night's Dream**, Op. 21 & 61 (1826/1842, Orchestral) · guide: The overture was written at 17; the Wedding March came 16 years later. *Recording: Otto Klemperer · Philharmonia Orchestra.*
-- **The Hebrides (Fingal's Cave)**, Op. 26 (1830, Orchestral) · guide: A seascape overture sketched after a trip to the island of Staffa.
+- **The Hebrides (Fingal's Cave)**, Op. 26 (1830, Orchestral) · guide: A seascape overture sketched after a trip to the island of Staffa. *Recording: Claudio Abbado · London Symphony Orchestra.*
 - **Octet in E♭**, Op. 20 (1825, Chamber) · guide: Written at 16; the finale opens with a fugue that climbs through all eight instruments. *Recording: Academy of St Martin in the Fields Chamber Ensemble.*
-- **Elijah**, Op. 70 (1846, Choral) · guide: A dramatic oratorio written for the Birmingham Festival.
+- **Elijah**, Op. 70 (1846, Choral) · guide: A dramatic oratorio written for the Birmingham Festival. *Recording: Wolfgang Sawallisch · Gewandhausorchester Leipzig (1968).*
 
 ## Richard Strauss (1864–1949) · no. 18
 
@@ -195,9 +198,9 @@ Conductor and composer of symphonies that ‘must be like the world: they must e
 
 A meticulous craftsman Stravinsky called ‘the most perfect of Swiss watchmakers’.
 
-- **Boléro** (1928, Orchestral) · guide: One melody repeated over a snare drum for fifteen minutes, in an endless crescendo.
+- **Boléro** (1928, Orchestral) · guide: Two melodies taking turns over an unchanging snare-drum rhythm for fifteen minutes, in one endless crescendo. *Recording: Charles Dutoit · Montreal Symphony Orchestra (1981).*
 - **Daphnis et Chloé** (1912, Orchestral) · guide: A ballet for the Ballets Russes, with the most famous sunrise in music. *Recording: Pierre Monteux · London Symphony.*
-- **Le tombeau de Couperin** (1917, Keyboard) · guide: Six Baroque-style movements, each dedicated to friends killed in the war; the second is a fugue.
+- **Le tombeau de Couperin** (1917, Keyboard) · guide: Six Baroque-style movements, each dedicated to friends killed in the war; the second is a fugue. *Recording: Vlado Perlemuter.*
 - **Gaspard de la nuit** (1908, Keyboard) · guide: A water nymph, a hanged man and a malicious goblin; ‘Scarbo’ is among the hardest piano pieces. *Recording: Martha Argerich (1974).*
 - **Piano Concerto in G** (1931, Concerto) · guide: Jazz-tinged outer movements around a long, Mozartian slow melody. *Recording: Martha Argerich · Claudio Abbado (1967).*
 
@@ -206,9 +209,9 @@ A meticulous craftsman Stravinsky called ‘the most perfect of Swiss watchmaker
 Brahms's protégé, who brought Bohemian song into the concert hall and spent three years in America.
 
 - **Symphony No. 9 in E minor (“From the New World”)**, Op. 95 (1893, Orchestral) · guide: Written in New York; the Largo's cor anglais theme became a spiritual. *Recording: István Kertész · Vienna Philharmonic (1961).*
-- **Symphony No. 8 in G**, Op. 88 (1889, Orchestral) · guide: Pastoral, birdsong-filled and full of Bohemian dance.
+- **Symphony No. 8 in G**, Op. 88 (1889, Orchestral) · guide: Pastoral, birdsong-filled and full of Bohemian dance. *Recording: Rafael Kubelík · Berlin Philharmonic (1966).*
 - **Cello Concerto in B minor**, Op. 104 (1895, Concerto) · guide: Brahms said that had he known a cello concerto could be written like this, he would have written one long ago. *Recording: Mstislav Rostropovich · Herbert von Karajan (1968).*
-- **String Quartet No. 12 in F (“American”)**, Op. 96 (1893, Chamber) · guide: Written in a summer in Spillville, Iowa.
+- **String Quartet No. 12 in F (“American”)**, Op. 96 (1893, Chamber) · guide: Written in a summer in Spillville, Iowa. *Recording: Pavel Haas Quartet (2010).*
 - **Rusalka**, Op. 114 (1901, Stage) · guide: A water nymph longs to be human; contains the ‘Song to the Moon’. *Recording: Renée Fleming · Charles Mackerras.*
 
 ## Antonio Vivaldi (1678–1741) · no. 22
@@ -216,15 +219,20 @@ Brahms's protégé, who brought Bohemian song into the concert hall and spent th
 The ‘Red Priest’ of Venice, who fixed the three-movement concerto form.
 
 - **The Four Seasons**, Op. 8 (1725, Concerto): Four violin concertos with sonnets describing birdsong, a summer storm, a drunken harvest and ice. *Recording: Il Giardino Armonico (1994).*
-- **L'estro armonico**, Op. 3 (1711, Concerto): Twelve concertos that took Europe by storm; Bach transcribed six of them.
-- **Gloria**, RV 589 (c. 1715, Choral): Joyful choral writing with trumpet and oboe, the best known of his sacred works.
+- **L'estro armonico**, Op. 3 (1711, Concerto): Twelve concertos that took Europe by storm; Bach transcribed six of them. *Recording: Europa Galante · Fabio Biondi (1998).*
+- **Gloria**, RV 589 (c. 1715, Choral): Joyful choral writing with trumpet and oboe, the best known of his sacred works. *Recording: The English Concert · Trevor Pinnock.*
+- **Stabat Mater**, RV 621 (1712, Choral): A dark, compact setting for alto and strings. *Recording: Andreas Scholl.*
+- **La Folia (Trio Sonata in D minor)**, Op. 1 No. 12, RV 63 (1705, Chamber): Twenty variations on the Folia theme for two violins and continuo. *Recording: Il Giardino Armonico.*
 
 ## Gioachino Rossini (1792–1868) · no. 23
 
 The king of comic opera, who retired from the stage at 37.
 
 - **Il barbiere di Siviglia** (1816, Stage): Comic opera at its most effervescent, with Figaro's ‘Largo al factotum’. *Recording: Claudio Abbado (1971).*
+- **La Cenerentola** (1817, Stage): Cinderella without magic, ending in a dazzling rondo. *Recording: Cecilia Bartoli · Riccardo Chailly.*
 - **Guillaume Tell: Overture** (1829, Orchestral): A cello dawn, a storm, a pastorale and the gallop that became the Lone Ranger theme.
+- **L'italiana in Algeri** (1813, Stage): A clever Italian woman outwits a bey.
+- **Stabat Mater** (1841, Choral): Operatic in style, ending in a vigorous ‘Amen’ fugue.
 
 ## Sergei Rachmaninoff (1873–1943) · no. 24
 
@@ -243,6 +251,7 @@ Fused Eastern European folk music with modernism and strict structural logic.
 - **Concerto for Orchestra**, Sz. 116 (1943, Orchestral): Written in American exile for Koussevitzky; every section gets its moment and the finale bursts into fugue. *Recording: Fritz Reiner · Chicago Symphony (1955).*
 - **Music for Strings, Percussion and Celesta**, Sz. 106 (1936, Orchestral): Opens with a fugue that fans out from A and returns; used in Kubrick's The Shining. *Recording: Fritz Reiner · Chicago Symphony.*
 - **String Quartets Nos. 1–6** (1909–39, Chamber): The most important quartet cycle since Beethoven's. *Recording: Emerson String Quartet (1988).*
+- **Piano Concerto No. 3**, Sz. 119 (1945, Concerto): A gentle farewell for his wife, finished on his deathbed except for 17 bars. *Recording: Géza Anda · Ferenc Fricsay.*
 - **Bluebeard's Castle**, Sz. 48 (1911, Stage): Judith opens seven doors in Bluebeard's castle: a one-act psychological drama. *Recording: István Kertész · Christa Ludwig · Walter Berry.*
 
 ## Benjamin Britten (1913–1976) · no. 26
@@ -251,7 +260,9 @@ The greatest English opera composer since Purcell.
 
 - **War Requiem**, Op. 66 (1962, Choral): The Latin Mass for the dead interleaved with Wilfred Owen's war poems, for the new Coventry Cathedral. *Recording: Benjamin Britten (1963).*
 - **Peter Grimes**, Op. 33 (1945, Stage): A fisherman hounded by his village; the opera that launched modern British opera. *Recording: Benjamin Britten · Peter Pears (1958).*
+- **Four Sea Interludes**, Op. 33a (1945, Orchestral): Dawn, Sunday morning, moonlight and storm from Peter Grimes.
 - **The Young Person's Guide to the Orchestra**, Op. 34 (1946, Orchestral): Variations on a Purcell theme introducing each instrument, ending in a fugue on the same tune. *Recording: Benjamin Britten · London Symphony.*
+- **Serenade for Tenor, Horn and Strings**, Op. 31 (1943, Song): Night poems framed by a horn playing natural harmonics. *Recording: Peter Pears · Dennis Brain.*
 
 ## Dmitri Shostakovich (1906–1975) · no. 27
 
@@ -278,7 +289,10 @@ A brilliant, sardonic pianist-composer who returned to the Soviet Union in 1936.
 A Romantic visionary who wrote the book on modern orchestration.
 
 - **Symphonie fantastique**, Op. 14 (1830, Orchestral): An artist's opium dream: a ball, a march to the scaffold and a witches' sabbath with the Dies irae. *Recording: Charles Munch · Boston Symphony.*
+- **Harold en Italie**, Op. 16 (1834, Concerto): A symphony with solo viola, written for Paganini.
+- **Les nuits d'été**, Op. 7 (1841, Song): Six songs on poems by Gautier, later orchestrated. *Recording: Régine Crespin · Ernest Ansermet (1963).*
 - **Les Troyens** (1858, Stage): A five-act epic on Virgil's Aeneid, not staged complete until long after his death. *Recording: Colin Davis (1969).*
+- **Grande messe des morts (Requiem)**, Op. 5 (1837, Choral): Four brass bands at the corners of the hall for the Tuba mirum. *Recording: Colin Davis.*
 
 ## George Gershwin (1898–1937) · no. 30
 
@@ -286,7 +300,9 @@ Bridged Tin Pan Alley, jazz and the concert hall.
 
 - **Rhapsody in Blue** (1924, Concerto): Opens with a famous clarinet glissando; jazz enters the concert hall. *Recording: Leonard Bernstein · Columbia Symphony (1959).*
 - **An American in Paris** (1928, Orchestral): A homesick stroll through Paris, with real taxi horns. *Recording: Leonard Bernstein · New York Philharmonic.*
+- **Piano Concerto in F** (1925, Concerto): A full three-movement concerto in jazz idiom. *Recording: André Previn.*
 - **Porgy and Bess** (1935, Stage): An American folk opera with ‘Summertime’. *Recording: Simon Rattle · Glyndebourne (1988).*
+- **Three Preludes** (1926, Keyboard): Short, jazzy piano pieces.
 
 ## Aaron Copland (1900–1990) · no. 31
 
@@ -294,12 +310,19 @@ Created the sound of the American open landscape.
 
 - **Appalachian Spring** (1944, Orchestral): A ballet for Martha Graham with variations on the Shaker tune ‘Simple Gifts’. *Recording: Leonard Bernstein · New York Philharmonic.*
 - **Fanfare for the Common Man** (1942, Orchestral): Brass and percussion for wartime.
+- **Rodeo** (1942, Orchestral): A cowgirl ballet with the famous Hoe-Down.
+- **Billy the Kid** (1938, Orchestral): The outlaw's life in a ballet.
+- **Clarinet Concerto** (1948, Concerto): Written for Benny Goodman, from lyrical to jazzy. *Recording: Benny Goodman · Aaron Copland.*
 
 ## Gabriel Fauré (1845–1924) · no. 32
 
 Organist, teacher of Ravel and the most refined voice in French music between Gounod and Debussy.
 
 - **Requiem**, Op. 48 (1888/1900, Choral): A gentle Requiem without a Dies irae, ending ‘In Paradisum’. *Recording: André Cluytens (1962).*
+- **Pavane**, Op. 50 (1887, Orchestral): A slow, melancholy dance with a famous flute melody.
+- **Élégie for cello**, Op. 24 (1880, Chamber): A grieving melody that rises to a passionate climax.
+- **Piano Quartet No. 1 in C minor**, Op. 15 (1879, Chamber): Ardent outer movements around a feather-light scherzo. *Recording: Domus.*
+- **Nocturnes** (1875–1921, Keyboard): Thirteen nocturnes, darkening and deepening with age.
 
 ## Edvard Grieg (1843–1907) · no. 33
 
@@ -307,20 +330,29 @@ Norway's national voice, a miniaturist of genius.
 
 - **Piano Concerto in A minor**, Op. 16 (1868, Concerto): Opens with a timpani roll and a cascade of piano octaves. *Recording: Dinu Lipatti (1947).*
 - **Peer Gynt Suites**, Opp. 46 & 55 (1888/1891, Orchestral): ‘Morning Mood’, ‘In the Hall of the Mountain King’ and ‘Solveig's Song’. *Recording: Thomas Beecham.*
+- **Holberg Suite**, Op. 40 (1884, Orchestral): A Baroque-style suite for strings.
 - **Lyric Pieces** (1867–1901, Keyboard): Sixty-six piano miniatures in ten books. *Recording: Emil Gilels (1974).*
+- **Violin Sonata No. 3 in C minor**, Op. 45 (1887, Chamber): Dramatic and passionate.
 
 ## Arnold Schoenberg (1874–1951) · no. 34
 
 Broke with tonality and invented the twelve-tone method.
 
-- **Verklärte Nacht**, Op. 4 (1899, Chamber): A string sextet of late-Romantic passion: two lovers walking through a moonlit wood. *Recording: Herbert von Karajan · Berlin Philharmonic.*
+- **Verklärte Nacht**, Op. 4 (1899, Chamber): A string sextet of late-Romantic passion: two lovers walking through a moonlit wood. He later arranged it for string orchestra. *Recording: Hollywood String Quartet (1950).*
 - **Pierrot lunaire**, Op. 21 (1912, Song): 21 melodramas in ‘speech-song’; ‘Der Mondfleck’ is a double canon that runs backwards from its midpoint over a piano fugue. *Recording: Pierre Boulez.*
+- **Gurre-Lieder** (1911, Choral): A colossal late-Romantic cantata for huge forces.
+- **Five Pieces for Orchestra**, Op. 16 (1909, Orchestral): Includes ‘Farben’, a slowly shifting chord of changing colours.
+- **Chamber Symphony No. 1**, Op. 9 (1906, Orchestral): Fifteen solo instruments in one compressed movement.
 
 ## Georg Philipp Telemann (1681–1767) · no. 35
 
 The most prolific major composer in history and, in his day, more famous than Bach.
 
 - **Tafelmusik (Musique de table)**, TWV 55 (1733, Chamber): Three ‘productions’ of dinner music: suites, concertos, quartets and trios. *Recording: Musica Antiqua Köln · Reinhard Goebel.*
+- **Viola Concerto in G**, TWV 51:G9 (c. 1720, Concerto): Possibly the first concerto ever written for viola.
+- **Twelve Fantasias for solo flute**, TWV 40:2–13 (1733, Solo instrument): Solo flute music that implies harmony, and even fugue, in a single line.
+- **Paris Quartets** (1730/1738, Chamber): Quartets for flute, violin, viola da gamba and continuo that were a hit in Paris.
+- **Wassermusik (Hamburger Ebb' und Flut)**, TWV 55:C3 (1723, Orchestral): A water suite for the Hamburg admiralty, with movements for Neptune, the tides and the winds.
 
 ## Jean Sibelius (1865–1957) · no. 36
 
@@ -337,12 +369,19 @@ Finland's national composer, whose symphonies grow from fragments into organic w
 Died at 36, three months after Carmen's lukewarm premiere.
 
 - **Carmen** (1875, Stage): The most popular opera in the world: the Habanera, the Toreador Song and a murder. *Recording: Thomas Beecham · Victoria de los Ángeles (1959).*
+- **Les pêcheurs de perles** (1863, Stage): Contains the duet ‘Au fond du temple saint’. *Recording: Jussi Björling · Robert Merrill (1951).*
+- **L'Arlésienne Suites** (1872, Orchestral): Incidental music for a Provençal tragedy, including the Farandole.
+- **Symphony in C** (1855, Orchestral): Written at 17 and lost until 1933.
+- **Jeux d'enfants**, Op. 22 (1871, Keyboard): Twelve children's games for piano duet.
 
 ## Gaetano Donizetti (1797–1848) · no. 38
 
 Wrote some 70 operas in quick succession, comic and tragic.
 
 - **Lucia di Lammermoor** (1835, Stage): Contains the famous Mad Scene, originally with glass harmonica. *Recording: Maria Callas · Herbert von Karajan (Berlin, 1955).*
+- **L'elisir d'amore** (1832, Stage): A comic opera with the tenor aria ‘Una furtiva lagrima’. *Recording: Luciano Pavarotti · Joan Sutherland.*
+- **Don Pasquale** (1843, Stage): The last great opera buffa.
+- **La fille du régiment** (1840, Stage): ‘Ah! mes amis’ gives the tenor nine high Cs. *Recording: Luciano Pavarotti · Joan Sutherland (1967).*
 
 ## Ralph Vaughan Williams (1872–1958) · no. 39
 
@@ -351,6 +390,8 @@ Collector of folk song and the central figure of 20th-century English music.
 - **Fantasia on a Theme by Thomas Tallis** (1910, Orchestral): Two string orchestras and a quartet echo like a cathedral. *Recording: John Barbirolli · Sinfonia of London (1962).*
 - **The Lark Ascending** (1920, Concerto): A violin soars like a skylark over the English countryside. *Recording: Hugh Bean · Adrian Boult.*
 - **Symphony No. 5 in D** (1943, Orchestral): Serene and consoling, written in the middle of the war. *Recording: Adrian Boult.*
+- **A London Symphony** (1913, Orchestral): Big Ben chimes, street cries and the Thames.
+- **Five Variants of Dives and Lazarus** (1939, Orchestral): Variants on an English folk tune for strings and harp.
 
 ## Henry Purcell (1659–1695) · no. 40
 
@@ -358,6 +399,9 @@ The ‘Orpheus Britannicus’, the greatest English composer before Elgar.
 
 - **Dido and Aeneas**, Z. 626 (c. 1689, Stage): A compact tragic opera; Dido's lament ‘When I am laid in earth’ unfolds over a chromatic ground bass. *Recording: Janet Baker · Anthony Lewis (1961).*
 - **Music for the Funeral of Queen Mary**, Z. 860 (1695, Choral): A slow march for slide trumpets and anthems, heard again in A Clockwork Orange.
+- **King Arthur**, Z. 628 (1691, Stage): A semi-opera containing the shivering ‘Cold Song’.
+- **The Fairy Queen**, Z. 629 (1692, Stage): Masques for an adaptation of A Midsummer Night's Dream.
+- **Fantazias for viols**, Z. 732–747 (1680, Chamber): Dense contrapuntal consorts written at 21, a late flowering of an old English form. *Recording: Fretwork.*
 
 ## Camille Saint-Saëns (1835–1921) · no. 41
 
@@ -365,20 +409,27 @@ Prodigy, polymath and the fluent master of every form.
 
 - **Symphony No. 3 in C minor (“Organ”)**, Op. 78 (1886, Orchestral): The organ enters quietly in the slow movement and blazes out in the finale. *Recording: Charles Munch · Boston Symphony (1959).*
 - **The Carnival of the Animals** (1886, Chamber): A zoological fantasy he banned from publication in his lifetime, except for ‘The Swan’.
+- **Danse macabre**, Op. 40 (1874, Orchestral): Death tunes his fiddle at midnight; xylophone skeletons dance.
 - **Piano Concerto No. 2 in G minor**, Op. 22 (1868, Concerto): It was said to begin like Bach and end like Offenbach. *Recording: Arthur Rubinstein.*
+- **Samson et Dalila** (1877, Stage): Contains ‘Mon cœur s'ouvre à ta voix’ and the Bacchanale.
 
 ## Carl Maria von Weber (1786–1826) · no. 42
 
 Founder of German Romantic opera.
 
 - **Der Freischütz** (1821, Stage): Magic bullets, a midnight Wolf's Glen scene and the dawn of German Romantic opera. *Recording: Carlos Kleiber · Staatskapelle Dresden (1973).*
+- **Clarinet Concerto No. 1 in F minor**, Op. 73 (1811, Concerto): Written for the clarinettist Heinrich Baermann. *Recording: Sabine Meyer.*
+- **Invitation to the Dance**, Op. 65 (1819, Keyboard): A concert waltz with a spoken-word frame, later orchestrated by Berlioz.
 
 ## Charles Ives (1874–1954) · no. 43
 
 An insurance executive who composed in private the most radical American music of his time.
 
 - **The Unanswered Question** (1908, Orchestral): A trumpet asks ‘the perennial question of existence’; the flutes cannot answer. *Recording: Leonard Bernstein.*
+- **Three Places in New England** (1914, Orchestral): Including two marching bands colliding in ‘Putnam's Camp’.
 - **Piano Sonata No. 2 (“Concord, Mass., 1840–60”)** (1915, Keyboard): Portraits of Emerson, Hawthorne, the Alcotts and Thoreau, with an optional flute. *Recording: Marc-André Hamelin.*
+- **Symphony No. 4** (1916, Orchestral): Hymns, ragtime and chaos; the third movement is a serene fugue.
+- **Central Park in the Dark** (1906, Orchestral): Night sounds of the city collage.
 
 ## Paul Hindemith (1895–1963) · no. 44
 
@@ -386,6 +437,9 @@ Violist, teacher and craftsman of a modern contrapuntal style.
 
 - **Ludus Tonalis** (1942, Keyboard): Twelve fugues linked by interludes; the postlude is the prelude upside down and backwards.
 - **Mathis der Maler Symphony** (1934, Orchestral): Three panels from the Isenheim Altarpiece, drawn from the opera the Nazis banned. *Recording: Paul Hindemith · Berlin Philharmonic.*
+- **Symphonic Metamorphosis of Themes by Weber** (1943, Orchestral): Weber's piano duets turned into a brilliant orchestral showpiece.
+- **Der Schwanendreher** (1935, Concerto): A viola concerto on old German folk songs.
+- **Kleine Kammermusik**, Op. 24 No. 2 (1922, Chamber): A crisp, witty wind quintet.
 
 ## Edward Elgar (1857–1934) · no. 45
 
@@ -393,6 +447,8 @@ A self-taught provincial who became the voice of Edwardian England.
 
 - **Enigma Variations**, Op. 36 (1899, Orchestral): Fourteen portraits of ‘my friends pictured within’; ‘Nimrod’ is the most famous.
 - **Cello Concerto in E minor**, Op. 85 (1919, Concerto): An elegiac work written after the First World War. *Recording: Jacqueline du Pré · John Barbirolli (1965).*
+- **Violin Concerto in B minor**, Op. 61 (1910, Concerto): Inscribed with a riddle about whose soul is enshrined in it. *Recording: Yehudi Menuhin · Edward Elgar (1932).*
+- **Introduction and Allegro for strings**, Op. 47 (1905, Orchestral): String quartet against string orchestra, with what Elgar called ‘a devil of a fugue’. *Recording: John Barbirolli · Sinfonia of London (1962).*
 - **The Dream of Gerontius**, Op. 38 (1900, Choral): An oratorio following a soul through death to judgement. *Recording: John Barbirolli · Janet Baker (1964).*
 
 ## Nikolai Rimsky-Korsakov (1844–1908) · no. 46
@@ -400,12 +456,17 @@ A self-taught provincial who became the voice of Edwardian England.
 Naval officer turned master orchestrator and teacher of Stravinsky.
 
 - **Scheherazade**, Op. 35 (1888, Orchestral): A solo violin plays the storyteller of the Arabian Nights. *Recording: Fritz Reiner · Chicago Symphony (1960).*
+- **Capriccio espagnol**, Op. 34 (1887, Orchestral): A dazzling showcase of Spanish colour.
+- **Russian Easter Festival Overture**, Op. 36 (1888, Orchestral): Orthodox chant and pagan celebration.
+- **Flight of the Bumblebee** (1900, Orchestral): An interlude from The Tale of Tsar Saltan.
+- **The Golden Cockerel** (1907, Stage): A satirical fairy-tale opera banned by the censors.
 
 ## Anton Bruckner (1824–1896) · no. 47
 
 An organist from Upper Austria whose symphonies are cathedrals of sound.
 
 - **Symphony No. 4 in E♭ (“Romantic”)**, WAB 104 (1874/1880, Orchestral): Horn calls through forest murmur, his most approachable symphony. *Recording: Karl Böhm · Vienna Philharmonic (1973).*
+- **Symphony No. 5 in B♭**, WAB 105 (1876, Orchestral): Its finale fuses a double fugue with a brass chorale, his contrapuntal masterpiece. *Recording: Eugen Jochum (1964).*
 - **Symphony No. 7 in E**, WAB 107 (1883, Orchestral): The Adagio, with Wagner tubas, became his elegy for Wagner. *Recording: Herbert von Karajan · Vienna Philharmonic (1989).*
 - **Symphony No. 8 in C minor**, WAB 108 (1890, Orchestral): His largest completed symphony, with a vast Adagio. *Recording: Herbert von Karajan · Vienna Philharmonic (1988).*
 - **Symphony No. 9 in D minor**, WAB 109 (1896, Orchestral): Left with three movements at his death, ending in a searing Adagio. *Recording: Carlo Maria Giulini · Vienna Philharmonic (1988).*
@@ -416,26 +477,37 @@ The ‘Waltz King’, admired by Brahms and Wagner alike.
 
 - **The Blue Danube**, Op. 314 (1867, Orchestral): The waltz of waltzes, also orbiting in 2001: A Space Odyssey. *Recording: Carlos Kleiber · Vienna Philharmonic (1989).*
 - **Die Fledermaus** (1874, Stage): Champagne, disguises and a prison: the operetta of operettas. *Recording: Carlos Kleiber (1975).*
+- **Emperor Waltz**, Op. 437 (1889, Orchestral): Grand and nostalgic, opening with a march.
+- **Tales from the Vienna Woods**, Op. 325 (1868, Orchestral): A long waltz with a solo zither.
+- **Tritsch-Tratsch-Polka**, Op. 214 (1858, Orchestral): A breathless polka about gossip.
 
 ## Modest Mussorgsky (1839–1881) · no. 49
 
 Self-taught, uncompromising and the most original of ‘The Five’.
 
 - **Pictures at an Exhibition** (1874, Keyboard): A walk through a memorial exhibition of his friend Hartmann's drawings, ending at the Great Gate of Kiev. *Recording: Sviatoslav Richter (Sofia, 1958).*
+- **Night on Bald Mountain** (1867, Orchestral): A witches' sabbath, best known in Rimsky-Korsakov's version and Disney's Fantasia.
 - **Boris Godunov** (1869/1872, Stage): A guilty tsar, a pretender and the Russian people as protagonist. *Recording: Boris Christoff.*
+- **Khovanshchina** (1880, Stage): Left unfinished; opens with ‘Dawn on the Moscow River’.
+- **Songs and Dances of Death** (1877, Song): Death appears as lullaby-singer, serenader, dancer and field marshal.
 
 ## Leonard Bernstein (1918–1990) · no. 50
 
 Conductor, teacher, Broadway composer and the great communicator of American music.
 
 - **West Side Story** (1957, Stage): Romeo and Juliet on Manhattan's West Side; the ‘Cool’ number is a jazz fugue. *Recording: Leonard Bernstein · Kiri Te Kanawa · José Carreras (1984).*
+- **Candide: Overture** (1956, Orchestral): Four minutes of Voltairean fizz.
 - **Chichester Psalms** (1965, Choral): Psalms in Hebrew, with a boy treble singing Psalm 23.
+- **Symphony No. 2 (“The Age of Anxiety”)** (1949, Concerto): After Auden's poem, with solo piano.
+- **Serenade after Plato's Symposium** (1954, Concerto): A violin concerto about love, speech by speech.
 
 ## Vincenzo Bellini (1801–1835) · no. 51
 
 Master of the long, aching bel canto melody, admired by Chopin and Wagner.
 
 - **Norma** (1831, Stage): A Druid priestess torn between duty and love; contains ‘Casta diva’. *Recording: Maria Callas · Tullio Serafin.*
+- **La sonnambula** (1831, Stage): A sleepwalking heroine and some of his longest melodies.
+- **I puritani** (1835, Stage): His last opera, premiered months before his death at 33.
 
 ## César Franck (1822–1890) · no. 52
 
@@ -444,6 +516,8 @@ Organist of Sainte-Clotilde whose cyclic forms shaped a generation of French com
 - **Violin Sonata in A** (1886, Chamber): A wedding present for Eugène Ysaÿe; the finale is a canon between violin and piano. *Recording: David Oistrakh · Sviatoslav Richter.*
 - **Prélude, Choral et Fugue**, FWV 21 (1884, Keyboard): Bach's forms in late-Romantic harmony, ending as the chorale and fugue subject combine. *Recording: Alfred Cortot.*
 - **Symphony in D minor** (1888, Orchestral): A cyclic symphony whose themes return transformed in the finale. *Recording: Pierre Monteux · Chicago Symphony (1961).*
+- **Variations symphoniques** (1885, Concerto): A compact work for piano and orchestra.
+- **Piano Quintet in F minor** (1879, Chamber): Passionate to the point of scandal at its premiere.
 
 ## Claudio Monteverdi (1567–1643) · no. 53
 
@@ -452,6 +526,8 @@ Stood at the hinge between Renaissance and Baroque and wrote the first great ope
 - **L'Orfeo**, SV 318 (1607, Stage): The first operatic masterpiece, opening with a blazing brass toccata. *Recording: Jordi Savall · Le Concert des Nations (2002).*
 - **Vespro della Beata Vergine (Vespers of 1610)**, SV 206 (1610, Choral): Psalms, motets and a Magnificat that fuse old polyphony with the new solo style. *Recording: John Eliot Gardiner · Monteverdi Choir (1989).*
 - **L'incoronazione di Poppea**, SV 308 (1643, Stage): A late opera in which ambition and lust triumph, ending with the sensuous duet ‘Pur ti miro’. *Recording: René Jacobs.*
+- **Lamento della ninfa** (1638, Song): A lament sung over a repeating four-note descending bass.
+- **Madrigals, Book VIII (Madrigali guerrieri et amorosi)** (1638, Song): Madrigals of war and love, the culmination of his secular music.
 
 ## Samuel Barber (1910–1981) · no. 54
 
@@ -460,12 +536,17 @@ A lyric Romantic in a modernist age.
 - **Adagio for Strings**, Op. 11 (1936, Orchestral): The slow movement of his string quartet, arranged; it became the sound of public mourning. *Recording: Arturo Toscanini · NBC Symphony.*
 - **Violin Concerto**, Op. 14 (1939, Concerto): Two lyrical movements and a perpetual-motion finale. *Recording: Isaac Stern · Leonard Bernstein.*
 - **Knoxville: Summer of 1915**, Op. 24 (1947, Song): James Agee's prose memory of a childhood summer evening. *Recording: Leontyne Price.*
+- **Piano Sonata**, Op. 26 (1949, Keyboard): Commissioned with money from Irving Berlin and Richard Rodgers, premiered by Horowitz, and ending in a brilliant fugue. *Recording: Vladimir Horowitz (1950).*
+- **Agnus Dei** (1967, Choral): His own choral arrangement of the Adagio.
 
 ## Francis Poulenc (1899–1963) · no. 55
 
 ‘Half monk, half rascal’: witty and devout in turn.
 
 - **Gloria** (1961, Choral): Joyful, irreverent and radiant. *Recording: Georges Prêtre (1961).*
+- **Stabat Mater** (1951, Choral): Written in memory of a friend, the painter Christian Bérard.
+- **Concerto for Two Pianos in D minor** (1932, Concerto): Gamelan shimmer meets Mozart and the music hall.
+- **Organ Concerto in G minor** (1938, Concerto): Bach's fantasias by way of the fairground. *Recording: Maurice Duruflé · Georges Prêtre.*
 - **Dialogues des Carmélites** (1957, Stage): Nuns go to the guillotine one by one, singing the Salve Regina. *Recording: Pierre Dervaux (1958).*
 
 ## Charles Gounod (1818–1893) · no. 56
@@ -473,11 +554,15 @@ A lyric Romantic in a modernist age.
 Composer of Faust, the most performed French opera of the 19th century.
 
 - **Faust** (1859, Stage): Includes the Jewel Song and the Soldiers' Chorus. *Recording: André Cluytens (1958).*
+- **Ave Maria (on Bach's Prelude in C)** (1859, Song): A melody laid over the first prelude of Bach's Well-Tempered Clavier.
+- **Roméo et Juliette** (1867, Stage): Four love duets and Juliet's waltz song.
+- **Funeral March of a Marionette** (1872, Orchestral): Alfred Hitchcock's television theme.
 
 ## Jules Massenet (1842–1912) · no. 57
 
 The most popular French opera composer of the late 19th century.
 
+- **Thaïs: Méditation** (1894, Stage): The violin interlude depicting a courtesan's conversion.
 - **Werther** (1892, Stage): After Goethe; contains ‘Pourquoi me réveiller’.
 - **Manon** (1884, Stage): A young woman who wants love and luxury both.
 
@@ -494,25 +579,35 @@ Composer, philosopher and provocateur of chance and silence.
 
 - **Sonatas and Interludes** (1948, Keyboard): For prepared piano: bolts, screws and rubber between the strings turn it into a percussion orchestra.
 - **4′33″** (1952, Keyboard): Four minutes and 33 seconds of the sounds that happen while a performer plays nothing.
+- **In a Landscape** (1948, Keyboard): A gentle, hypnotic piece for piano or harp.
 
 ## Alexander Scriabin (1872–1915) · no. 60
 
 A mystic who began as a Chopinist and ended at the edge of atonality.
 
 - **Piano Sonata No. 5**, Op. 53 (1907, Keyboard): One ecstatic movement, written in six days. *Recording: Sviatoslav Richter.*
+- **Piano Sonata No. 9 (“Black Mass”)**, Op. 68 (1913, Keyboard): Sinister and hypnotic. *Recording: Vladimir Horowitz.*
 - **Étude in D♯ minor**, Op. 8 No. 12 (1894, Keyboard): A passionate, leaping study and a Horowitz encore. *Recording: Vladimir Horowitz.*
+- **Poem of Ecstasy**, Op. 54 (1908, Orchestral): Twenty minutes of rising orchestral rapture.
+- **Vers la flamme**, Op. 72 (1914, Keyboard): A late poem building from darkness to blinding light. *Recording: Vladimir Horowitz.*
 
 ## Carl Philipp Emanuel Bach (1714–1788) · no. 61
 
 The most famous Bach of his day and master of the emotional, surprising ‘sensitive style’.
 
+- **Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”)**, Wq 67 (1787, Keyboard): A late, wildly unpredictable fantasia he subtitled ‘C.P.E. Bach's feelings’.
+- **Harpsichord Concerto in D minor**, Wq 23 (1748, Concerto): A storm-and-stress concerto decades before the term existed.
+- **Magnificat**, Wq 215 (1749, Choral): Written in Leipzig in his father's last year; it ends with a big fugue.
 - **Hamburg Symphonies**, Wq 182 (1773, Orchestral): Six string symphonies full of abrupt silences and harmonic shocks. *Recording: The English Concert · Trevor Pinnock.*
+- **Sonatas for Connoisseurs and Amateurs**, Wq 55–61 (1779–87, Keyboard): Six collections of sonatas, rondos and fantasias.
 
 ## Hugo Wolf (1860–1903) · no. 62
 
 Wrote hundreds of songs in feverish bursts before illness silenced him.
 
 - **Italienisches Liederbuch** (1890–96, Song): 46 miniature love songs. *Recording: Elisabeth Schwarzkopf · Dietrich Fischer-Dieskau · Gerald Moore.*
+- **Mörike-Lieder** (1888, Song): 53 songs on Mörike, written in a few months.
+- **Italian Serenade** (1887, Chamber): A sparkling single movement for string quartet.
 
 ## Olivier Messiaen (1908–1992) · no. 63
 
@@ -521,6 +616,8 @@ Organist, ornithologist and Catholic mystic who notated birdsong and rhythms fro
 - **Quatuor pour la fin du temps** (1941, Chamber): Written and first performed in a prisoner-of-war camp. *Recording: Tashi (1976).*
 - **Turangalîla-Symphonie** (1948, Orchestral): A ten-movement song of love and joy, with ondes Martenot and solo piano. *Recording: Riccardo Chailly · Concertgebouw Orchestra.*
 - **Vingt regards sur l'enfant-Jésus** (1944, Keyboard): Twenty contemplations of the infant Jesus, two hours of piano. *Recording: Pierre-Laurent Aimard.*
+- **La Nativité du Seigneur** (1935, Keyboard): Nine organ meditations, ending with the blazing ‘Dieu parmi nous’. *Recording: Olivier Messiaen.*
+- **O sacrum convivium!** (1937, Choral): His only liturgical motet, still and radiant.
 
 ## Leoš Janáček (1854–1928) · no. 64
 
@@ -528,50 +625,73 @@ Built a startlingly modern style from Moravian speech rhythms, producing his mas
 
 - **Sinfonietta** (1926, Orchestral): Opens and closes with a fanfare for 13 extra brass players. *Recording: Charles Mackerras · Vienna Philharmonic.*
 - **Jenůfa** (1904, Stage): A village tragedy of infanticide and forgiveness. *Recording: Charles Mackerras.*
+- **The Cunning Little Vixen** (1924, Stage): A fox's life and death in the forest, and the cycle of nature. *Recording: Charles Mackerras.*
 - **String Quartet No. 2 (“Intimate Letters”)** (1928, Chamber): A musical love letter to Kamila Stösslová, 38 years his junior.
+- **Glagolitic Mass** (1926, Choral): A pagan-sounding Mass in Old Church Slavonic, with a wild organ solo.
 
 ## Domenico Scarlatti (1685–1757) · no. 65
 
 Spent most of his life in Spain writing 555 single-movement keyboard sonatas.
 
 - **Keyboard Sonatas**, K. 1–555 (1738–57, Keyboard): Sonatas for Queen Maria Barbara of Spain, full of guitar strums, leaps and crossed hands. *Recording: Vladimir Horowitz.*
+- **Sonata in D minor**, K. 141 (Keyboard): Rapid repeated notes, like a mandolin strummed at speed. *Recording: Martha Argerich.*
+- **Sonata in B minor**, K. 87 (Keyboard): A slow, four-voice sonata of almost fugal texture. *Recording: Vladimir Horowitz.*
+- **Sonata in F minor**, K. 466 (Keyboard): A sorrowful, intimate Andante.
+- **Sonata in E**, K. 380 (Keyboard): A ceremonial, fanfare-like sonata and a Horowitz favourite. *Recording: Vladimir Horowitz.*
 
 ## Manuel de Falla (1876–1946) · no. 66
 
 Spain's leading composer of the 20th century.
 
 - **Noches en los jardines de España** (1915, Concerto): Nights in the gardens of Spain, for piano and orchestra. *Recording: Alicia de Larrocha.*
+- **El amor brujo** (1915, Orchestral): A gypsy ballet, including the Ritual Fire Dance.
+- **El sombrero de tres picos** (1919, Orchestral): The Three-Cornered Hat, a ballet for the Ballets Russes. *Recording: Ernest Ansermet.*
+- **Siete canciones populares españolas** (1914, Song): Seven Spanish folk songs with vivid piano parts. *Recording: Victoria de los Ángeles.*
 
 ## Heitor Villa-Lobos (1887–1959) · no. 67
 
 Brazil's great composer, who fused Bach with Brazilian folk music.
 
 - **Bachianas brasileiras No. 5** (1938/1945, Song): An aria for soprano and eight cellos. *Recording: Victoria de los Ángeles · Heitor Villa-Lobos (1956).*
+- **Bachianas brasileiras No. 2** (1930, Orchestral): Ends with ‘The Little Train of the Caipira’ puffing through the countryside.
+- **Bachianas brasileiras No. 9** (1945, Orchestral): A prelude and fugue for strings or voices.
+- **Twelve Études for guitar** (1929, Solo instrument): Studies that transformed guitar technique. *Recording: Julian Bream.*
+- **Five Preludes for guitar** (1940, Solo instrument): Lyrical portraits of Brazilian life.
 
 ## Christoph Willibald Gluck (1714–1787) · no. 68
 
 Reformed opera so that the music served the drama rather than the singers.
 
 - **Orfeo ed Euridice** (1762, Stage): His reform opera, with ‘Che farò senza Euridice’ and the ‘Dance of the Blessed Spirits’. *Recording: Janet Baker · Raymond Leppard (1982).*
+- **Iphigénie en Tauride** (1779, Stage): His Paris masterpiece, opening with a storm that flows straight into the drama.
 
 ## Niccolò Paganini (1782–1840) · no. 69
 
 The demonic virtuoso who redefined the violin and inspired Liszt to do the same for the piano.
 
 - **24 Caprices for solo violin**, Op. 1 (1802–17, Solo instrument): No. 24 supplied the theme that Brahms, Liszt, Rachmaninoff and Lutosławski all varied. *Recording: Michael Rabin (1958).*
+- **Violin Concerto No. 1 in D**, Op. 6 (c. 1817, Concerto): Operatic melody and fireworks in equal measure. *Recording: Itzhak Perlman.*
+- **Violin Concerto No. 2 in B minor (“La Campanella”)**, Op. 7 (1826, Concerto): The bell-like rondo that Liszt turned into a piano étude.
 
 ## Erik Satie (1866–1925) · no. 70
 
 Café pianist, eccentric and the unexpected godfather of minimalism.
 
 - **Gymnopédies** (1888, Keyboard): Three slow, spare dances that sound like nothing before them. *Recording: Aldo Ciccolini.*
+- **Gnossiennes** (1890, Keyboard): Without bar lines, and with odd instructions to the player such as ‘on the tip of the thought’. *Recording: Aldo Ciccolini.*
+- **Vexations** (c. 1893, Keyboard): A short page marked to be repeated 840 times; Cage organised the first complete performance.
+- **Parade** (1917, Orchestral): A ballet with typewriter, siren and pistol, designed by Picasso.
+- **Je te veux** (1897, Song): A café-concert waltz song.
 
 ## William Byrd (c.1540–1623) · no. 71
 
 A Catholic at a Protestant court; England's great keyboard and choral master.
 
 - **Mass for Four Voices** (c. 1592, Choral): Published secretly for recusant Catholic worship. *Recording: The Tallis Scholars.*
+- **Mass for Five Voices** (c. 1595, Choral): The richest of his three Mass settings. *Recording: The Tallis Scholars.*
+- **Ave verum corpus** (1605, Choral): A short Eucharistic motet of great intimacy.
 - **My Ladye Nevells Booke** (1591, Keyboard): A manuscript of 42 keyboard pieces: pavans, galliards, grounds and a battle suite. *Recording: Christopher Hogwood.*
+- **Ye Sacred Muses (Elegy on Tallis)** (1585, Song): A consort song for his teacher: ‘Tallis is dead, and Music dies’.
 
 ## Alban Berg (1885–1935) · no. 72
 
@@ -579,6 +699,9 @@ The Romantic of the Second Viennese School.
 
 - **Violin Concerto (“To the memory of an angel”)** (1935, Concerto): A requiem for Manon Gropius, ending with Bach's chorale ‘Es ist genug’. *Recording: Isabelle Faust · Claudio Abbado (2010).*
 - **Wozzeck**, Op. 7 (1925, Stage): A soldier driven to murder; every scene is a strict form, and Act II includes a fantasia and fugue. *Recording: Claudio Abbado (1987).*
+- **Lulu** (1937, Stage): A femme fatale's rise and fall, left unfinished at his death. *Recording: Pierre Boulez · Teresa Stratas (1979).*
+- **Lyric Suite** (1926, Chamber): A string quartet with a secret programme about a love affair. *Recording: Alban Berg Quartett.*
+- **Piano Sonata**, Op. 1 (1908, Keyboard): One dense, late-Romantic movement.
 
 ## Kurt Weill (1900–1950) · no. 73
 
@@ -591,25 +714,35 @@ Brecht's partner in Berlin, later a Broadway composer.
 Bartók's colleague in folk-song collecting and an influential educator.
 
 - **Sonata for Solo Cello**, Op. 8 (1915, Solo instrument): A towering work, with the lowest strings retuned down. *Recording: János Starker.*
+- **Háry János Suite** (1926, Orchestral): A tall-tale hero; the suite begins with an orchestral sneeze.
+- **Dances of Galánta** (1933, Orchestral): Gypsy-band music from his childhood town.
+- **Psalmus Hungaricus**, Op. 13 (1923, Choral): Psalm 55 for the 50th anniversary of Budapest.
 
 ## Anton Webern (1883–1945) · no. 75
 
 Schoenberg's pupil, a master of compression whose pieces can last under a minute.
 
 - **Passacaglia**, Op. 1 (1908, Orchestral): His opus 1, a late-Romantic passacaglia.
+- **Five Movements for String Quartet**, Op. 5 (1909, Chamber): Atonal miniatures of extraordinary intensity.
+- **Six Pieces for Orchestra**, Op. 6 (1909, Orchestral): Includes a funeral march for his mother.
 - **Symphony**, Op. 21 (1928, Orchestral): Built from canons and palindromes in two short movements.
+- **Variations for Piano**, Op. 27 (1936, Keyboard): Pointillist twelve-tone variations. *Recording: Glenn Gould.*
 
 ## Jacques Offenbach (1819–1880) · no. 76
 
 Inventor of the operetta and Paris's satirist-in-chief.
 
 - **Les contes d'Hoffmann** (1881, Stage): Three tales of the poet's loves; contains the Barcarolle.
+- **Orphée aux enfers** (1858, Stage): A send-up of Greek myth whose ‘Galop infernal’ is the can-can.
 
 ## Orlande de Lassus (1532–1594) · no. 77
 
 Prolific master of every genre, from Latin motets to bawdy songs: more than 2,000 works.
 
 - **Lagrime di San Pietro** (1594, Choral): His last work: 21 spiritual madrigals on Peter's remorse and a closing motet. *Recording: Collegium Vocale Gent · Philippe Herreweghe.*
+- **Prophetiae Sibyllarum** (c. 1550, Choral): Visions of the Sibyls in chromatic harmony that still sounds startling.
+- **Matona mia cara** (1581, Song): A comic villanella mocking a German soldier's serenade.
+- **Tristis est anima mea** (1565, Choral): A Holy Week motet of deep sorrow.
 
 ## Josquin des Prez (c.1450–1521) · no. 78
 
@@ -617,38 +750,53 @@ The most celebrated composer of his age; Luther called him ‘master of the note
 
 - **Missa Pange lingua** (c. 1515, Choral): A late Mass paraphrasing the Corpus Christi hymn through every voice. *Recording: The Tallis Scholars · Peter Phillips (1986).*
 - **Ave Maria… virgo serena** (c. 1485, Choral): A four-voice motet whose clear, imitative dialogue became the model for a generation. *Recording: The Tallis Scholars.*
+- **Missa L'homme armé super voces musicales** (c. 1490s, Choral): The ‘armed man’ tune climbs one step higher in each movement; the second Agnus Dei is a mensuration canon. *Recording: The Tallis Scholars.*
+- **Nymphes des bois (Déploration sur la mort d'Ockeghem)** (1497, Choral): A lament for Ockeghem, sung over the chant of the Requiem.
+- **Mille regretz** (c. 1520, Song): A grave four-voice chanson, reputedly a favourite of Emperor Charles V.
 
 ## Alexander Borodin (1833–1887) · no. 79
 
 A chemist who composed on Sundays and wrote some of Russia's best-loved tunes.
 
 - **Polovtsian Dances (Prince Igor)** (1869–87, Stage): Exotic, whirling dances from his unfinished opera.
+- **String Quartet No. 2 in D** (1881, Chamber): Its Nocturne became the song ‘And This Is My Beloved’. *Recording: Borodin Quartet.*
+- **In the Steppes of Central Asia** (1880, Orchestral): A caravan crosses the desert as Russian and Eastern tunes combine.
+- **Symphony No. 2 in B minor** (1876, Orchestral): Bold, epic and heroic.
 
 ## Giovanni Pierluigi da Palestrina (c.1525–1594) · no. 80
 
 The model of smooth, singable counterpoint; later centuries taught ‘strict style’ from his music.
 
 - **Missa Papae Marcelli** (1562, Choral): Legend says this clear six-voice Mass persuaded the Council of Trent not to ban polyphony. *Recording: The Tallis Scholars (1980).*
+- **Sicut cervus** (1584, Choral): A setting of Psalm 42 and a model of balanced imitation between four voices.
+- **Stabat Mater** (c. 1590, Choral): A double-choir setting that Wagner edited and performed.
+- **Canticum canticorum (Song of Songs motets)** (1584, Choral): 29 sensuous motets on texts from the Song of Songs.
 
 ## Darius Milhaud (1892–1974) · no. 81
 
 Prolific, cosmopolitan and fond of polytonality and Brazilian rhythm.
 
 - **La création du monde**, Op. 81 (1923, Orchestral): A jazz-influenced ballet of African creation myth; the overture leads into a bluesy fugue. *Recording: Leonard Bernstein.*
+- **Le bœuf sur le toit**, Op. 58 (1920, Orchestral): A whirl of Brazilian tunes in a rondo that cycles through all twelve keys.
+- **Scaramouche**, Op. 165b (1937, Keyboard): Two-piano suite ending with a samba.
 
 ## Max Reger (1873–1916) · no. 82
 
 A fugue-obsessed late Romantic who saw himself as Bach's heir.
 
 - **Variations and Fugue on a Theme of J.S. Bach**, Op. 81 (1904, Keyboard): Fourteen dense variations on a Bach cantata aria, ending in a monumental fugue. *Recording: Marc-André Hamelin.*
+- **Variations and Fugue on a Theme of Telemann**, Op. 134 (1914, Keyboard): Lighter and more classical than the Bach set, with a sparkling fugue. *Recording: Marc-André Hamelin.*
 - **Variations and Fugue on a Theme of Mozart**, Op. 132 (1914, Orchestral): Variations on the opening theme of Mozart's A major Sonata K. 331, ending in a radiant double fugue.
 - **Fantasia and Fugue on B-A-C-H**, Op. 46 (1900, Keyboard): A torrent of chromatic organ counterpoint on Bach's name.
+- **Variations and Fugue on a Theme of Hiller**, Op. 100 (1907, Orchestral): Orchestral variations with a long, exuberant fugue.
 
 ## Bedřich Smetana (1824–1884) · no. 83
 
 Founder of Czech national music, who wrote much of it after going deaf.
 
 - **Má vlast (incl. Vltava)** (1874–79, Orchestral): Six tone poems on Bohemia; ‘Vltava’ follows the river from its sources to Prague. *Recording: Rafael Kubelík · Czech Philharmonic (1990).*
+- **The Bartered Bride** (1866, Stage): A village comedy with a sparkling overture.
+- **String Quartet No. 1 (“From My Life”)** (1876, Chamber): Autobiographical; a high, held E in the finale depicts the tinnitus that preceded his deafness.
 
 ## Carl Nielsen (1865–1931) · no. 84
 
@@ -656,12 +804,19 @@ Denmark's great symphonist.
 
 - **Symphony No. 4 (“The Inextinguishable”)**, Op. 29 (1916, Orchestral): Written in wartime; two timpanists duel in the finale. *Recording: Herbert Blomstedt · San Francisco Symphony.*
 - **Symphony No. 5**, Op. 50 (1922, Orchestral): A snare drummer improvises to disrupt the orchestra; the second movement draws strength from fugues. *Recording: Leonard Bernstein · New York Philharmonic (1962).*
+- **Symphony No. 3 (“Sinfonia espansiva”)**, Op. 27 (1911, Orchestral): Wordless voices in a pastoral slow movement.
+- **Wind Quintet**, Op. 43 (1922, Chamber): Written for friends, each part a character portrait.
+- **Clarinet Concerto**, Op. 57 (1928, Concerto): A strange, combative concerto with a snare drum.
 
 ## William Walton (1902–1983) · no. 85
 
 Bright young thing of the 1920s turned establishment composer.
 
 - **Belshazzar's Feast** (1931, Choral): A barbaric oratorio with two extra brass bands and a shout of ‘Slain!’.
+- **Viola Concerto** (1929, Concerto): Premiered by Hindemith as soloist.
+- **Symphony No. 1 in B♭ minor** (1935, Orchestral): A turbulent symphony whose finale includes a fugue.
+- **Crown Imperial** (1937, Orchestral): A coronation march for George VI.
+- **Façade** (1922, Song): Edith Sitwell's poems recited over witty dance music.
 
 ## Jean-Philippe Rameau (1683–1764) · no. 86
 
@@ -669,24 +824,34 @@ The great theorist of harmony and the boldest French opera composer of the 18th 
 
 - **Pièces de clavecin** (1706–28, Keyboard): Character pieces including ‘Le Rappel des oiseaux’, ‘Les Sauvages’, ‘La Poule’ and the ‘Gavotte et six doubles’. *Recording: Christophe Rousset.*
 - **Hippolyte et Aricie** (1733, Stage): His first opera, written at 50; its daring harmony scandalised Lully's admirers. *Recording: Les Musiciens du Louvre · Marc Minkowski.*
+- **Les Indes galantes** (1735, Stage): An opéra-ballet set in exotic lands, with the ‘Danse des sauvages’. *Recording: Les Arts Florissants · William Christie.*
+- **Platée** (1745, Stage): A comedy about a vain marsh nymph who believes Jupiter loves her. *Recording: Marc Minkowski.*
+- **Les Boréades** (1763, Stage): His last opera, rehearsed in 1763 but not staged until 1982. *Recording: John Eliot Gardiner.*
 
 ## Isaac Albéniz (1860–1909) · no. 87
 
 Child prodigy and the father of modern Spanish piano music.
 
 - **Iberia** (1905–08, Keyboard): Twelve impressions of Spain, fiendishly difficult and gloriously coloured. *Recording: Alicia de Larrocha.*
+- **Asturias (Leyenda)**, Op. 232 No. 1 (1892, Keyboard): Piano music that sounds like guitar, and is now usually played on one. Published as the Prélude of Chants d'Espagne; the name Asturias and its place in the Suite española (Op. 47 No. 5) were a publisher's doing after his death. *Recording: Andrés Segovia (guitar).*
 
 ## Gustav Holst (1874–1934) · no. 88
 
 Teacher, mystic and master of orchestral colour.
 
 - **The Planets**, Op. 32 (1916, Orchestral): Seven astrological portraits, from brutal Mars to Neptune's fading offstage choir. *Recording: Adrian Boult.*
+- **St Paul's Suite**, Op. 29 No. 2 (1913, Orchestral): Written for the girls' school where he taught.
+- **Egdon Heath**, Op. 47 (1927, Orchestral): A bleak Hardy landscape; Holst's own favourite work.
+- **The Hymn of Jesus**, Op. 37 (1917, Choral): Mystical text from the Apocryphal Acts of John.
 
 ## Heinrich Schütz (1585–1672) · no. 89
 
 The greatest German composer before Bach, who brought the Venetian style north.
 
 - **Musikalische Exequien**, SWV 279–281 (1636, Choral): A German Requiem in all but name, written for a prince's funeral.
+- **Saul, Saul, was verfolgst du mich**, SWV 415 (1650, Choral): Christ's voice to Saul echoes between choirs and instruments.
+- **Psalmen Davids**, SWV 22–47 (1619, Choral): Polychoral psalms bringing Gabrieli's Venetian splendour to Dresden.
+- **Matthäus-Passion**, SWV 479 (1666, Choral): An austere, unaccompanied Passion written in his eighties.
 
 ## Pietro Mascagni (1863–1945) · no. 90
 
@@ -699,18 +864,23 @@ Launched verismo opera overnight.
 A Bradford-born composer of nature rhapsodies who lived in France.
 
 - **On Hearing the First Cuckoo in Spring** (1912, Orchestral): A small orchestral idyll on a Norwegian folk song. *Recording: Thomas Beecham.*
+- **Brigg Fair** (1907, Orchestral): Variations on an English folk song. *Recording: Thomas Beecham.*
+- **The Walk to the Paradise Garden** (1907, Orchestral): The interlude from A Village Romeo and Juliet.
 
 ## Percy Grainger (1882–1961) · no. 92
 
 Pianist, folk-song collector and eccentric experimenter.
 
 - **Lincolnshire Posy** (1937, Orchestral): Folk songs for wind band, a band-world masterpiece.
+- **Country Gardens** (1918, Keyboard): A morris tune that made him famous, to his annoyance.
 
 ## Bohuslav Martinů (1890–1959) · no. 93
 
 A prolific exile in Paris and America.
 
 - **Double Concerto for Two String Orchestras, Piano and Timpani** (1938, Concerto): Written during the Munich crisis, full of foreboding.
+- **The Frescoes of Piero della Francesca** (1955, Orchestral): Shimmering homage to the Arezzo frescoes.
+- **Symphony No. 6 (“Fantaisies symphoniques”)** (1953, Orchestral): A free, rhapsodic symphony.
 
 ## Arcangelo Corelli (1653–1713) · no. 94
 
@@ -725,6 +895,7 @@ Escaped Hungary in 1956 and invented a music of shimmering clouds and impossible
 
 - **Atmosphères** (1961, Orchestral): Sound clouds with no melody, harmony or rhythm in the usual sense; heard in 2001: A Space Odyssey.
 - **Lux aeterna** (1966, Choral): Sixteen voices in dense canon blur into shimmering clusters.
+- **Requiem** (1965, Choral): The Kyrie is a vast micropolyphonic fugue of twenty parts.
 - **Études for piano** (1985–2001, Keyboard): Eighteen studies of polyrhythm and illusion. *Recording: Pierre-Laurent Aimard.*
 - **Musica ricercata** (1953, Keyboard): Eleven pieces using ever more pitches, from two to all twelve; the last is a fugue in homage to Frescobaldi.
 
@@ -740,6 +911,9 @@ Lutenist and songwriter whose motto was ‘semper Dowland, semper dolens’.
 
 - **Flow, my tears** (1600, Song): His most famous lute song; its falling four-note ‘tear’ motif became a European emblem of melancholy. *Recording: Andreas Scholl.*
 - **Lachrimae, or Seaven Teares** (1604, Chamber): Seven pavans for viols and lute, each a variation on the tear motif. *Recording: Hespèrion XX · Jordi Savall.*
+- **In darkness let me dwell** (1610, Song): One of the bleakest songs ever written, ending unresolved.
+- **Come again, sweet love doth now invite** (1597, Song): A lute air with a famous rising line.
+- **Lachrimae Pavan (solo lute)** (c. 1596, Solo instrument): The original lute version of the tune that conquered Europe. *Recording: Julian Bream.*
 
 ## Astor Piazzolla (1921–1992) · no. 98
 
@@ -747,6 +921,9 @@ A Nadia Boulanger pupil who reinvented the tango.
 
 - **Adiós Nonino** (1959, Chamber): Written on hearing of his father's death. *Recording: Astor Piazzolla Quintet.*
 - **Libertango** (1974, Chamber): A driving tango that became a global hit.
+- **Las cuatro estaciones porteñas** (1965–70, Chamber): The Four Seasons of Buenos Aires. *Recording: Gidon Kremer.*
+- **Oblivion** (1982, Chamber): A slow, aching milonga.
+- **Fuga y misterio** (1968, Chamber): A tango fugue from the operita María de Buenos Aires.
 
 ## Giacomo Meyerbeer (1791–1864) · no. 99
 
@@ -760,6 +937,9 @@ Organist at Lübeck; the young Bach walked about 400 km to hear him play.
 
 - **Membra Jesu nostri**, BuxWV 75 (1680, Choral): Seven cantatas addressing the wounded limbs of Christ on the cross.
 - **Praeludium in G minor**, BuxWV 149 (c. 1680s, Keyboard): Organ music in the ‘fantastic style’: free toccata sections framing fugues. *Recording: Ton Koopman.*
+- **Passacaglia in D minor**, BuxWV 161 (c. 1690, Keyboard): Twenty-eight statements of a short ground, moving through three keys and back.
+- **Ciaccona in E minor**, BuxWV 160 (c. 1690, Keyboard): A brooding organ chaconne.
+- **Prelude in C**, BuxWV 137 (c. 1690, Keyboard): Opens with a pedal solo, continues with a fugue and ends with a chaconne.
 
 ## Alessandro Marcello (1673–1747)
 
@@ -820,7 +1000,7 @@ A reclusive virtuoso whose piano writing rivals Liszt's in difficulty.
 
 Singer in the Sistine Chapel choir, remembered for one piece.
 
-- **Miserere mei, Deus** (c. 1638, Choral): Guarded by the Vatican until the 14-year-old Mozart wrote it down from memory; famous for the treble's high C. *Recording: The Tallis Scholars (1980).*
+- **Miserere mei, Deus** (c. 1638, Choral): Sung in the Sistine Chapel in Holy Week; the 14-year-old Mozart wrote it down after hearing it in 1770, though copies already existed outside Rome. The famous treble high C is not Allegri's: it comes from a 19th-century copying error. *Recording: The Tallis Scholars (1980).*
 
 ## Amy Beach (1867–1944)
 
@@ -834,7 +1014,7 @@ Leader of the hard-edged Dutch school.
 
 - **De Staat** (1976, Chamber): Plato's Republic for voices and a loud ensemble.
 
-## Anonymous & plainchant (null–)
+## Anonymous & plainchant
 
 The unsigned music that everything else grew from.
 
@@ -1231,7 +1411,7 @@ Travelling keyboard virtuoso who carried Frescobaldi's art across Europe.
 
 Author of Gradus ad Parnassum (1725), the counterpoint textbook studied by Haydn, Mozart and Beethoven.
 
-- **Missa canonica**, K. 7 (, Choral): A Mass written entirely in canon, by the man who codified counterpoint.
+- **Missa canonica**, K. 7 (1718, Choral): A Mass written entirely in canon, by the man who codified counterpoint.
 
 ## Giovanni Gabrieli (c.1554–1612)
 
@@ -1510,7 +1690,7 @@ Cuba's great pianist-composer.
 
 A one-hit master of verismo.
 
-- **Pagliacci** (1892, Stage): A clown kills his wife on stage; ‘Vesti la giubba’ was the first record to sell a million copies. *Recording: Enrico Caruso (1907).*
+- **Pagliacci** (1892, Stage): A clown kills his wife on stage; ‘Vesti la giubba’ was the first record to sell a million copies. *Recording: Maria Callas · Giuseppe Di Stefano · Tullio Serafin (1954).*
 
 ## Léonin (c.1150–c.1201)
 
@@ -1552,7 +1732,7 @@ Violin virtuoso based in Amsterdam.
 
 Organist and maestro di cappella at St Mark's, Venice.
 
-- **Crucifixus a 8** (, Choral): Eight voices enter one by one, stacking suspensions into a cloud of dissonance.
+- **Crucifixus a 8** (c. 1717, Choral): Eight voices enter one by one, stacking suspensions into a cloud of dissonance.
 
 ## Jean-Baptiste Lully (1632–1687)
 
@@ -2041,7 +2221,7 @@ J.S. Bach's eldest son: a brilliant, wayward organist and improviser.
 
 Madrigalist and cathedral organist.
 
-- **When David heard** (1622, Choral): An anthem of grief for Absalom with harrowing repetitions of ‘O my son’.
+- **When David heard** (by 1616, Choral): An anthem of grief for Absalom with harrowing repetitions of ‘O my son’.
 
 ## Mieczysław Weinberg (1919–1996)
 

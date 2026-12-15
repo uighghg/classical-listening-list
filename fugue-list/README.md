@@ -33,7 +33,7 @@ It is built on the `listening-list` skill template.
   - Aim for about 200 entries per composer at most.
   - These entries have no notes or recordings, and they are never highlights or starred.
 - **`data/ranking.json`:** the ranked top 100 composers, from Charles H. Smith's statistical ranking of 500 composers (Western Kentucky University). It holds `ids` in rank order plus the labels the rank view shows. Ranked composers count as a "big body of work".
-- **`data/about/<composerId>.json`:** the work guides, `{"<workId>": {"history": "…", "listen": "…"}}`. The page shows them in the opened row as **History** and **Listening guide**, and a row with a guide says "guide". There are 102: every top work of the 21 highest-ranked composers (Bach to Dvořák). Each guide's facts were checked against the work's Wikipedia article; a piece's own saved text in the database wins over the file.
+- **`data/about/<composerId>.json`:** the work guides, `{"<workId>": {"history": "…", "listen": "…"}}`. The page shows them in the opened row as **History** and **Listening guide**, and a row with a guide says "guide". There are 105: every top work of the 21 highest-ranked composers (Bach to Dvořák). Each guide's facts were checked against the work's Wikipedia article; a piece's own saved text in the database wins over the file.
 - **Stars:** up to 5 per composer with a big body of work (top 100, a complete-works file, or 30+ curated works), and up to 2 otherwise. `node build.mjs` enforces this.
 - **`legacy-links.json`:** links pieces saved before the catalogue existed to catalogue works (`link` = the same work, `part` = a movement of it).
 

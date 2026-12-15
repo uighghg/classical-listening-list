@@ -4,6 +4,8 @@ Written by `fugue-list/tools/digest.mjs` from the data files. Do not edit by han
 
 Every curated work, one line each: `id | title | catalogue | year | form | flags`. Flags: `e` is a highlight, `top` is a starred top work, the rest are categories and dance types from `fugue-list/data/categories.json`. The notes and recordings are in `fugue-list/data/*.js`.
 
+The flag keys and the labels the page shows for them: `ballet` Ballet · `opera` Opera · `programme` Programme music · `nature` Nature · `screen` Heard on screen · `fugue` Fugue & canon · `variations` Variations · `virtuoso` Virtuoso · `minimal` Minimalism · `sacred` Sacred · `folk` Folk & national roots · `lament` Lament & requiem · `dance` Dance · `waltz` Waltz · `mazurka` Mazurka · `polonaise` Polonaise · `minuet` Minuet · `landler` Ländler & German dance · `polka` Polka & galop · `tarantella` Tarantella & saltarello · `hungarian` Hungarian & Slavonic · `spanish` Spanish dances · `tango` Tango · `latin` Latin American dances · `ragtime` Ragtime & cakewalk · `baroquedance` Baroque dance suites · `renaissancedance` Renaissance dances.
+
 ## Medieval (c. 1100–1400)
 
 ### Anonymous & plainchant (`anon`)
@@ -101,11 +103,11 @@ deo | Deo gratias (36-voice canon) |  | c. 1470s | chor | fugue sacred
 ```
 pange | Missa Pange lingua |  | c. 1515 | chor | e top sacred
 avemaria | Ave Maria… virgo serena |  | c. 1485 | chor | e top sacred
-homme | Missa L'homme armé super voces musicales |  | c. 1490s | chor | fugue sacred
-nymphes | Nymphes des bois (Déploration sur la mort d'Ockeghem) |  | 1497 | chor | sacred lament
+homme | Missa L'homme armé super voces musicales |  | c. 1490s | chor | e top fugue sacred
+nymphes | Nymphes des bois (Déploration sur la mort d'Ockeghem) |  | 1497 | chor | e top sacred lament
 miserere | Miserere mei, Deus |  | c. 1503 | chor | sacred
 grillo | El grillo |  | c. 1500 | song | 
-mille | Mille regretz |  | c. 1520 | song | 
+mille | Mille regretz |  | c. 1520 | song | e top
 ```
 
 ### Jacob Obrecht (`obrecht`)
@@ -167,18 +169,18 @@ parce | Parce mihi, Domine |  | c. 1540s | chor | e top lament sacred
 
 ```
 marcelli | Missa Papae Marcelli |  | 1562 | chor | e top sacred
-sicut | Sicut cervus |  | 1584 | chor | sacred
-stabat | Stabat Mater |  | c. 1590 | chor | sacred lament
-canticum | Canticum canticorum (Song of Songs motets) |  | 1584 | chor | sacred
+sicut | Sicut cervus |  | 1584 | chor | e top sacred
+stabat | Stabat Mater |  | c. 1590 | chor | e top sacred lament
+canticum | Canticum canticorum (Song of Songs motets) |  | 1584 | chor | e top sacred
 ```
 
 ### Orlande de Lassus (`lassus`)
 
 ```
 lagrime | Lagrime di San Pietro |  | 1594 | chor | e top sacred
-sibyl | Prophetiae Sibyllarum |  | c. 1550 | chor | sacred
-matona | Matona mia cara |  | 1581 | song | 
-tristis | Tristis est anima mea |  | 1565 | chor | sacred
+sibyl | Prophetiae Sibyllarum |  | c. 1550 | chor | e top sacred
+matona | Matona mia cara |  | 1581 | song | e top
+tristis | Tristis est anima mea |  | 1565 | chor | e top sacred
 ```
 
 ### Giovanni Gabrieli (`gabrieli`)
@@ -200,11 +202,11 @@ tenebrae | Tenebrae Responsories |  | 1585 | chor | sacred
 
 ```
 mass4 | Mass for Four Voices |  | c. 1592 | chor | e top sacred
-mass5 | Mass for Five Voices |  | c. 1595 | chor | sacred
-ave | Ave verum corpus |  | 1605 | chor | sacred
+mass5 | Mass for Five Voices |  | c. 1595 | chor | e top sacred
+ave | Ave verum corpus |  | 1605 | chor | e top sacred
 nevell | My Ladye Nevells Booke |  | 1591 | key | e top renaissancedance variations
 bells | The Bells |  | c. 1590 | key | variations
-muses | Ye Sacred Muses (Elegy on Tallis) |  | 1585 | song | lament
+muses | Ye Sacred Muses (Elegy on Tallis) |  | 1585 | song | e top lament
 ```
 
 ### Thomas Morley (`morley`)
@@ -218,15 +220,15 @@ maying | Now is the month of maying |  | 1595 | song | e top nature
 ```
 flow | Flow, my tears |  | 1600 | song | e top lament
 lachrimae | Lachrimae, or Seaven Teares |  | 1604 | cham | e top variations lament renaissancedance
-darkness | In darkness let me dwell |  | 1610 | song | lament
-comeagain | Come again, sweet love doth now invite |  | 1597 | song | 
-pavan | Lachrimae Pavan (solo lute) |  | c. 1596 | inst | lament renaissancedance
+darkness | In darkness let me dwell |  | 1610 | song | e top lament
+comeagain | Come again, sweet love doth now invite |  | 1597 | song | e top
+pavan | Lachrimae Pavan (solo lute) |  | c. 1596 | inst | e top lament renaissancedance
 ```
 
 ### Thomas Weelkes (`weelkes`)
 
 ```
-david | When David heard |  | 1622 | chor | e top sacred lament
+david | When David heard |  | by 1616 | chor | e top sacred lament
 ```
 
 ### Carlo Gesualdo (`gesualdo`)
@@ -280,9 +282,9 @@ orfeo | L'Orfeo | SV 318 | 1607 | opera | e top opera
 vespers | Vespro della Beata Vergine (Vespers of 1610) | SV 206 | 1610 | chor | e top sacred
 poppea | L'incoronazione di Poppea | SV 308 | 1643 | opera | e top opera
 ulisse | Il ritorno d'Ulisse in patria | SV 325 | 1640 | opera | opera
-ninfa | Lamento della ninfa |  | 1638 | song | lament variations
+ninfa | Lamento della ninfa |  | 1638 | song | e top lament variations
 combattimento | Il combattimento di Tancredi e Clorinda | SV 153 | 1624 | opera | opera programme
-book8 | Madrigals, Book VIII (Madrigali guerrieri et amorosi) |  | 1638 | song | 
+book8 | Madrigals, Book VIII (Madrigali guerrieri et amorosi) |  | 1638 | song | e top
 zefiro | Zefiro torna | SV 251 | 1632 | song | variations nature
 ```
 
@@ -298,9 +300,9 @@ cento | Cento partite sopra passacagli |  | 1637 | key | variations
 
 ```
 exequien | Musikalische Exequien | SWV 279–281 | 1636 | chor | e top sacred lament
-saul | Saul, Saul, was verfolgst du mich | SWV 415 | 1650 | chor | sacred
-psalmen | Psalmen Davids | SWV 22–47 | 1619 | chor | sacred
-matthaus | Matthäus-Passion | SWV 479 | 1666 | chor | sacred
+saul | Saul, Saul, was verfolgst du mich | SWV 415 | 1650 | chor | e top sacred
+psalmen | Psalmen Davids | SWV 22–47 | 1619 | chor | e top sacred
+matthaus | Matthäus-Passion | SWV 479 | 1666 | chor | e top sacred
 ```
 
 ### Barbara Strozzi (`strozzi`)
@@ -351,9 +353,9 @@ minuit | Messe de minuit pour Noël | H. 9 | c. 1690 | chor | sacred
 ```
 membra | Membra Jesu nostri | BuxWV 75 | 1680 | chor | e top sacred
 praeludium149 | Praeludium in G minor | BuxWV 149 | c. 1680s | key | e top fugue
-passacaglia | Passacaglia in D minor | BuxWV 161 | c. 1690 | key | variations
-ciaccona | Ciaccona in E minor | BuxWV 160 | c. 1690 | key | variations
-prelude137 | Prelude in C | BuxWV 137 | c. 1690 | key | fugue variations
+passacaglia | Passacaglia in D minor | BuxWV 161 | c. 1690 | key | e top variations
+ciaccona | Ciaccona in E minor | BuxWV 160 | c. 1690 | key | e top variations
+prelude137 | Prelude in C | BuxWV 137 | c. 1690 | key | e top fugue variations
 ```
 
 ### Heinrich Ignaz Franz Biber (`biber`)
@@ -385,9 +387,9 @@ op5 | Violin Sonatas (incl. “La Folia”) | Op. 5 | 1700 | cham | e top variat
 ```
 dido | Dido and Aeneas | Z. 626 | c. 1689 | opera | e top opera variations lament
 mary | Music for the Funeral of Queen Mary | Z. 860 | 1695 | chor | e top sacred lament screen
-arthur | King Arthur | Z. 628 | 1691 | opera | opera
-fairy | The Fairy Queen | Z. 629 | 1692 | opera | opera
-fantazias | Fantazias for viols | Z. 732–747 | 1680 | cham | fugue
+arthur | King Arthur | Z. 628 | 1691 | opera | e top opera
+fairy | The Fairy Queen | Z. 629 | 1692 | opera | e top opera
+fantazias | Fantazias for viols | Z. 732–747 | 1680 | cham | e top fugue
 hear | Hear my prayer, O Lord | Z. 15 | c. 1682 | chor | sacred
 abdelazer | Abdelazer: Rondeau | Z. 570 | 1695 | orch | 
 chacony | Chacony in G minor | Z. 730 | c. 1680 | cham | variations
@@ -409,7 +411,7 @@ omicidio | Il primo omicidio |  | 1707 | chor | e top sacred
 ### Johann Joseph Fux (`fux`)
 
 ```
-canonica | Missa canonica | K. 7 |  | chor | e top fugue sacred
+canonica | Missa canonica | K. 7 | 1718 | chor | e top fugue sacred
 concentus | Concentus musico-instrumentalis |  | 1701 | orch | baroquedance
 ```
 
@@ -423,7 +425,7 @@ parnassus | Musikalischer Parnassus |  | 1738 | key | baroquedance
 ### Antonio Lotti (`lotti`)
 
 ```
-crucifixus | Crucifixus a 8 |  |  | chor | e top sacred
+crucifixus | Crucifixus a 8 |  | c. 1717 | chor | e top sacred
 ```
 
 ### François Couperin (`couperin`)
@@ -465,9 +467,9 @@ oboe | Oboe Concerto in D minor |  | c. 1717 | conc | e top
 seasons | The Four Seasons | Op. 8 | 1725 | conc | e top programme nature
 estro | L'estro armonico | Op. 3 | 1711 | conc | e top
 gloria | Gloria | RV 589 | c. 1715 | chor | e top sacred
-stabat | Stabat Mater | RV 621 | 1712 | chor | sacred lament
+stabat | Stabat Mater | RV 621 | 1712 | chor | e top sacred lament
 nisi | Nisi Dominus | RV 608 | c. 1715 | chor | sacred
-folia | La Folia (Trio Sonata in D minor) | Op. 1 No. 12, RV 63 | 1705 | cham | variations
+folia | La Folia (Trio Sonata in D minor) | Op. 1 No. 12, RV 63 | 1705 | cham | e top variations
 lute | Lute Concerto in D | RV 93 | c. 1730 | conc | 
 juditha | Juditha triumphans | RV 644 | 1716 | chor | sacred
 ```
@@ -476,10 +478,10 @@ juditha | Juditha triumphans | RV 644 | 1716 | chor | sacred
 
 ```
 tafel | Tafelmusik (Musique de table) | TWV 55 | 1733 | cham | e top baroquedance
-viola | Viola Concerto in G | TWV 51:G9 | c. 1720 | conc | 
-fantasias | Twelve Fantasias for solo flute | TWV 40:2–13 | 1733 | inst | 
-paris | Paris Quartets |  | 1730/1738 | cham | 
-wasser | Wassermusik (Hamburger Ebb' und Flut) | TWV 55:C3 | 1723 | orch | baroquedance programme nature
+viola | Viola Concerto in G | TWV 51:G9 | c. 1720 | conc | e top
+fantasias | Twelve Fantasias for solo flute | TWV 40:2–13 | 1733 | inst | e top
+paris | Paris Quartets |  | 1730/1738 | cham | e top
+wasser | Wassermusik (Hamburger Ebb' und Flut) | TWV 55:C3 | 1723 | orch | e top baroquedance programme nature
 ```
 
 ### Jean-Philippe Rameau (`rameau`)
@@ -488,9 +490,9 @@ wasser | Wassermusik (Hamburger Ebb' und Flut) | TWV 55:C3 | 1723 | orch | baroq
 clavecin | Pièces de clavecin |  | 1706–28 | key | e top baroquedance
 enharmonique | L'Enharmonique |  | 1728 | key | 
 hippolyte | Hippolyte et Aricie |  | 1733 | opera | e top opera
-indes | Les Indes galantes |  | 1735 | opera | opera ballet
-platee | Platée |  | 1745 | opera | opera
-boreades | Les Boréades |  | 1763 | opera | opera
+indes | Les Indes galantes |  | 1735 | opera | e top opera ballet
+platee | Platée |  | 1745 | opera | e top opera
+boreades | Les Boréades |  | 1763 | opera | e top opera
 ```
 
 ### Johann Sebastian Bach (`bach`)
@@ -572,11 +574,11 @@ fugues | Six Fugues or Voluntarys | HWV 605–610 | 1735 | key | fugue
 
 ```
 sonatas | Keyboard Sonatas | K. 1–555 | 1738–57 | key | e top
-k141 | Sonata in D minor | K. 141 |  | key | virtuoso
+k141 | Sonata in D minor | K. 141 |  | key | e top virtuoso
 k30 | Sonata in G minor (“Cat's Fugue”) | K. 30 | 1738 | key | fugue
-k87 | Sonata in B minor | K. 87 |  | key | 
-k466 | Sonata in F minor | K. 466 |  | key | 
-k380 | Sonata in E | K. 380 |  | key | 
+k87 | Sonata in B minor | K. 87 |  | key | e top
+k466 | Sonata in F minor | K. 466 |  | key | e top
+k380 | Sonata in E | K. 380 |  | key | e top
 k9 | Sonata in D minor (“Pastorale”) | K. 9 | 1738 | key | 
 ```
 
@@ -636,11 +638,11 @@ rondeau | Suite de symphonies: Rondeau |  | 1729 | orch | e top screen
 ### Carl Philipp Emanuel Bach (`cpebach`)
 
 ```
-wq67 | Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”) | Wq 67 | 1787 | key | 
-wq23 | Harpsichord Concerto in D minor | Wq 23 | 1748 | conc | 
-magnificat | Magnificat | Wq 215 | 1749 | chor | fugue sacred
+wq67 | Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”) | Wq 67 | 1787 | key | e top
+wq23 | Harpsichord Concerto in D minor | Wq 23 | 1748 | conc | e top
+magnificat | Magnificat | Wq 215 | 1749 | chor | e top fugue sacred
 hamburg | Hamburg Symphonies | Wq 182 | 1773 | orch | e top
-kenner | Sonatas for Connoisseurs and Amateurs | Wq 55–61 | 1779–87 | key | 
+kenner | Sonatas for Connoisseurs and Amateurs | Wq 55–61 | 1779–87 | key | e top
 solfeggietto | Solfeggietto in C minor | H. 220 | 1766 | key | 
 ```
 
@@ -648,7 +650,7 @@ solfeggietto | Solfeggietto in C minor | H. 220 | 1766 | key |
 
 ```
 orfeo | Orfeo ed Euridice |  | 1762 | opera | e top opera
-iphigenie | Iphigénie en Tauride |  | 1779 | opera | opera
+iphigenie | Iphigénie en Tauride |  | 1779 | opera | e top opera
 ```
 
 ### Joseph Haydn (`haydn`)
@@ -869,8 +871,8 @@ symphony | Symphony in D |  | c. 1824 | orch |
 
 ```
 caprices | 24 Caprices for solo violin | Op. 1 | 1802–17 | inst | e top virtuoso
-vc1 | Violin Concerto No. 1 in D | Op. 6 | c. 1817 | conc | virtuoso
-vc2 | Violin Concerto No. 2 in B minor (“La Campanella”) | Op. 7 | 1826 | conc | virtuoso
+vc1 | Violin Concerto No. 1 in D | Op. 6 | c. 1817 | conc | e top virtuoso
+vc2 | Violin Concerto No. 2 in B minor (“La Campanella”) | Op. 7 | 1826 | conc | e top virtuoso
 ```
 
 ### Louis Spohr (`spohr`)
@@ -889,8 +891,8 @@ nocturnes | Nocturnes |  | 1812–36 | key | e top
 
 ```
 freischutz | Der Freischütz |  | 1821 | opera | e top opera
-clarinet1 | Clarinet Concerto No. 1 in F minor | Op. 73 | 1811 | conc | 
-invitation | Invitation to the Dance | Op. 65 | 1819 | key | waltz programme
+clarinet1 | Clarinet Concerto No. 1 in F minor | Op. 73 | 1811 | conc | e top
+invitation | Invitation to the Dance | Op. 65 | 1819 | key | e top waltz programme
 ```
 
 ### Carl Czerny (`czerny`)
@@ -909,11 +911,11 @@ huguenots | Les Huguenots |  | 1836 | opera | e top opera
 
 ```
 barbiere | Il barbiere di Siviglia |  | 1816 | opera | e top opera
-cenerentola | La Cenerentola |  | 1817 | opera | opera
+cenerentola | La Cenerentola |  | 1817 | opera | e top opera
 tell | Guillaume Tell: Overture |  | 1829 | orch | e top opera programme nature screen
-italiana | L'italiana in Algeri |  | 1813 | opera | opera
+italiana | L'italiana in Algeri |  | 1813 | opera | e top opera
 gazza | La gazza ladra: Overture |  | 1817 | orch | opera screen
-stabat | Stabat Mater |  | 1841 | chor | fugue sacred lament
+stabat | Stabat Mater |  | 1841 | chor | e top fugue sacred lament
 petite | Petite messe solennelle |  | 1863 | chor | fugue sacred
 ```
 
@@ -938,10 +940,10 @@ sym8 | Symphony No. 8 in B minor (“Unfinished”) | D. 759 | 1822 | orch | e t
 sym9 | Symphony No. 9 in C (“Great”) | D. 944 | 1826 | orch | e
 sym5 | Symphony No. 5 in B♭ | D. 485 | 1816 | orch | 
 quintet | String Quintet in C | D. 956 | 1828 | cham | e top
-death | String Quartet No. 14 in D minor (“Death and the Maiden”) | D. 810 | 1824 | cham | e top
+death | String Quartet No. 14 in D minor (“Death and the Maiden”) | D. 810 | 1824 | cham | e top variations
 rosamunde | String Quartet No. 13 in A minor (“Rosamunde”) | D. 804 | 1824 | cham | 
 d887 | String Quartet No. 15 in G | D. 887 | 1826 | cham | 
-trout | Piano Quintet in A (“Trout”) | D. 667 | 1819 | cham | e
+trout | Piano Quintet in A (“Trout”) | D. 667 | 1819 | cham | e variations
 trio2 | Piano Trio No. 2 in E♭ | D. 929 | 1827 | cham | screen
 trio1 | Piano Trio No. 1 in B♭ | D. 898 | 1827 | cham | 
 octet | Octet in F | D. 803 | 1824 | cham | 
@@ -961,21 +963,21 @@ mass6 | Mass No. 6 in E♭ | D. 950 | 1828 | chor | fugue sacred
 
 ```
 lucia | Lucia di Lammermoor |  | 1835 | opera | e top opera
-elisir | L'elisir d'amore |  | 1832 | opera | opera
-pasquale | Don Pasquale |  | 1843 | opera | opera
-fille | La fille du régiment |  | 1840 | opera | opera
+elisir | L'elisir d'amore |  | 1832 | opera | e top opera
+pasquale | Don Pasquale |  | 1843 | opera | e top opera
+fille | La fille du régiment |  | 1840 | opera | e top opera
 ```
 
 ### Hector Berlioz (`berlioz`)
 
 ```
 fantastique | Symphonie fantastique | Op. 14 | 1830 | orch | e top programme
-harold | Harold en Italie | Op. 16 | 1834 | conc | programme
+harold | Harold en Italie | Op. 16 | 1834 | conc | e top programme
 romeo | Roméo et Juliette | Op. 17 | 1839 | chor | programme
-nuits | Les nuits d'été | Op. 7 | 1841 | song | e
+nuits | Les nuits d'été | Op. 7 | 1841 | song | e top
 damnation | La damnation de Faust | Op. 24 | 1846 | chor | programme
 troyens | Les Troyens |  | 1858 | opera | e top opera
-requiem | Grande messe des morts (Requiem) | Op. 5 | 1837 | chor | sacred lament
+requiem | Grande messe des morts (Requiem) | Op. 5 | 1837 | chor | e top sacred lament
 carnaval | Le carnaval romain | Op. 9 | 1844 | orch | opera tarantella
 ```
 
@@ -1110,7 +1112,7 @@ pc2 | Piano Concerto No. 2 in A | S. 125 | 1839/1861 | conc |
 totentanz | Totentanz | S. 126 | 1849/1859 | conc | variations virtuoso
 faust | A Faust Symphony | S. 108 | 1857 | orch | programme
 preludes | Les préludes | S. 97 | 1854 | orch | programme
-bach | Fantasy and Fugue on B-A-C-H | S. 529 | 1855/1870 | key | e fugue
+bach | Fantasy and Fugue on B-A-C-H | S. 260 / S. 529 | 1855/1870 | key | e fugue
 adnos | Fantasy and Fugue on “Ad nos, ad salutarem undam” | S. 259 | 1850 | key | fugue opera
 weinen | Variations on “Weinen, Klagen, Sorgen, Zagen” | S. 180 | 1862 | key | variations lament
 nuages | Nuages gris | S. 199 | 1881 | key | 
@@ -1134,8 +1136,8 @@ banjo | The Banjo | Op. 15 | 1855 | key | e top virtuoso
 
 ```
 norma | Norma |  | 1831 | opera | e top opera
-sonnambula | La sonnambula |  | 1831 | opera | opera
-puritani | I puritani |  | 1835 | opera | opera
+sonnambula | La sonnambula |  | 1831 | opera | e top opera
+puritani | I puritani |  | 1835 | opera | e top opera
 ```
 
 ### Richard Wagner (`wagner`)
@@ -1149,7 +1151,7 @@ parsifal | Parsifal |  | 1882 | opera | e top opera
 lohengrin | Lohengrin |  | 1850 | opera | opera
 tannhauser | Tannhäuser |  | 1845 | opera | opera
 hollander | Der fliegende Holländer |  | 1843 | opera | opera nature
-idyll | Siegfried Idyll |  | 1870 | orch | 
+idyll | Siegfried Idyll |  | 1870 | orch | e top
 wesendonck | Wesendonck Lieder |  | 1858 | song | 
 ```
 
@@ -1177,16 +1179,16 @@ quartet | String Quartet in E minor |  | 1873 | cham | fugue
 
 ```
 faust | Faust |  | 1859 | opera | e top opera
-avemaria | Ave Maria (on Bach's Prelude in C) |  | 1859 | song | sacred
-romeo | Roméo et Juliette |  | 1867 | opera | opera
-marionette | Funeral March of a Marionette |  | 1872 | orch | programme screen
+avemaria | Ave Maria (on Bach's Prelude in C) |  | 1859 | song | e top sacred
+romeo | Roméo et Juliette |  | 1867 | opera | e top opera
+marionette | Funeral March of a Marionette |  | 1872 | orch | e top programme screen
 ```
 
 ### Jacques Offenbach (`offenbach`)
 
 ```
 hoffmann | Les contes d'Hoffmann |  | 1881 | opera | e top opera
-orphee | Orphée aux enfers |  | 1858 | opera | opera
+orphee | Orphée aux enfers |  | 1858 | opera | e top opera
 ```
 
 ### César Franck (`franck`)
@@ -1196,8 +1198,8 @@ sonata | Violin Sonata in A |  | 1886 | cham | e top fugue
 pcf | Prélude, Choral et Fugue | FWV 21 | 1884 | key | e top fugue
 op18 | Prélude, Fugue et Variation | Op. 18 | 1862 | key | fugue variations
 symphony | Symphony in D minor |  | 1888 | orch | e top
-variations | Variations symphoniques |  | 1885 | conc | variations
-quintet | Piano Quintet in F minor |  | 1879 | cham | 
+variations | Variations symphoniques |  | 1885 | conc | e top variations
+quintet | Piano Quintet in F minor |  | 1879 | cham | e top
 chorals | Three Chorales for organ |  | 1890 | key | 
 panis | Panis angelicus |  | 1872 | song | sacred
 ```
@@ -1212,15 +1214,15 @@ espagnole | Symphonie espagnole | Op. 21 | 1874 | conc | e top
 
 ```
 vlast | Má vlast (incl. Vltava) |  | 1874–79 | orch | e top programme nature folk
-bride | The Bartered Bride |  | 1866 | opera | opera folk
-quartet1 | String Quartet No. 1 (“From My Life”) |  | 1876 | cham | programme
+bride | The Bartered Bride |  | 1866 | opera | e top opera folk
+quartet1 | String Quartet No. 1 (“From My Life”) |  | 1876 | cham | e top programme
 ```
 
 ### Anton Bruckner (`bruckner`)
 
 ```
 sym4 | Symphony No. 4 in E♭ (“Romantic”) | WAB 104 | 1874/1880 | orch | e top nature
-sym5 | Symphony No. 5 in B♭ | WAB 105 | 1876 | orch | e fugue
+sym5 | Symphony No. 5 in B♭ | WAB 105 | 1876 | orch | e top fugue
 sym7 | Symphony No. 7 in E | WAB 107 | 1883 | orch | e top lament
 sym8 | Symphony No. 8 in C minor | WAB 108 | 1890 | orch | e top
 sym9 | Symphony No. 9 in D minor | WAB 109 | 1896 | orch | e top
@@ -1236,9 +1238,9 @@ mass2 | Mass No. 2 in E minor | WAB 27 | 1866 | chor | sacred
 ```
 danube | The Blue Danube | Op. 314 | 1867 | orch | e top waltz screen
 fledermaus | Die Fledermaus |  | 1874 | opera | e top opera
-emperor | Emperor Waltz | Op. 437 | 1889 | orch | waltz
-woods | Tales from the Vienna Woods | Op. 325 | 1868 | orch | waltz
-tritsch | Tritsch-Tratsch-Polka | Op. 214 | 1858 | orch | polka
+emperor | Emperor Waltz | Op. 437 | 1889 | orch | e top waltz
+woods | Tales from the Vienna Woods | Op. 325 | 1868 | orch | e top waltz
+tritsch | Tritsch-Tratsch-Polka | Op. 214 | 1858 | orch | e top polka
 ```
 
 ### Johannes Brahms (`brahms`)
@@ -1284,9 +1286,9 @@ geistliches | Geistliches Lied | Op. 30 | 1856 | chor | fugue sacred
 
 ```
 polovtsian | Polovtsian Dances (Prince Igor) |  | 1869–87 | opera | e top opera dance
-quartet2 | String Quartet No. 2 in D |  | 1881 | cham | 
-steppes | In the Steppes of Central Asia |  | 1880 | orch | programme nature
-sym2 | Symphony No. 2 in B minor |  | 1876 | orch | 
+quartet2 | String Quartet No. 2 in D |  | 1881 | cham | e top
+steppes | In the Steppes of Central Asia |  | 1880 | orch | e top programme nature
+sym2 | Symphony No. 2 in B minor |  | 1876 | orch | e top
 ```
 
 ### Amilcare Ponchielli (`ponchielli`)
@@ -1306,13 +1308,13 @@ vc2 | Violin Concerto No. 2 in D minor | Op. 22 | 1862 | conc | e top
 ```
 organ | Symphony No. 3 in C minor (“Organ”) | Op. 78 | 1886 | orch | e top
 carnival | The Carnival of the Animals |  | 1886 | cham | e top programme nature
-macabre | Danse macabre | Op. 40 | 1874 | orch | programme waltz
+macabre | Danse macabre | Op. 40 | 1874 | orch | e top programme waltz
 pc2 | Piano Concerto No. 2 in G minor | Op. 22 | 1868 | conc | e top
 pc5 | Piano Concerto No. 5 in F (“Egyptian”) | Op. 103 | 1896 | conc | 
 cello1 | Cello Concerto No. 1 in A minor | Op. 33 | 1872 | conc | 
 rondo | Introduction and Rondo capriccioso | Op. 28 | 1863 | conc | virtuoso
 vc3 | Violin Concerto No. 3 in B minor | Op. 61 | 1880 | conc | 
-samson | Samson et Dalila |  | 1877 | opera | opera
+samson | Samson et Dalila |  | 1877 | opera | e top opera
 clarinet | Clarinet Sonata | Op. 167 | 1921 | cham | 
 ```
 
@@ -1341,10 +1343,10 @@ kolnidrei | Kol Nidrei | Op. 47 | 1880 | conc | sacred variations
 
 ```
 carmen | Carmen |  | 1875 | opera | e top opera
-pecheurs | Les pêcheurs de perles |  | 1863 | opera | opera
-arlesienne | L'Arlésienne Suites |  | 1872 | orch | folk
-symphony | Symphony in C |  | 1855 | orch | 
-jeux | Jeux d'enfants | Op. 22 | 1871 | key | 
+pecheurs | Les pêcheurs de perles |  | 1863 | opera | e top opera
+arlesienne | L'Arlésienne Suites |  | 1872 | orch | e top folk
+symphony | Symphony in C |  | 1855 | orch | e top
+jeux | Jeux d'enfants | Op. 22 | 1871 | key | e top
 ```
 
 ### Modest Mussorgsky (`mussorgsky`)
@@ -1352,10 +1354,10 @@ jeux | Jeux d'enfants | Op. 22 | 1871 | key |
 ```
 pictures | Pictures at an Exhibition |  | 1874 | key | e top programme
 picturesravel | Pictures at an Exhibition (orch. Ravel) |  | 1922 | orch | e programme
-baldmountain | Night on Bald Mountain |  | 1867 | orch | programme screen
+baldmountain | Night on Bald Mountain |  | 1867 | orch | e top programme screen
 boris | Boris Godunov |  | 1869/1872 | opera | e top opera
-khovanshchina | Khovanshchina |  | 1880 | opera | opera
-songsdeath | Songs and Dances of Death |  | 1877 | song | 
+khovanshchina | Khovanshchina |  | 1880 | opera | e top opera
+songsdeath | Songs and Dances of Death |  | 1877 | song | e top
 ```
 
 ### Pyotr Ilyich Tchaikovsky (`tchaikovsky`)
@@ -1412,7 +1414,7 @@ humoresque | Humoresque in G♭ | Op. 101 No. 7 | 1894 | key |
 ### Jules Massenet (`massenet`)
 
 ```
-thais | Thaïs: Méditation |  | 1894 | opera | opera
+thais | Thaïs: Méditation |  | 1894 | opera | e top opera
 werther | Werther |  | 1892 | opera | e top opera
 manon | Manon |  | 1884 | opera | e top opera
 ```
@@ -1429,10 +1431,10 @@ pinafore | H.M.S. Pinafore |  | 1878 | opera | e top opera
 ```
 pc | Piano Concerto in A minor | Op. 16 | 1868 | conc | e top
 peergynt | Peer Gynt Suites | Opp. 46 & 55 | 1888/1891 | orch | e top programme nature
-holberg | Holberg Suite | Op. 40 | 1884 | orch | baroquedance
+holberg | Holberg Suite | Op. 40 | 1884 | orch | e top baroquedance
 lyric | Lyric Pieces |  | 1867–1901 | key | e top
 ballade | Ballade in G minor | Op. 24 | 1876 | key | variations folk
-vsonata3 | Violin Sonata No. 3 in C minor | Op. 45 | 1887 | cham | 
+vsonata3 | Violin Sonata No. 3 in C minor | Op. 45 | 1887 | cham | e top
 ```
 
 ### Charles-Marie Widor (`widor`)
@@ -1445,10 +1447,10 @@ toccata | Organ Symphony No. 5 (Toccata) | Op. 42 No. 1 | 1879 | key | e top
 
 ```
 scheherazade | Scheherazade | Op. 35 | 1888 | orch | e top programme
-capriccio | Capriccio espagnol | Op. 34 | 1887 | orch | spanish
-easter | Russian Easter Festival Overture | Op. 36 | 1888 | orch | sacred
-bumblebee | Flight of the Bumblebee |  | 1900 | orch | opera virtuoso nature
-cockerel | The Golden Cockerel |  | 1907 | opera | opera
+capriccio | Capriccio espagnol | Op. 34 | 1887 | orch | e top spanish
+easter | Russian Easter Festival Overture | Op. 36 | 1888 | orch | e top sacred
+bumblebee | Flight of the Bumblebee |  | 1900 | orch | e top opera virtuoso nature
+cockerel | The Golden Cockerel |  | 1907 | opera | e top opera
 ```
 
 ### Pablo de Sarasate (`sarasate`)
@@ -1464,15 +1466,15 @@ carmen | Carmen Fantasy | Op. 25 | 1883 | conc | virtuoso opera
 
 ```
 requiem | Requiem | Op. 48 | 1888/1900 | chor | e top sacred lament
-pavane | Pavane | Op. 50 | 1887 | orch | renaissancedance
-elegie | Élégie for cello | Op. 24 | 1880 | cham | lament
+pavane | Pavane | Op. 50 | 1887 | orch | e top renaissancedance
+elegie | Élégie for cello | Op. 24 | 1880 | cham | e top lament
 reve | Après un rêve | Op. 7 No. 1 | c. 1877 | song | 
 clairdelune | Clair de lune (song) | Op. 46 No. 2 | 1887 | song | 
 cantique | Cantique de Jean Racine | Op. 11 | 1865 | chor | sacred
 pelleas | Pelléas et Mélisande Suite (with Sicilienne) | Op. 80 | 1898 | orch | 
-quartet1 | Piano Quartet No. 1 in C minor | Op. 15 | 1879 | cham | e
+quartet1 | Piano Quartet No. 1 in C minor | Op. 15 | 1879 | cham | e top
 vsonata1 | Violin Sonata No. 1 in A | Op. 13 | 1876 | cham | 
-nocturnes | Nocturnes |  | 1875–1921 | key | 
+nocturnes | Nocturnes |  | 1875–1921 | key | e top
 dolly | Dolly Suite | Op. 56 | 1894–97 | key | 
 bonne | La bonne chanson | Op. 61 | 1894 | song | 
 ```
@@ -1537,10 +1539,10 @@ damascus | John of Damascus | Op. 1 | 1884 | chor | fugue sacred
 ```
 enigma | Enigma Variations | Op. 36 | 1899 | orch | e top variations programme
 cello | Cello Concerto in E minor | Op. 85 | 1919 | conc | e top
-vc | Violin Concerto in B minor | Op. 61 | 1910 | conc | 
+vc | Violin Concerto in B minor | Op. 61 | 1910 | conc | e top
 pomp | Pomp and Circumstance March No. 1 | Op. 39 | 1901 | orch | 
 sym1 | Symphony No. 1 in A♭ | Op. 55 | 1908 | orch | 
-intro | Introduction and Allegro for strings | Op. 47 | 1905 | orch | fugue
+intro | Introduction and Allegro for strings | Op. 47 | 1905 | orch | e top fugue
 gerontius | The Dream of Gerontius | Op. 38 | 1900 | chor | e top sacred
 seapictures | Sea Pictures | Op. 37 | 1899 | song | nature
 serenade | Serenade for Strings in E minor | Op. 20 | 1892 | orch | 
@@ -1574,7 +1576,7 @@ boheme | La bohème |  | 1896 | opera | e top opera
 tosca | Tosca |  | 1900 | opera | e top opera
 butterfly | Madama Butterfly |  | 1904 | opera | e top opera
 turandot | Turandot |  | 1926 | opera | e top opera
-schicchi | Gianni Schicchi |  | 1918 | opera | opera
+schicchi | Gianni Schicchi |  | 1918 | opera | e top opera
 lescaut | Manon Lescaut |  | 1893 | opera | opera
 fanciulla | La fanciulla del West |  | 1910 | opera | opera
 crisantemi | Crisantemi |  | 1890 | cham | lament
@@ -1610,15 +1612,15 @@ wunderhorn | Des Knaben Wunderhorn |  | 1892–1901 | song | folk
 
 ```
 italienisches | Italienisches Liederbuch |  | 1890–96 | song | e top
-morike | Mörike-Lieder |  | 1888 | song | 
-serenade | Italian Serenade |  | 1887 | cham | 
+morike | Mörike-Lieder |  | 1888 | song | e top
+serenade | Italian Serenade |  | 1887 | cham | e top
 ```
 
 ### Isaac Albéniz (`albeniz`)
 
 ```
 iberia | Iberia |  | 1905–08 | key | e top folk virtuoso
-asturias | Asturias (Leyenda) | Op. 47 No. 5 | 1892 | key | folk
+asturias | Asturias (Leyenda) | Op. 232 No. 1 | 1892 | key | e top folk
 ```
 
 ### Edward MacDowell (`macdowell`)
@@ -1637,8 +1639,8 @@ trio1 | Piano Trio No. 1 in D minor | Op. 32 | 1894 | cham | e top lament
 
 ```
 cuckoo | On Hearing the First Cuckoo in Spring |  | 1912 | orch | e top folk nature
-brigg | Brigg Fair |  | 1907 | orch | variations folk
-paradise | The Walk to the Paradise Garden |  | 1907 | orch | opera
+brigg | Brigg Fair |  | 1907 | orch | e top variations folk
+paradise | The Walk to the Paradise Garden |  | 1907 | orch | e top opera
 ```
 
 ### Pietro Mascagni (`mascagni`)
@@ -1687,9 +1689,9 @@ seasons | The Seasons | Op. 67 | 1899 | orch | e top ballet nature
 ```
 sym4 | Symphony No. 4 (“The Inextinguishable”) | Op. 29 | 1916 | orch | e top
 sym5 | Symphony No. 5 | Op. 50 | 1922 | orch | e top fugue
-sym3 | Symphony No. 3 (“Sinfonia espansiva”) | Op. 27 | 1911 | orch | 
-quintet | Wind Quintet | Op. 43 | 1922 | cham | 
-clarinet | Clarinet Concerto | Op. 57 | 1928 | conc | 
+sym3 | Symphony No. 3 (“Sinfonia espansiva”) | Op. 27 | 1911 | orch | e top
+quintet | Wind Quintet | Op. 43 | 1922 | cham | e top
+clarinet | Clarinet Concerto | Op. 57 | 1928 | conc | e top
 ```
 
 ### Jean Sibelius (`sibelius`)
@@ -1776,11 +1778,11 @@ seejungfrau | Die Seejungfrau |  | 1903 | orch | programme
 
 ```
 sonata5 | Piano Sonata No. 5 | Op. 53 | 1907 | key | e top
-sonata9 | Piano Sonata No. 9 (“Black Mass”) | Op. 68 | 1913 | key | 
+sonata9 | Piano Sonata No. 9 (“Black Mass”) | Op. 68 | 1913 | key | e top
 etude812 | Étude in D♯ minor | Op. 8 No. 12 | 1894 | key | e top virtuoso
-ecstasy | Poem of Ecstasy | Op. 54 | 1908 | orch | 
+ecstasy | Poem of Ecstasy | Op. 54 | 1908 | orch | e top
 prometheus | Prometheus: The Poem of Fire | Op. 60 | 1910 | orch | 
-flamme | Vers la flamme | Op. 72 | 1914 | key | 
+flamme | Vers la flamme | Op. 72 | 1914 | key | e top
 pc | Piano Concerto in F♯ minor | Op. 20 | 1896 | conc | 
 preludes | 24 Preludes | Op. 11 | 1888–96 | key | 
 ```
@@ -1795,12 +1797,12 @@ midsommar | Swedish Rhapsody No. 1 (“Midsommarvaka”) | Op. 19 | 1903 | orch 
 
 ```
 op81 | Variations and Fugue on a Theme of J.S. Bach | Op. 81 | 1904 | key | e top fugue variations
-op134 | Variations and Fugue on a Theme of Telemann | Op. 134 | 1914 | key | fugue variations
+op134 | Variations and Fugue on a Theme of Telemann | Op. 134 | 1914 | key | e top fugue variations
 op132 | Variations and Fugue on a Theme of Mozart | Op. 132 | 1914 | orch | e top fugue variations
 op46 | Fantasia and Fugue on B-A-C-H | Op. 46 | 1900 | key | e top fugue
 op40 | Chorale Fantasia “Wie schön leuchtet der Morgenstern” | Op. 40 No. 1 | 1899 | key | fugue sacred
 op127 | Introduction, Passacaglia and Fugue in E minor | Op. 127 | 1913 | key | fugue variations
-op100 | Variations and Fugue on a Theme of Hiller | Op. 100 | 1907 | orch | fugue variations
+op100 | Variations and Fugue on a Theme of Hiller | Op. 100 | 1907 | orch | e top fugue variations
 op131c | Suites for solo cello | Op. 131c | 1915 | inst | baroquedance
 ```
 
@@ -1884,10 +1886,10 @@ skazki | Fairy Tales (Skazki) |  | 1905–29 | key |
 sinfonietta | Sinfonietta |  | 1926 | orch | e top
 jenufa | Jenůfa |  | 1904 | opera | e top opera folk
 katya | Káťa Kabanová |  | 1921 | opera | opera
-vixen | The Cunning Little Vixen |  | 1924 | opera | opera nature
+vixen | The Cunning Little Vixen |  | 1924 | opera | e top opera nature
 quartet1 | String Quartet No. 1 (“Kreutzer Sonata”) |  | 1923 | cham | programme
 quartet2 | String Quartet No. 2 (“Intimate Letters”) |  | 1928 | cham | e top programme
-glagolitic | Glagolitic Mass |  | 1926 | chor | sacred folk
+glagolitic | Glagolitic Mass |  | 1926 | chor | e top sacred folk
 path | On an Overgrown Path |  | 1900–11 | key | lament
 mists | In the Mists |  | 1912 | key | 
 sonata | Piano Sonata 1.X.1905 |  | 1905 | key | lament
@@ -1921,10 +1923,10 @@ syrinx | Syrinx |  | 1913 | inst |
 
 ```
 gymnopedies | Gymnopédies |  | 1888 | key | e top
-gnossiennes | Gnossiennes |  | 1890 | key | 
-vexations | Vexations |  | c. 1893 | key | 
-parade | Parade |  | 1917 | orch | ballet
-jetveux | Je te veux |  | 1897 | song | waltz
+gnossiennes | Gnossiennes |  | 1890 | key | e top
+vexations | Vexations |  | c. 1893 | key | e top
+parade | Parade |  | 1917 | orch | e top ballet
+jetveux | Je te veux |  | 1897 | song | e top waltz
 ```
 
 ### Albert Roussel (`roussel`)
@@ -1940,9 +1942,9 @@ tallis | Fantasia on a Theme by Thomas Tallis |  | 1910 | orch | e top
 lark | The Lark Ascending |  | 1920 | conc | e top programme nature
 sym5 | Symphony No. 5 in D |  | 1943 | orch | e top
 sea | A Sea Symphony |  | 1910 | chor | nature
-london | A London Symphony |  | 1913 | orch | programme
+london | A London Symphony |  | 1913 | orch | e top programme
 sym4 | Symphony No. 4 in F minor |  | 1934 | orch | fugue
-dives | Five Variants of Dives and Lazarus |  | 1939 | orch | folk variations
+dives | Five Variants of Dives and Lazarus |  | 1939 | orch | e top folk variations
 greensleeves | Fantasia on Greensleeves |  | 1934 | orch | folk
 folksong | English Folk Song Suite |  | 1923 | orch | folk
 serenade | Serenade to Music |  | 1938 | chor | 
@@ -1953,9 +1955,9 @@ mass | Mass in G minor |  | 1922 | chor | sacred
 
 ```
 planets | The Planets | Op. 32 | 1916 | orch | e top programme
-stpaul | St Paul's Suite | Op. 29 No. 2 | 1913 | orch | folk
-egdon | Egdon Heath | Op. 47 | 1927 | orch | nature
-hymn | The Hymn of Jesus | Op. 37 | 1917 | chor | sacred
+stpaul | St Paul's Suite | Op. 29 No. 2 | 1913 | orch | e top folk
+egdon | Egdon Heath | Op. 47 | 1927 | orch | e top nature
+hymn | The Hymn of Jesus | Op. 37 | 1917 | chor | e top sacred
 ```
 
 ### Arnold Schoenberg (`schoenberg`)
@@ -1963,25 +1965,25 @@ hymn | The Hymn of Jesus | Op. 37 | 1917 | chor | sacred
 ```
 verklarte | Verklärte Nacht | Op. 4 | 1899 | cham | e top programme nature
 pierrot | Pierrot lunaire | Op. 21 | 1912 | song | e top fugue
-gurre | Gurre-Lieder |  | 1911 | chor | 
-op16 | Five Pieces for Orchestra | Op. 16 | 1909 | orch | 
+gurre | Gurre-Lieder |  | 1911 | chor | e top
+op16 | Five Pieces for Orchestra | Op. 16 | 1909 | orch | e top
 op25 | Suite for Piano | Op. 25 | 1923 | key | baroquedance
 op31 | Variations for Orchestra | Op. 31 | 1928 | orch | variations
 survivor | A Survivor from Warsaw | Op. 46 | 1947 | chor | lament
 moses | Moses und Aron |  | 1932 | opera | opera
 quartet2 | String Quartet No. 2 | Op. 10 | 1908 | cham | 
 op19 | Six Little Piano Pieces | Op. 19 | 1911 | key | 
-chamber1 | Chamber Symphony No. 1 | Op. 9 | 1906 | orch | 
+chamber1 | Chamber Symphony No. 1 | Op. 9 | 1906 | orch | e top
 ```
 
 ### Charles Ives (`ives`)
 
 ```
 unanswered | The Unanswered Question |  | 1908 | orch | e top programme
-threeplaces | Three Places in New England |  | 1914 | orch | programme
+threeplaces | Three Places in New England |  | 1914 | orch | e top programme
 concord | Piano Sonata No. 2 (“Concord, Mass., 1840–60”) |  | 1915 | key | e top programme
-sym4 | Symphony No. 4 |  | 1916 | orch | fugue
-centralpark | Central Park in the Dark |  | 1906 | orch | programme
+sym4 | Symphony No. 4 |  | 1916 | orch | e top fugue
+centralpark | Central Park in the Dark |  | 1906 | orch | e top programme
 america | Variations on “America” |  | 1891 | key | variations
 ```
 
@@ -2014,9 +2016,9 @@ sheherazade | Shéhérazade |  | 1903 | song |
 
 ```
 noches | Noches en los jardines de España |  | 1915 | conc | e top nature folk
-amor | El amor brujo |  | 1915 | orch | folk ballet spanish
-sombrero | El sombrero de tres picos |  | 1919 | orch | ballet spanish
-canciones | Siete canciones populares españolas |  | 1914 | song | folk
+amor | El amor brujo |  | 1915 | orch | e top folk ballet spanish
+sombrero | El sombrero de tres picos |  | 1919 | orch | e top ballet spanish
+canciones | Siete canciones populares españolas |  | 1914 | song | e top folk
 ```
 
 ### Ottorino Respighi (`respighi`)
@@ -2052,7 +2054,7 @@ cfo | Concerto for Orchestra | Sz. 116 | 1943 | orch | e top fugue
 mspc | Music for Strings, Percussion and Celesta | Sz. 106 | 1936 | orch | e top fugue screen
 quartets | String Quartets Nos. 1–6 |  | 1909–39 | cham | e top folk
 pc2 | Piano Concerto No. 2 | Sz. 95 | 1931 | conc | 
-pc3 | Piano Concerto No. 3 | Sz. 119 | 1945 | conc | 
+pc3 | Piano Concerto No. 3 | Sz. 119 | 1945 | conc | e top
 vc2 | Violin Concerto No. 2 | Sz. 112 | 1938 | conc | variations
 twopianos | Sonata for Two Pianos and Percussion | Sz. 110 | 1937 | cham | 
 bluebeard | Bluebeard's Castle | Sz. 48 | 1911 | opera | e top opera
@@ -2084,9 +2086,9 @@ sym27 | Symphony No. 27 in C minor | Op. 85 | 1949 | orch | e top
 
 ```
 cello | Sonata for Solo Cello | Op. 8 | 1915 | inst | e top
-hary | Háry János Suite |  | 1926 | orch | folk programme
-galanta | Dances of Galánta |  | 1933 | orch | folk hungarian
-psalmus | Psalmus Hungaricus | Op. 13 | 1923 | chor | sacred
+hary | Háry János Suite |  | 1926 | orch | e top folk programme
+galanta | Dances of Galánta |  | 1933 | orch | e top folk hungarian
+psalmus | Psalmus Hungaricus | Op. 13 | 1923 | chor | e top sacred
 ```
 
 ### Karol Szymanowski (`szymanowski`)
@@ -2107,7 +2109,7 @@ rite | The Rite of Spring |  | 1913 | orch | e top ballet folk
 petrushka | Petrushka |  | 1911 | orch | e top ballet folk
 firebird | The Firebird |  | 1910 | orch | e top ballet folk
 psalms | Symphony of Psalms |  | 1930 | chor | e top fugue sacred
-pulcinella | Pulcinella |  | 1920 | orch | ballet
+pulcinella | Pulcinella |  | 1920 | orch | e top ballet
 histoire | L'histoire du soldat |  | 1918 | cham | programme
 noces | Les noces |  | 1923 | chor | ballet folk
 apollon | Apollon musagète |  | 1928 | orch | ballet
@@ -2126,10 +2128,10 @@ octet | Octet for wind instruments |  | 1923 | cham |
 
 ```
 passacaglia | Passacaglia | Op. 1 | 1908 | orch | e top variations
-op5 | Five Movements for String Quartet | Op. 5 | 1909 | cham | 
-op6 | Six Pieces for Orchestra | Op. 6 | 1909 | orch | lament
+op5 | Five Movements for String Quartet | Op. 5 | 1909 | cham | e top
+op6 | Six Pieces for Orchestra | Op. 6 | 1909 | orch | e top lament
 symphony | Symphony | Op. 21 | 1928 | orch | e top fugue
-op27 | Variations for Piano | Op. 27 | 1936 | key | variations
+op27 | Variations for Piano | Op. 27 | 1936 | key | e top variations
 ricercar | Ricercar a 6 (from Bach's Musical Offering) |  | 1935 | orch | e fugue
 ```
 
@@ -2146,9 +2148,9 @@ density | Density 21.5 |  | 1936 | inst |
 ```
 vc | Violin Concerto (“To the memory of an angel”) |  | 1935 | conc | e top lament
 wozzeck | Wozzeck | Op. 7 | 1925 | opera | e top fugue opera
-lulu | Lulu |  | 1937 | opera | opera
-lyric | Lyric Suite |  | 1926 | cham | programme
-sonata | Piano Sonata | Op. 1 | 1908 | key | 
+lulu | Lulu |  | 1937 | opera | e top opera
+lyric | Lyric Suite |  | 1926 | cham | e top programme
+sonata | Piano Sonata | Op. 1 | 1908 | key | e top
 ```
 
 ### George Butterworth (`butterworth`)
@@ -2161,10 +2163,10 @@ banks | The Banks of Green Willow |  | 1913 | orch | e top folk
 
 ```
 bachianas5 | Bachianas brasileiras No. 5 |  | 1938/1945 | song | e top folk
-bachianas2 | Bachianas brasileiras No. 2 |  | 1930 | orch | programme folk
-bachianas9 | Bachianas brasileiras No. 9 |  | 1945 | orch | fugue
-etudes | Twelve Études for guitar |  | 1929 | inst | virtuoso
-preludes | Five Preludes for guitar |  | 1940 | inst | folk
+bachianas2 | Bachianas brasileiras No. 2 |  | 1930 | orch | e top programme folk
+bachianas9 | Bachianas brasileiras No. 9 |  | 1945 | orch | e top fugue
+etudes | Twelve Études for guitar |  | 1929 | inst | e top virtuoso
+preludes | Five Preludes for guitar |  | 1940 | inst | e top folk
 ```
 
 ### Florence Price (`price`)
@@ -2179,8 +2181,8 @@ pc | Piano Concerto in One Movement |  | 1934 | conc | folk
 
 ```
 double | Double Concerto for Two String Orchestras, Piano and Timpani |  | 1938 | conc | e top
-frescoes | The Frescoes of Piero della Francesca |  | 1955 | orch | programme
-sym6 | Symphony No. 6 (“Fantaisies symphoniques”) |  | 1953 | orch | 
+frescoes | The Frescoes of Piero della Francesca |  | 1955 | orch | e top programme
+sym6 | Symphony No. 6 (“Fantaisies symphoniques”) |  | 1953 | orch | e top
 ```
 
 ### Jacques Ibert (`ibert`)
@@ -2224,7 +2226,7 @@ oracion | La oración del torero | Op. 34 | 1925 | cham | e top programme
 
 ```
 posy | Lincolnshire Posy |  | 1937 | orch | e top folk
-gardens | Country Gardens |  | 1918 | key | folk
+gardens | Country Gardens |  | 1918 | key | e top folk
 ```
 
 ### Agustín Barrios Mangoré (`barrios`)
@@ -2252,8 +2254,8 @@ roidavid | Le roi David |  | 1921 | chor | sacred
 
 ```
 creation | La création du monde | Op. 81 | 1923 | orch | e top fugue ballet
-boeuf | Le bœuf sur le toit | Op. 58 | 1920 | orch | latin
-scaramouche | Scaramouche | Op. 165b | 1937 | key | 
+boeuf | Le bœuf sur le toit | Op. 58 | 1920 | orch | e top latin
+scaramouche | Scaramouche | Op. 165b | 1937 | key | e top
 ```
 
 ### Kaikhosru Shapurji Sorabji (`sorabji`)
@@ -2288,9 +2290,9 @@ malaguena | Malagueña |  | 1928 | key | e top spanish
 ```
 ludus | Ludus Tonalis |  | 1942 | key | e top fugue
 mathis | Mathis der Maler Symphony |  | 1934 | orch | e top opera programme
-metamorphosis | Symphonic Metamorphosis of Themes by Weber |  | 1943 | orch | 
-schwanendreher | Der Schwanendreher |  | 1935 | conc | folk
-kammermusik | Kleine Kammermusik | Op. 24 No. 2 | 1922 | cham | 
+metamorphosis | Symphonic Metamorphosis of Themes by Weber |  | 1943 | orch | e top
+schwanendreher | Der Schwanendreher |  | 1935 | conc | e top folk
+kammermusik | Kleine Kammermusik | Op. 24 No. 2 | 1922 | cham | e top
 ```
 
 ### Carl Orff (`orff`)
@@ -2317,18 +2319,18 @@ totestadt | Die tote Stadt | Op. 12 | 1920 | opera | opera
 ```
 rhapsody | Rhapsody in Blue |  | 1924 | conc | e top screen
 paris | An American in Paris |  | 1928 | orch | e top programme
-concerto | Piano Concerto in F |  | 1925 | conc | 
+concerto | Piano Concerto in F |  | 1925 | conc | e top
 porgy | Porgy and Bess |  | 1935 | opera | e top opera folk
-preludes | Three Preludes |  | 1926 | key | 
+preludes | Three Preludes |  | 1926 | key | e top
 ```
 
 ### Francis Poulenc (`poulenc`)
 
 ```
 gloria | Gloria |  | 1961 | chor | e top sacred
-stabat | Stabat Mater |  | 1951 | chor | sacred lament
-twopianos | Concerto for Two Pianos in D minor |  | 1932 | conc | 
-organ | Organ Concerto in G minor |  | 1938 | conc | e
+stabat | Stabat Mater |  | 1951 | chor | e top sacred lament
+twopianos | Concerto for Two Pianos in D minor |  | 1932 | conc | e top
+organ | Organ Concerto in G minor |  | 1938 | conc | e top
 carmelites | Dialogues des Carmélites |  | 1957 | opera | e top opera sacred
 flute | Sonata for Flute and Piano |  | 1957 | cham | 
 clarinet | Clarinet Sonata |  | 1962 | cham | lament
@@ -2362,10 +2364,10 @@ foundry | Iron Foundry | Op. 19 | 1927 | orch | e top programme
 ```
 appalachian | Appalachian Spring |  | 1944 | orch | e top ballet folk variations
 fanfare | Fanfare for the Common Man |  | 1942 | orch | e top
-rodeo | Rodeo |  | 1942 | orch | ballet folk
-billy | Billy the Kid |  | 1938 | orch | ballet folk
+rodeo | Rodeo |  | 1942 | orch | e top ballet folk
+billy | Billy the Kid |  | 1938 | orch | e top ballet folk
 sym3 | Symphony No. 3 |  | 1946 | orch | 
-clarinet | Clarinet Concerto |  | 1948 | conc | 
+clarinet | Clarinet Concerto |  | 1948 | conc | e top
 variations | Piano Variations |  | 1930 | key | variations
 salon | El Salón México |  | 1936 | orch | latin
 quietcity | Quiet City |  | 1940 | orch | 
@@ -2404,11 +2406,11 @@ suite | Suite (with Toccata) | Op. 5 | 1933 | key |
 
 ```
 belshazzar | Belshazzar's Feast |  | 1931 | chor | e top sacred
-viola | Viola Concerto |  | 1929 | conc | 
+viola | Viola Concerto |  | 1929 | conc | e top
 cello | Cello Concerto |  | 1956 | conc | 
-sym1 | Symphony No. 1 in B♭ minor |  | 1935 | orch | fugue
-crown | Crown Imperial |  | 1937 | orch | 
-facade | Façade |  | 1922 | song | 
+sym1 | Symphony No. 1 in B♭ minor |  | 1935 | orch | e top fugue
+crown | Crown Imperial |  | 1937 | orch | e top
+facade | Façade |  | 1922 | song | e top
 ```
 
 ### Aram Khachaturian (`khachaturian`)
@@ -2486,12 +2488,12 @@ festive | Festive Overture | Op. 96 | 1954 | orch |
 quartet | Quatuor pour la fin du temps |  | 1941 | cham | e top sacred
 turangalila | Turangalîla-Symphonie |  | 1948 | orch | e top
 vingt | Vingt regards sur l'enfant-Jésus |  | 1944 | key | e top sacred
-nativite | La Nativité du Seigneur |  | 1935 | key | sacred
+nativite | La Nativité du Seigneur |  | 1935 | key | e top sacred
 ascension | L'Ascension |  | 1933 | orch | sacred
 oiseaux | Catalogue d'oiseaux |  | 1958 | key | nature
 exspecto | Et exspecto resurrectionem mortuorum |  | 1964 | orch | sacred lament
 canyons | Des canyons aux étoiles… |  | 1974 | orch | nature
-sacrum | O sacrum convivium! |  | 1937 | chor | sacred
+sacrum | O sacrum convivium! |  | 1937 | chor | e top sacred
 exotiques | Oiseaux exotiques |  | 1956 | conc | nature
 ```
 
@@ -2522,8 +2524,8 @@ quartet4 | String Quartet No. 4 |  | 1951 | cham | folk
 adagio | Adagio for Strings | Op. 11 | 1936 | orch | e top lament screen
 vc | Violin Concerto | Op. 14 | 1939 | conc | e top
 knoxville | Knoxville: Summer of 1915 | Op. 24 | 1947 | song | e top
-sonata | Piano Sonata | Op. 26 | 1949 | key | e fugue
-agnus | Agnus Dei |  | 1967 | chor | sacred
+sonata | Piano Sonata | Op. 26 | 1949 | key | e top fugue
+agnus | Agnus Dei |  | 1967 | chor | e top sacred
 cello | Cello Concerto | Op. 22 | 1945 | conc | 
 pc | Piano Concerto | Op. 38 | 1962 | conc | 
 scandal | Overture to The School for Scandal | Op. 5 | 1931 | orch | 
@@ -2534,7 +2536,7 @@ scandal | Overture to The School for Scandal | Op. 5 | 1931 | orch |
 ```
 sonatas | Sonatas and Interludes |  | 1948 | key | e top
 433 | 4′33″ |  | 1952 | key | e top
-landscape | In a Landscape |  | 1948 | key | 
+landscape | In a Landscape |  | 1948 | key | e top
 ```
 
 ### Conlon Nancarrow (`nancarrow`)
@@ -2548,10 +2550,10 @@ studies | Studies for Player Piano |  | 1948–92 | key | e top fugue
 ```
 warrequiem | War Requiem | Op. 66 | 1962 | chor | e top sacred lament
 grimes | Peter Grimes | Op. 33 | 1945 | opera | e top opera
-interludes | Four Sea Interludes | Op. 33a | 1945 | orch | opera programme nature
+interludes | Four Sea Interludes | Op. 33a | 1945 | orch | e top opera programme nature
 guide | The Young Person's Guide to the Orchestra | Op. 34 | 1946 | orch | e top fugue variations
 bridgevar | Variations on a Theme of Frank Bridge | Op. 10 | 1937 | orch | fugue variations
-serenade | Serenade for Tenor, Horn and Strings | Op. 31 | 1943 | song | nature
+serenade | Serenade for Tenor, Horn and Strings | Op. 31 | 1943 | song | e top nature
 ceremony | A Ceremony of Carols | Op. 28 | 1942 | chor | sacred
 simple | Simple Symphony | Op. 4 | 1934 | orch | 
 cellosuites | Cello Suites |  | 1964–71 | inst | 
@@ -2578,11 +2580,11 @@ paganini | Variations on a Theme by Paganini |  | 1941 | key | variations
 ```
 wss | West Side Story |  | 1957 | opera | e top fugue
 dances | Symphonic Dances from West Side Story |  | 1961 | orch | latin
-candide | Candide: Overture |  | 1956 | orch | opera
+candide | Candide: Overture |  | 1956 | orch | e top opera
 chichester | Chichester Psalms |  | 1965 | chor | e top sacred
 riffs | Prelude, Fugue and Riffs |  | 1949 | cham | fugue
-anxiety | Symphony No. 2 (“The Age of Anxiety”) |  | 1949 | conc | programme
-serenade | Serenade after Plato's Symposium |  | 1954 | conc | programme
+anxiety | Symphony No. 2 (“The Age of Anxiety”) |  | 1949 | conc | e top programme
+serenade | Serenade after Plato's Symposium |  | 1954 | conc | e top programme
 ```
 
 ### Mieczysław Weinberg (`weinberg`)
@@ -2622,9 +2624,9 @@ danzas | Danzas argentinas | Op. 2 | 1937 | key | latin folk
 ```
 nonino | Adiós Nonino |  | 1959 | cham | e top tango lament
 libertango | Libertango |  | 1974 | cham | e top tango
-estaciones | Las cuatro estaciones porteñas |  | 1965–70 | cham | tango programme nature
-oblivion | Oblivion |  | 1982 | cham | tango
-fuga | Fuga y misterio |  | 1968 | cham | fugue tango
+estaciones | Las cuatro estaciones porteñas |  | 1965–70 | cham | e top tango programme nature
+oblivion | Oblivion |  | 1982 | cham | e top tango
+fuga | Fuga y misterio |  | 1968 | cham | e top fugue tango
 ```
 
 ### Iannis Xenakis (`xenakis`)
@@ -2646,7 +2648,7 @@ lontananza | La lontananza nostalgica utopica futura |  | 1988 | inst | e top
 ```
 atmospheres | Atmosphères |  | 1961 | orch | e top screen
 lux | Lux aeterna |  | 1966 | chor | e top fugue sacred screen
-requiem | Requiem |  | 1965 | chor | fugue sacred lament screen
+requiem | Requiem |  | 1965 | chor | e top fugue sacred lament screen
 etudes | Études for piano |  | 1985–2001 | key | e top virtuoso
 ricercata | Musica ricercata |  | 1953 | key | e top fugue
 lontano | Lontano |  | 1967 | orch | screen

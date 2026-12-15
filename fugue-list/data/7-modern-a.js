@@ -3,10 +3,10 @@ ERA("modern", [
   ["sinfonietta", "Sinfonietta", "", "1926", "orch", "e top", "Opens and closes with a fanfare for 13 extra brass players.", ["Charles Mackerras · Vienna Philharmonic", "Rafael Kubelík"]],
   ["jenufa", "Jenůfa", "", "1904", "opera", "e top opera folk", "A village tragedy of infanticide and forgiveness.", ["Charles Mackerras"]],
   ["katya", "Káťa Kabanová", "", "1921", "opera", "opera", "A young wife suffocating in a provincial town on the Volga.", ["Charles Mackerras"]],
-  ["vixen", "The Cunning Little Vixen", "", "1924", "opera", "opera nature", "A fox's life and death in the forest, and the cycle of nature.", ["Charles Mackerras"]],
+  ["vixen", "The Cunning Little Vixen", "", "1924", "opera", "e top opera nature", "A fox's life and death in the forest, and the cycle of nature.", ["Charles Mackerras"]],
   ["quartet1", "String Quartet No. 1 (“Kreutzer Sonata”)", "", "1923", "cham", "programme", "Inspired by Tolstoy's novella of jealousy and murder.", []],
   ["quartet2", "String Quartet No. 2 (“Intimate Letters”)", "", "1928", "cham", "e top programme", "A musical love letter to Kamila Stösslová, 38 years his junior.", []],
-  ["glagolitic", "Glagolitic Mass", "", "1926", "chor", "sacred folk", "A pagan-sounding Mass in Old Church Slavonic, with a wild organ solo.", []],
+  ["glagolitic", "Glagolitic Mass", "", "1926", "chor", "e top sacred folk", "A pagan-sounding Mass in Old Church Slavonic, with a wild organ solo.", []],
   ["path", "On an Overgrown Path", "", "1900–11", "key", "lament", "Piano miniatures, many in mourning for his daughter Olga.", ["Rudolf Firkušný"]],
   ["mists", "In the Mists", "", "1912", "key", "", "Four veiled, restless piano pieces.", ["Rudolf Firkušný"]],
   ["sonata", "Piano Sonata 1.X.1905", "", "1905", "key", "lament", "A protest at the killing of a worker in a Brno demonstration.", ["Rudolf Firkušný"]]
@@ -34,10 +34,10 @@ ERA("modern", [
 ]],
 ["satie", "Erik Satie", "Satie", 1866, 1925, "French", "Café pianist, eccentric and the unexpected godfather of minimalism.", [
   ["gymnopedies", "Gymnopédies", "", "1888", "key", "e top", "Three slow, spare dances that sound like nothing before them.", ["Aldo Ciccolini", "Pascal Rogé", "Reinbert de Leeuw"]],
-  ["gnossiennes", "Gnossiennes", "", "1890", "key", "", "Without bar lines, and with odd instructions to the player such as ‘on the tip of the thought’.", ["Aldo Ciccolini"]],
-  ["vexations", "Vexations", "", "c. 1893", "key", "", "A short page marked to be repeated 840 times; Cage organised the first complete performance.", []],
-  ["parade", "Parade", "", "1917", "orch", "ballet", "A ballet with typewriter, siren and pistol, designed by Picasso.", []],
-  ["jetveux", "Je te veux", "", "1897", "song", "waltz", "A café-concert waltz song.", []]
+  ["gnossiennes", "Gnossiennes", "", "1890", "key", "e top", "Without bar lines, and with odd instructions to the player such as ‘on the tip of the thought’.", ["Aldo Ciccolini"]],
+  ["vexations", "Vexations", "", "c. 1893", "key", "e top", "A short page marked to be repeated 840 times; Cage organised the first complete performance.", []],
+  ["parade", "Parade", "", "1917", "orch", "e top ballet", "A ballet with typewriter, siren and pistol, designed by Picasso.", []],
+  ["jetveux", "Je te veux", "", "1897", "song", "e top waltz", "A café-concert waltz song.", []]
 ]],
 ["roussel", "Albert Roussel", "Roussel", 1869, 1937, "French", "A former naval officer whose energetic neoclassicism influenced the next generation.", [
   ["bacchus", "Bacchus et Ariane", "Op. 43", "1930", "orch", "e top ballet", "A muscular ballet score full of rhythmic drive.", []]
@@ -47,9 +47,9 @@ ERA("modern", [
   ["lark", "The Lark Ascending", "", "1920", "conc", "e top programme nature", "A violin soars like a skylark over the English countryside.", ["Hugh Bean · Adrian Boult", "Iona Brown · Neville Marriner"]],
   ["sym5", "Symphony No. 5 in D", "", "1943", "orch", "e top", "Serene and consoling, written in the middle of the war.", ["Adrian Boult"]],
   ["sea", "A Sea Symphony", "", "1910", "chor", "nature", "A choral symphony on Walt Whitman.", []],
-  ["london", "A London Symphony", "", "1913", "orch", "programme", "Big Ben chimes, street cries and the Thames.", []],
+  ["london", "A London Symphony", "", "1913", "orch", "e top programme", "Big Ben chimes, street cries and the Thames.", []],
   ["sym4", "Symphony No. 4 in F minor", "", "1934", "orch", "fugue", "Violent and dissonant, ending in a fugal epilogue.", []],
-  ["dives", "Five Variants of Dives and Lazarus", "", "1939", "orch", "folk variations", "Variants on an English folk tune for strings and harp.", []],
+  ["dives", "Five Variants of Dives and Lazarus", "", "1939", "orch", "e top folk variations", "Variants on an English folk tune for strings and harp.", []],
   ["greensleeves", "Fantasia on Greensleeves", "", "1934", "orch", "folk", "The famous tune, from his opera Sir John in Love.", []],
   ["folksong", "English Folk Song Suite", "", "1923", "orch", "folk", "Folk tunes for military band.", []],
   ["serenade", "Serenade to Music", "", "1938", "chor", "", "Shakespeare for sixteen solo singers and orchestra.", []],
@@ -57,39 +57,39 @@ ERA("modern", [
 ]],
 ["holst", "Gustav Holst", "Holst", 1874, 1934, "English", "Teacher, mystic and master of orchestral colour.", [
   ["planets", "The Planets", "Op. 32", "1916", "orch", "e top programme", "Seven astrological portraits, from brutal Mars to Neptune's fading offstage choir.", ["Adrian Boult", "Herbert von Karajan · Vienna Philharmonic (1961)"]],
-  ["stpaul", "St Paul's Suite", "Op. 29 No. 2", "1913", "orch", "folk", "Written for the girls' school where he taught.", []],
-  ["egdon", "Egdon Heath", "Op. 47", "1927", "orch", "nature", "A bleak Hardy landscape; Holst's own favourite work.", []],
-  ["hymn", "The Hymn of Jesus", "Op. 37", "1917", "chor", "sacred", "Mystical text from the Apocryphal Acts of John.", []]
+  ["stpaul", "St Paul's Suite", "Op. 29 No. 2", "1913", "orch", "e top folk", "Written for the girls' school where he taught.", []],
+  ["egdon", "Egdon Heath", "Op. 47", "1927", "orch", "e top nature", "A bleak Hardy landscape; Holst's own favourite work.", []],
+  ["hymn", "The Hymn of Jesus", "Op. 37", "1917", "chor", "e top sacred", "Mystical text from the Apocryphal Acts of John.", []]
 ]],
 ["schoenberg", "Arnold Schoenberg", "Schoenberg", 1874, 1951, "Austrian", "Broke with tonality and invented the twelve-tone method.", [
-  ["verklarte", "Verklärte Nacht", "Op. 4", "1899", "cham", "e top programme nature", "A string sextet of late-Romantic passion: two lovers walking through a moonlit wood.", ["Herbert von Karajan · Berlin Philharmonic", "Pierre Boulez"]],
+  ["verklarte", "Verklärte Nacht", "Op. 4", "1899", "cham", "e top programme nature", "A string sextet of late-Romantic passion: two lovers walking through a moonlit wood. He later arranged it for string orchestra.", ["Hollywood String Quartet (1950)", "Herbert von Karajan · Berlin Philharmonic (string orchestra version)", "Pierre Boulez"]],
   ["pierrot", "Pierrot lunaire", "Op. 21", "1912", "song", "e top fugue", "21 melodramas in ‘speech-song’; ‘Der Mondfleck’ is a double canon that runs backwards from its midpoint over a piano fugue.", ["Pierre Boulez", "Christine Schäfer · Pierre Boulez (1997)"]],
-  ["gurre", "Gurre-Lieder", "", "1911", "chor", "", "A colossal late-Romantic cantata for huge forces.", []],
-  ["op16", "Five Pieces for Orchestra", "Op. 16", "1909", "orch", "", "Includes ‘Farben’, a slowly shifting chord of changing colours.", []],
+  ["gurre", "Gurre-Lieder", "", "1911", "chor", "e top", "A colossal late-Romantic cantata for huge forces.", []],
+  ["op16", "Five Pieces for Orchestra", "Op. 16", "1909", "orch", "e top", "Includes ‘Farben’, a slowly shifting chord of changing colours.", []],
   ["op25", "Suite for Piano", "Op. 25", "1923", "key", "baroquedance", "His first wholly twelve-tone work, cast as a Baroque suite.", ["Glenn Gould", "Maurizio Pollini"]],
   ["op31", "Variations for Orchestra", "Op. 31", "1928", "orch", "variations", "Twelve-tone variations that spell out B-A-C-H.", []],
   ["survivor", "A Survivor from Warsaw", "Op. 46", "1947", "chor", "lament", "A ghetto survivor's account, ending with the Shema Yisrael.", []],
   ["moses", "Moses und Aron", "", "1932", "opera", "opera", "An unfinished opera about the impossibility of expressing God.", ["Georg Solti · Chicago Symphony"]],
   ["quartet2", "String Quartet No. 2", "Op. 10", "1908", "cham", "", "A soprano enters to sing ‘I feel the air of another planet’ as tonality dissolves.", []],
   ["op19", "Six Little Piano Pieces", "Op. 19", "1911", "key", "", "Atonal miniatures; the last mourns Mahler.", []],
-  ["chamber1", "Chamber Symphony No. 1", "Op. 9", "1906", "orch", "", "Fifteen solo instruments in one compressed movement.", []]
+  ["chamber1", "Chamber Symphony No. 1", "Op. 9", "1906", "orch", "e top", "Fifteen solo instruments in one compressed movement.", []]
 ]],
 ["ives", "Charles Ives", "Ives", 1874, 1954, "American", "An insurance executive who composed in private the most radical American music of his time.", [
   ["unanswered", "The Unanswered Question", "", "1908", "orch", "e top programme", "A trumpet asks ‘the perennial question of existence’; the flutes cannot answer.", ["Leonard Bernstein"]],
-  ["threeplaces", "Three Places in New England", "", "1914", "orch", "programme", "Including two marching bands colliding in ‘Putnam's Camp’.", []],
+  ["threeplaces", "Three Places in New England", "", "1914", "orch", "e top programme", "Including two marching bands colliding in ‘Putnam's Camp’.", []],
   ["concord", "Piano Sonata No. 2 (“Concord, Mass., 1840–60”)", "", "1915", "key", "e top programme", "Portraits of Emerson, Hawthorne, the Alcotts and Thoreau, with an optional flute.", ["Marc-André Hamelin", "John Kirkpatrick"]],
-  ["sym4", "Symphony No. 4", "", "1916", "orch", "fugue", "Hymns, ragtime and chaos; the third movement is a serene fugue.", []],
-  ["centralpark", "Central Park in the Dark", "", "1906", "orch", "programme", "Night sounds of the city collage.", []],
+  ["sym4", "Symphony No. 4", "", "1916", "orch", "e top fugue", "Hymns, ragtime and chaos; the third movement is a serene fugue.", []],
+  ["centralpark", "Central Park in the Dark", "", "1906", "orch", "e top programme", "Night sounds of the city collage.", []],
   ["america", "Variations on “America”", "", "1891", "key", "variations", "Organ variations written at 17, with deliberate jokes.", []]
 ]],
 ["ravel", "Maurice Ravel", "Ravel", 1875, 1937, "French", "A meticulous craftsman Stravinsky called ‘the most perfect of Swiss watchmakers’.", [
-  ["bolero", "Boléro", "", "1928", "orch", "e top ballet spanish", "One melody repeated over a snare drum for fifteen minutes, in an endless crescendo.", []],
+  ["bolero", "Boléro", "", "1928", "orch", "e top ballet spanish", "Two melodies taking turns over an unchanging snare-drum rhythm for fifteen minutes, in one endless crescendo.", ["Charles Dutoit · Montreal Symphony Orchestra (1981)"]],
   ["daphnis", "Daphnis et Chloé", "", "1912", "orch", "e top nature ballet", "A ballet for the Ballets Russes, with the most famous sunrise in music.", ["Pierre Monteux · London Symphony", "Charles Munch · Boston Symphony"]],
   ["valse", "La valse", "", "1920", "orch", "ballet waltz", "The Viennese waltz spirals into catastrophe.", []],
   ["rapsodie", "Rapsodie espagnole", "", "1908", "orch", "spanish", "Spanish night music from a composer of Basque descent.", []],
   ["mereloye", "Ma mère l'Oye", "", "1911", "orch", "ballet programme", "Mother Goose fairy tales, first for piano duet.", []],
   ["pavane", "Pavane pour une infante défunte", "", "1899", "key", "lament renaissancedance", "A slow, courtly dance he later found too sentimental.", []],
-  ["tombeau", "Le tombeau de Couperin", "", "1917", "key", "e top fugue lament baroquedance", "Six Baroque-style movements, each dedicated to friends killed in the war; the second is a fugue.", []],
+  ["tombeau", "Le tombeau de Couperin", "", "1917", "key", "e top fugue lament baroquedance", "Six Baroque-style movements, each dedicated to friends killed in the war; the second is a fugue.", ["Vlado Perlemuter"]],
   ["gaspard", "Gaspard de la nuit", "", "1908", "key", "e top programme virtuoso", "A water nymph, a hanged man and a malicious goblin; ‘Scarbo’ is among the hardest piano pieces.", ["Martha Argerich (1974)", "Ivo Pogorelich (1983)"]],
   ["miroirs", "Miroirs", "", "1905", "key", "nature", "Moths, sad birds, a boat on the ocean and the ‘Alborada del gracioso’.", []],
   ["jeuxdeau", "Jeux d'eau", "", "1901", "key", "nature", "Fountains in sound, a landmark of piano impressionism.", []],
@@ -106,9 +106,9 @@ ERA("modern", [
 ]],
 ["falla", "Manuel de Falla", "Falla", 1876, 1946, "Spanish", "Spain's leading composer of the 20th century.", [
   ["noches", "Noches en los jardines de España", "", "1915", "conc", "e top nature folk", "Nights in the gardens of Spain, for piano and orchestra.", ["Alicia de Larrocha"]],
-  ["amor", "El amor brujo", "", "1915", "orch", "folk ballet spanish", "A gypsy ballet, including the Ritual Fire Dance.", []],
-  ["sombrero", "El sombrero de tres picos", "", "1919", "orch", "ballet spanish", "The Three-Cornered Hat, a ballet for the Ballets Russes.", ["Ernest Ansermet"]],
-  ["canciones", "Siete canciones populares españolas", "", "1914", "song", "folk", "Seven Spanish folk songs with vivid piano parts.", ["Victoria de los Ángeles"]]
+  ["amor", "El amor brujo", "", "1915", "orch", "e top folk ballet spanish", "A gypsy ballet, including the Ritual Fire Dance.", []],
+  ["sombrero", "El sombrero de tres picos", "", "1919", "orch", "e top ballet spanish", "The Three-Cornered Hat, a ballet for the Ballets Russes.", ["Ernest Ansermet"]],
+  ["canciones", "Siete canciones populares españolas", "", "1914", "song", "e top folk", "Seven Spanish folk songs with vivid piano parts.", ["Victoria de los Ángeles"]]
 ], "Manuel de Falla"],
 ["respighi", "Ottorino Respighi", "Respighi", 1879, 1936, "Italian", "A brilliant orchestrator who studied with Rimsky-Korsakov.", [
   ["pines", "Pini di Roma", "", "1924", "orch", "e top programme nature", "Children playing, catacombs, a recorded nightingale and Roman legions marching.", ["Fritz Reiner · Chicago Symphony (1959)"]],
@@ -129,7 +129,7 @@ ERA("modern", [
   ["mspc", "Music for Strings, Percussion and Celesta", "Sz. 106", "1936", "orch", "e top fugue screen", "Opens with a fugue that fans out from A and returns; used in Kubrick's The Shining.", ["Fritz Reiner · Chicago Symphony", "Herbert von Karajan"]],
   ["quartets", "String Quartets Nos. 1–6", "", "1909–39", "cham", "e top folk", "The most important quartet cycle since Beethoven's.", ["Emerson String Quartet (1988)", "Takács Quartet", "Juilliard String Quartet"]],
   ["pc2", "Piano Concerto No. 2", "Sz. 95", "1931", "conc", "", "Brilliant and percussive; the first movement omits the strings entirely.", ["Géza Anda · Ferenc Fricsay", "Maurizio Pollini · Claudio Abbado"]],
-  ["pc3", "Piano Concerto No. 3", "Sz. 119", "1945", "conc", "", "A gentle farewell for his wife, finished on his deathbed except for 17 bars.", ["Géza Anda · Ferenc Fricsay"]],
+  ["pc3", "Piano Concerto No. 3", "Sz. 119", "1945", "conc", "e top", "A gentle farewell for his wife, finished on his deathbed except for 17 bars.", ["Géza Anda · Ferenc Fricsay"]],
   ["vc2", "Violin Concerto No. 2", "Sz. 112", "1938", "conc", "variations", "The finale is a free variation of the first movement, which even has a quarter-tone passage.", []],
   ["twopianos", "Sonata for Two Pianos and Percussion", "Sz. 110", "1937", "cham", "", "Four players, two pianos treated as percussion and percussion as melody.", []],
   ["bluebeard", "Bluebeard's Castle", "Sz. 48", "1911", "opera", "e top opera", "Judith opens seven doors in Bluebeard's castle: a one-act psychological drama.", ["István Kertész · Christa Ludwig · Walter Berry"]],
@@ -152,9 +152,9 @@ ERA("modern", [
 ]],
 ["kodaly", "Zoltán Kodály", "Kodály", 1882, 1967, "Hungarian", "Bartók's colleague in folk-song collecting and an influential educator.", [
   ["cello", "Sonata for Solo Cello", "Op. 8", "1915", "inst", "e top", "A towering work, with the lowest strings retuned down.", ["János Starker"]],
-  ["hary", "Háry János Suite", "", "1926", "orch", "folk programme", "A tall-tale hero; the suite begins with an orchestral sneeze.", []],
-  ["galanta", "Dances of Galánta", "", "1933", "orch", "folk hungarian", "Gypsy-band music from his childhood town.", []],
-  ["psalmus", "Psalmus Hungaricus", "Op. 13", "1923", "chor", "sacred", "Psalm 55 for the 50th anniversary of Budapest.", []]
+  ["hary", "Háry János Suite", "", "1926", "orch", "e top folk programme", "A tall-tale hero; the suite begins with an orchestral sneeze.", []],
+  ["galanta", "Dances of Galánta", "", "1933", "orch", "e top folk hungarian", "Gypsy-band music from his childhood town.", []],
+  ["psalmus", "Psalmus Hungaricus", "Op. 13", "1923", "chor", "e top sacred", "Psalm 55 for the 50th anniversary of Budapest.", []]
 ]],
 ["szymanowski", "Karol Szymanowski", "Szymanowski", 1882, 1937, "Polish", "Poland's greatest composer after Chopin, moving from opulent exoticism to Polish folk style.", [
   ["stabat", "Stabat Mater", "Op. 53", "1926", "chor", "e top sacred lament", "A Polish-language Stabat Mater of archaic simplicity.", ["Simon Rattle · CBSO"]],
@@ -166,10 +166,10 @@ ERA("modern", [
 ]],
 ["stravinsky", "Igor Stravinsky", "Stravinsky", 1882, 1971, "Russian-born", "Changed music three times: Russian primitivism, neoclassicism and late serialism.", [
   ["rite", "The Rite of Spring", "", "1913", "orch", "e top ballet folk", "A pagan sacrifice whose 1913 premiere caused a riot; the century's most influential score.", ["Pierre Boulez · Cleveland Orchestra (1969)", "Igor Stravinsky · Columbia Symphony (1960)", "Leonard Bernstein"]],
-  ["petrushka", "Petrushka", "", "1911", "orch", "e top ballet folk", "A puppet comes to life at a Shrovetide fair.", []],
+  ["petrushka", "Petrushka", "", "1911", "orch", "e top ballet folk", "A puppet comes to life at a Shrovetide fair.", ["Pierre Boulez · Cleveland Orchestra (1991)"]],
   ["firebird", "The Firebird", "", "1910", "orch", "e top ballet folk", "The ballet that made him famous overnight.", ["Antal Doráti · London Symphony (1959)"]],
   ["psalms", "Symphony of Psalms", "", "1930", "chor", "e top fugue sacred", "Psalm settings for choir and an orchestra without violins or violas; the second movement is a double fugue.", ["Igor Stravinsky", "Leonard Bernstein"]],
-  ["pulcinella", "Pulcinella", "", "1920", "orch", "ballet", "18th-century Neapolitan music with a modern twist; neoclassicism begins.", []],
+  ["pulcinella", "Pulcinella", "", "1920", "orch", "e top ballet", "18th-century Neapolitan music with a modern twist; neoclassicism begins.", []],
   ["histoire", "L'histoire du soldat", "", "1918", "cham", "programme", "A soldier sells his violin to the devil, for seven players and narrator.", []],
   ["noces", "Les noces", "", "1923", "chor", "ballet folk", "A Russian peasant wedding for voices, four pianos and percussion.", ["Leonard Bernstein (1977)"]],
   ["apollon", "Apollon musagète", "", "1928", "orch", "ballet", "A serene ballet for strings.", []],
@@ -185,10 +185,10 @@ ERA("modern", [
 ]],
 ["webern", "Anton Webern", "Webern", 1883, 1945, "Austrian", "Schoenberg's pupil, a master of compression whose pieces can last under a minute.", [
   ["passacaglia", "Passacaglia", "Op. 1", "1908", "orch", "e top variations", "His opus 1, a late-Romantic passacaglia.", []],
-  ["op5", "Five Movements for String Quartet", "Op. 5", "1909", "cham", "", "Atonal miniatures of extraordinary intensity.", []],
-  ["op6", "Six Pieces for Orchestra", "Op. 6", "1909", "orch", "lament", "Includes a funeral march for his mother.", []],
+  ["op5", "Five Movements for String Quartet", "Op. 5", "1909", "cham", "e top", "Atonal miniatures of extraordinary intensity.", []],
+  ["op6", "Six Pieces for Orchestra", "Op. 6", "1909", "orch", "e top lament", "Includes a funeral march for his mother.", []],
   ["symphony", "Symphony", "Op. 21", "1928", "orch", "e top fugue", "Built from canons and palindromes in two short movements.", []],
-  ["op27", "Variations for Piano", "Op. 27", "1936", "key", "variations", "Pointillist twelve-tone variations.", ["Glenn Gould", "Maurizio Pollini"]],
+  ["op27", "Variations for Piano", "Op. 27", "1936", "key", "e top variations", "Pointillist twelve-tone variations.", ["Glenn Gould", "Maurizio Pollini"]],
   ["ricercar", "Ricercar a 6 (from Bach's Musical Offering)", "", "1935", "orch", "e fugue", "Bach's six-voice fugue, with each fragment of the theme passed to a new instrument.", ["Pierre Boulez"], "Webern Ricercar Bach"]
 ]],
 ["varese", "Edgard Varèse", "Varèse", 1883, 1965, "French-American", "‘The liberation of sound’: pioneered percussion and electronic music.", [
@@ -199,19 +199,19 @@ ERA("modern", [
 ["berg", "Alban Berg", "Berg", 1885, 1935, "Austrian", "The Romantic of the Second Viennese School.", [
   ["vc", "Violin Concerto (“To the memory of an angel”)", "", "1935", "conc", "e top lament", "A requiem for Manon Gropius, ending with Bach's chorale ‘Es ist genug’.", ["Isabelle Faust · Claudio Abbado (2010)", "Arthur Grumiaux · Igor Markevitch", "Anne-Sophie Mutter · James Levine"]],
   ["wozzeck", "Wozzeck", "Op. 7", "1925", "opera", "e top fugue opera", "A soldier driven to murder; every scene is a strict form, and Act II includes a fantasia and fugue.", ["Claudio Abbado (1987)", "Karl Böhm"]],
-  ["lulu", "Lulu", "", "1937", "opera", "opera", "A femme fatale's rise and fall, left unfinished at his death.", ["Pierre Boulez · Teresa Stratas (1979)"]],
-  ["lyric", "Lyric Suite", "", "1926", "cham", "programme", "A string quartet with a secret programme about a love affair.", ["Alban Berg Quartett"]],
-  ["sonata", "Piano Sonata", "Op. 1", "1908", "key", "", "One dense, late-Romantic movement.", []]
+  ["lulu", "Lulu", "", "1937", "opera", "e top opera", "A femme fatale's rise and fall, left unfinished at his death.", ["Pierre Boulez · Teresa Stratas (1979)"]],
+  ["lyric", "Lyric Suite", "", "1926", "cham", "e top programme", "A string quartet with a secret programme about a love affair.", ["Alban Berg Quartett"]],
+  ["sonata", "Piano Sonata", "Op. 1", "1908", "key", "e top", "One dense, late-Romantic movement.", []]
 ]],
 ["butterworth", "George Butterworth", "Butterworth", 1885, 1916, "English", "Folk-song collector killed at the Somme.", [
   ["banks", "The Banks of Green Willow", "", "1913", "orch", "e top folk", "A short folk-song idyll.", []]
 ]],
 ["villalobos", "Heitor Villa-Lobos", "Villa-Lobos", 1887, 1959, "Brazilian", "Brazil's great composer, who fused Bach with Brazilian folk music.", [
   ["bachianas5", "Bachianas brasileiras No. 5", "", "1938/1945", "song", "e top folk", "An aria for soprano and eight cellos.", ["Victoria de los Ángeles · Heitor Villa-Lobos (1956)", "Anna Moffo · Leopold Stokowski"]],
-  ["bachianas2", "Bachianas brasileiras No. 2", "", "1930", "orch", "programme folk", "Ends with ‘The Little Train of the Caipira’ puffing through the countryside.", []],
-  ["bachianas9", "Bachianas brasileiras No. 9", "", "1945", "orch", "fugue", "A prelude and fugue for strings or voices.", []],
-  ["etudes", "Twelve Études for guitar", "", "1929", "inst", "virtuoso", "Studies that transformed guitar technique.", ["Julian Bream"]],
-  ["preludes", "Five Preludes for guitar", "", "1940", "inst", "folk", "Lyrical portraits of Brazilian life.", []]
+  ["bachianas2", "Bachianas brasileiras No. 2", "", "1930", "orch", "e top programme folk", "Ends with ‘The Little Train of the Caipira’ puffing through the countryside.", []],
+  ["bachianas9", "Bachianas brasileiras No. 9", "", "1945", "orch", "e top fugue", "A prelude and fugue for strings or voices.", []],
+  ["etudes", "Twelve Études for guitar", "", "1929", "inst", "e top virtuoso", "Studies that transformed guitar technique.", ["Julian Bream"]],
+  ["preludes", "Five Preludes for guitar", "", "1940", "inst", "e top folk", "Lyrical portraits of Brazilian life.", []]
 ]],
 ["price", "Florence Price", "Florence Price", 1887, 1953, "American", "The first Black woman to have a symphony performed by a major American orchestra.", [
   ["sym1", "Symphony No. 1 in E minor", "", "1932", "orch", "e top folk", "Premiered by the Chicago Symphony in 1933, with a juba dance for a scherzo.", ["Yannick Nézet-Séguin · Philadelphia Orchestra"]],
@@ -220,8 +220,8 @@ ERA("modern", [
 ]],
 ["martinu", "Bohuslav Martinů", "Martinů", 1890, 1959, "Czech", "A prolific exile in Paris and America.", [
   ["double", "Double Concerto for Two String Orchestras, Piano and Timpani", "", "1938", "conc", "e top", "Written during the Munich crisis, full of foreboding.", []],
-  ["frescoes", "The Frescoes of Piero della Francesca", "", "1955", "orch", "programme", "Shimmering homage to the Arezzo frescoes.", []],
-  ["sym6", "Symphony No. 6 (“Fantaisies symphoniques”)", "", "1953", "orch", "", "A free, rhapsodic symphony.", []]
+  ["frescoes", "The Frescoes of Piero della Francesca", "", "1955", "orch", "e top programme", "Shimmering homage to the Arezzo frescoes.", []],
+  ["sym6", "Symphony No. 6 (“Fantaisies symphoniques”)", "", "1953", "orch", "e top", "A free, rhapsodic symphony.", []]
 ]],
 ["ibert", "Jacques Ibert", "Ibert", 1890, 1962, "French", "Witty, polished and cosmopolitan.", [
   ["escales", "Escales", "", "1922", "orch", "e top programme", "Ports of call: Rome, Tunis and Valencia.", []],

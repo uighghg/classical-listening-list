@@ -49,7 +49,7 @@ The tools take composer ids as separate arguments. In zsh an unquoted `$LIST` is
 
 `data/ranking.json` is the Charles H. Smith top 100, in rank order, with the labels the rank view uses.
 
-`data/about/<composerId>.json` holds the work guides (`history` and `listen` per work id). There are 102: every top work of the 21 highest-ranked composers. Write new ones the same way: a short History, then a Listening guide that names concrete things to hear, and check every fact against a source (these were checked against each work's Wikipedia article). To extend them, continue down the ranking from no. 22 (Vivaldi).
+`data/about/<composerId>.json` holds the work guides (`history` and `listen` per work id). There are 105: every top work of the 21 highest-ranked composers. Write new ones the same way: a short History, then a Listening guide that names concrete things to hear, and check every fact against a source (these were checked against each work's Wikipedia article). To extend them, continue down the ranking from no. 22 (Vivaldi).
 
 **Build = validate + inline.** `build.mjs` checks:
 - `genre.json`;

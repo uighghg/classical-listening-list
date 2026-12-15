@@ -4,7 +4,7 @@ ERA("modern", [
 ]],
 ["grainger", "Percy Grainger", "Grainger", 1882, 1961, "Australian-American", "Pianist, folk-song collector and eccentric experimenter.", [
   ["posy", "Lincolnshire Posy", "", "1937", "orch", "e top folk", "Folk songs for wind band, a band-world masterpiece.", []],
-  ["gardens", "Country Gardens", "", "1918", "key", "folk", "A morris tune that made him famous, to his annoyance.", []]
+  ["gardens", "Country Gardens", "", "1918", "key", "e top folk", "A morris tune that made him famous, to his annoyance.", []]
 ]],
 ["barrios", "Agustín Barrios Mangoré", "Barrios", 1885, 1944, "Paraguayan", "Guitarist-composer, the ‘Chopin of the guitar’.", [
   ["catedral", "La catedral", "", "1921/1938", "inst", "e top", "A guitar triptych inspired by Bach organ music heard in Montevideo Cathedral.", ["John Williams"]]
@@ -20,8 +20,8 @@ ERA("modern", [
 ]],
 ["milhaud", "Darius Milhaud", "Milhaud", 1892, 1974, "French", "Prolific, cosmopolitan and fond of polytonality and Brazilian rhythm.", [
   ["creation", "La création du monde", "Op. 81", "1923", "orch", "e top fugue ballet", "A jazz-influenced ballet of African creation myth; the overture leads into a bluesy fugue.", ["Leonard Bernstein"]],
-  ["boeuf", "Le bœuf sur le toit", "Op. 58", "1920", "orch", "latin", "A whirl of Brazilian tunes in a rondo that cycles through all twelve keys.", []],
-  ["scaramouche", "Scaramouche", "Op. 165b", "1937", "key", "", "Two-piano suite ending with a samba.", []]
+  ["boeuf", "Le bœuf sur le toit", "Op. 58", "1920", "orch", "e top latin", "A whirl of Brazilian tunes in a rondo that cycles through all twelve keys.", []],
+  ["scaramouche", "Scaramouche", "Op. 165b", "1937", "key", "e top", "Two-piano suite ending with a samba.", []]
 ]],
 ["sorabji", "Kaikhosru Shapurji Sorabji", "Sorabji", 1892, 1988, "English", "A reclusive maverick who for decades discouraged performances of his vast piano works.", [
   ["opus", "Opus clavicembalisticum", "", "1930", "key", "e top fugue", "A four-hour piano marathon in homage to Busoni, built around enormous fugues.", ["John Ogdon (1988)"]]
@@ -41,9 +41,9 @@ ERA("modern", [
 ["hindemith", "Paul Hindemith", "Hindemith", 1895, 1963, "German", "Violist, teacher and craftsman of a modern contrapuntal style.", [
   ["ludus", "Ludus Tonalis", "", "1942", "key", "e top fugue", "Twelve fugues linked by interludes; the postlude is the prelude upside down and backwards.", []],
   ["mathis", "Mathis der Maler Symphony", "", "1934", "orch", "e top opera programme", "Three panels from the Isenheim Altarpiece, drawn from the opera the Nazis banned.", ["Paul Hindemith · Berlin Philharmonic"]],
-  ["metamorphosis", "Symphonic Metamorphosis of Themes by Weber", "", "1943", "orch", "", "Weber's piano duets turned into a brilliant orchestral showpiece.", []],
-  ["schwanendreher", "Der Schwanendreher", "", "1935", "conc", "folk", "A viola concerto on old German folk songs.", []],
-  ["kammermusik", "Kleine Kammermusik", "Op. 24 No. 2", "1922", "cham", "", "A crisp, witty wind quintet.", []]
+  ["metamorphosis", "Symphonic Metamorphosis of Themes by Weber", "", "1943", "orch", "e top", "Weber's piano duets turned into a brilliant orchestral showpiece.", []],
+  ["schwanendreher", "Der Schwanendreher", "", "1935", "conc", "e top folk", "A viola concerto on old German folk songs.", []],
+  ["kammermusik", "Kleine Kammermusik", "Op. 24 No. 2", "1922", "cham", "e top", "A crisp, witty wind quintet.", []]
 ]],
 ["orff", "Carl Orff", "Orff", 1895, 1982, "German", "Composer and music educator who sought an elemental, rhythmic music.", [
   ["carmina", "Carmina Burana", "", "1936", "chor", "e top nature screen", "Medieval student poems of fortune, spring and drinking; ‘O Fortuna’ is everywhere.", ["Eugen Jochum (1967)", "André Previn · London Symphony"]]
@@ -58,15 +58,15 @@ ERA("modern", [
 ["gershwin", "George Gershwin", "Gershwin", 1898, 1937, "American", "Bridged Tin Pan Alley, jazz and the concert hall.", [
   ["rhapsody", "Rhapsody in Blue", "", "1924", "conc", "e top screen", "Opens with a famous clarinet glissando; jazz enters the concert hall.", ["Leonard Bernstein · Columbia Symphony (1959)"]],
   ["paris", "An American in Paris", "", "1928", "orch", "e top programme", "A homesick stroll through Paris, with real taxi horns.", ["Leonard Bernstein · New York Philharmonic"]],
-  ["concerto", "Piano Concerto in F", "", "1925", "conc", "", "A full three-movement concerto in jazz idiom.", ["André Previn"]],
+  ["concerto", "Piano Concerto in F", "", "1925", "conc", "e top", "A full three-movement concerto in jazz idiom.", ["André Previn"]],
   ["porgy", "Porgy and Bess", "", "1935", "opera", "e top opera folk", "An American folk opera with ‘Summertime’.", ["Simon Rattle · Glyndebourne (1988)", "Lorin Maazel · Cleveland Orchestra (1976)"]],
-  ["preludes", "Three Preludes", "", "1926", "key", "", "Short, jazzy piano pieces.", []]
+  ["preludes", "Three Preludes", "", "1926", "key", "e top", "Short, jazzy piano pieces.", []]
 ]],
 ["poulenc", "Francis Poulenc", "Poulenc", 1899, 1963, "French", "‘Half monk, half rascal’: witty and devout in turn.", [
   ["gloria", "Gloria", "", "1961", "chor", "e top sacred", "Joyful, irreverent and radiant.", ["Georges Prêtre (1961)"]],
-  ["stabat", "Stabat Mater", "", "1951", "chor", "sacred lament", "Written in memory of a friend, the painter Christian Bérard.", []],
-  ["twopianos", "Concerto for Two Pianos in D minor", "", "1932", "conc", "", "Gamelan shimmer meets Mozart and the music hall.", []],
-  ["organ", "Organ Concerto in G minor", "", "1938", "conc", "e", "Bach's fantasias by way of the fairground.", ["Maurice Duruflé · Georges Prêtre"]],
+  ["stabat", "Stabat Mater", "", "1951", "chor", "e top sacred lament", "Written in memory of a friend, the painter Christian Bérard.", []],
+  ["twopianos", "Concerto for Two Pianos in D minor", "", "1932", "conc", "e top", "Gamelan shimmer meets Mozart and the music hall.", []],
+  ["organ", "Organ Concerto in G minor", "", "1938", "conc", "e top", "Bach's fantasias by way of the fairground.", ["Maurice Duruflé · Georges Prêtre"]],
   ["carmelites", "Dialogues des Carmélites", "", "1957", "opera", "e top opera sacred", "Nuns go to the guillotine one by one, singing the Salve Regina.", ["Pierre Dervaux (1958)"]],
   ["flute", "Sonata for Flute and Piano", "", "1957", "cham", "", "The most popular flute sonata of the century.", []],
   ["clarinet", "Clarinet Sonata", "", "1962", "cham", "lament", "Written in memory of Honegger.", []],
@@ -88,10 +88,10 @@ ERA("modern", [
 ["copland", "Aaron Copland", "Copland", 1900, 1990, "American", "Created the sound of the American open landscape.", [
   ["appalachian", "Appalachian Spring", "", "1944", "orch", "e top ballet folk variations", "A ballet for Martha Graham with variations on the Shaker tune ‘Simple Gifts’.", ["Leonard Bernstein · New York Philharmonic", "Aaron Copland"]],
   ["fanfare", "Fanfare for the Common Man", "", "1942", "orch", "e top", "Brass and percussion for wartime.", []],
-  ["rodeo", "Rodeo", "", "1942", "orch", "ballet folk", "A cowgirl ballet with the famous Hoe-Down.", []],
-  ["billy", "Billy the Kid", "", "1938", "orch", "ballet folk", "The outlaw's life in a ballet.", []],
+  ["rodeo", "Rodeo", "", "1942", "orch", "e top ballet folk", "A cowgirl ballet with the famous Hoe-Down.", []],
+  ["billy", "Billy the Kid", "", "1938", "orch", "e top ballet folk", "The outlaw's life in a ballet.", []],
   ["sym3", "Symphony No. 3", "", "1946", "orch", "", "The Fanfare grows into a grand finale.", []],
-  ["clarinet", "Clarinet Concerto", "", "1948", "conc", "", "Written for Benny Goodman, from lyrical to jazzy.", ["Benny Goodman · Aaron Copland"]],
+  ["clarinet", "Clarinet Concerto", "", "1948", "conc", "e top", "Written for Benny Goodman, from lyrical to jazzy.", ["Benny Goodman · Aaron Copland"]],
   ["variations", "Piano Variations", "", "1930", "key", "variations", "Hard-edged, austere modernism.", []],
   ["salon", "El Salón México", "", "1936", "orch", "latin", "A Mexico City dance hall.", []],
   ["quietcity", "Quiet City", "", "1940", "orch", "", "Night thoughts for trumpet, cor anglais and strings.", []]
@@ -115,11 +115,11 @@ ERA("modern", [
 ]],
 ["walton", "William Walton", "Walton", 1902, 1983, "English", "Bright young thing of the 1920s turned establishment composer.", [
   ["belshazzar", "Belshazzar's Feast", "", "1931", "chor", "e top sacred", "A barbaric oratorio with two extra brass bands and a shout of ‘Slain!’.", []],
-  ["viola", "Viola Concerto", "", "1929", "conc", "", "Premiered by Hindemith as soloist.", []],
+  ["viola", "Viola Concerto", "", "1929", "conc", "e top", "Premiered by Hindemith as soloist.", []],
   ["cello", "Cello Concerto", "", "1956", "conc", "", "Written for Gregor Piatigorsky.", []],
-  ["sym1", "Symphony No. 1 in B♭ minor", "", "1935", "orch", "fugue", "A turbulent symphony whose finale includes a fugue.", []],
-  ["crown", "Crown Imperial", "", "1937", "orch", "", "A coronation march for George VI.", []],
-  ["facade", "Façade", "", "1922", "song", "", "Edith Sitwell's poems recited over witty dance music.", []]
+  ["sym1", "Symphony No. 1 in B♭ minor", "", "1935", "orch", "e top fugue", "A turbulent symphony whose finale includes a fugue.", []],
+  ["crown", "Crown Imperial", "", "1937", "orch", "e top", "A coronation march for George VI.", []],
+  ["facade", "Façade", "", "1922", "song", "e top", "Edith Sitwell's poems recited over witty dance music.", []]
 ]],
 ["khachaturian", "Aram Khachaturian", "Khachaturian", 1903, 1978, "Armenian", "Brought Armenian folk colour into Soviet music.", [
   ["gayane", "Gayane (Sabre Dance, Adagio)", "", "1942", "orch", "e top ballet screen", "The Sabre Dance, and an Adagio heard in 2001: A Space Odyssey.", ["Aram Khachaturian · Vienna Philharmonic"]],
@@ -173,12 +173,12 @@ ERA("modern", [
   ["quartet", "Quatuor pour la fin du temps", "", "1941", "cham", "e top sacred", "Written and first performed in a prisoner-of-war camp.", ["Tashi (1976)", "Gil Shaham · Paul Meyer · Jian Wang · Myung-Whun Chung"]],
   ["turangalila", "Turangalîla-Symphonie", "", "1948", "orch", "e top", "A ten-movement song of love and joy, with ondes Martenot and solo piano.", ["Riccardo Chailly · Concertgebouw Orchestra", "Myung-Whun Chung · Yvonne Loriod"]],
   ["vingt", "Vingt regards sur l'enfant-Jésus", "", "1944", "key", "e top sacred", "Twenty contemplations of the infant Jesus, two hours of piano.", ["Pierre-Laurent Aimard", "Steven Osborne", "Yvonne Loriod"]],
-  ["nativite", "La Nativité du Seigneur", "", "1935", "key", "sacred", "Nine organ meditations, ending with the blazing ‘Dieu parmi nous’.", ["Olivier Messiaen", "Olivier Latry"]],
+  ["nativite", "La Nativité du Seigneur", "", "1935", "key", "e top sacred", "Nine organ meditations, ending with the blazing ‘Dieu parmi nous’.", ["Olivier Messiaen", "Olivier Latry"]],
   ["ascension", "L'Ascension", "", "1933", "orch", "sacred", "Four meditations for orchestra.", []],
   ["oiseaux", "Catalogue d'oiseaux", "", "1958", "key", "nature", "Thirteen piano portraits of French birds in their landscapes.", []],
   ["exspecto", "Et exspecto resurrectionem mortuorum", "", "1964", "orch", "sacred lament", "For winds and percussion, in memory of the dead of two world wars.", []],
   ["canyons", "Des canyons aux étoiles…", "", "1974", "orch", "nature", "Inspired by the canyons of Utah.", []],
-  ["sacrum", "O sacrum convivium!", "", "1937", "chor", "sacred", "His only liturgical motet, still and radiant.", []],
+  ["sacrum", "O sacrum convivium!", "", "1937", "chor", "e top sacred", "His only liturgical motet, still and radiant.", []],
   ["exotiques", "Oiseaux exotiques", "", "1956", "conc", "nature", "Birds from India, China and the Americas for piano and ensemble.", []]
 ]],
 ["carter", "Elliott Carter", "Carter", 1908, 2012, "American", "Composed complex, layered music until he was 103.", [
@@ -197,8 +197,8 @@ ERA("modern", [
   ["adagio", "Adagio for Strings", "Op. 11", "1936", "orch", "e top lament screen", "The slow movement of his string quartet, arranged; it became the sound of public mourning.", ["Arturo Toscanini · NBC Symphony", "Leonard Bernstein · New York Philharmonic"]],
   ["vc", "Violin Concerto", "Op. 14", "1939", "conc", "e top", "Two lyrical movements and a perpetual-motion finale.", ["Isaac Stern · Leonard Bernstein", "Hilary Hahn"]],
   ["knoxville", "Knoxville: Summer of 1915", "Op. 24", "1947", "song", "e top", "James Agee's prose memory of a childhood summer evening.", ["Leontyne Price", "Dawn Upshaw · David Zinman"]],
-  ["sonata", "Piano Sonata", "Op. 26", "1949", "key", "e fugue", "Commissioned with money from Irving Berlin and Richard Rodgers, premiered by Horowitz, and ending in a brilliant fugue.", ["Vladimir Horowitz (1950)"]],
-  ["agnus", "Agnus Dei", "", "1967", "chor", "sacred", "His own choral arrangement of the Adagio.", []],
+  ["sonata", "Piano Sonata", "Op. 26", "1949", "key", "e top fugue", "Commissioned with money from Irving Berlin and Richard Rodgers, premiered by Horowitz, and ending in a brilliant fugue.", ["Vladimir Horowitz (1950)"]],
+  ["agnus", "Agnus Dei", "", "1967", "chor", "e top sacred", "His own choral arrangement of the Adagio.", []],
   ["cello", "Cello Concerto", "Op. 22", "1945", "conc", "", "Virtuosic and lyrical.", []],
   ["pc", "Piano Concerto", "Op. 38", "1962", "conc", "", "Won the 1963 Pulitzer Prize.", ["John Browning · George Szell"]],
   ["scandal", "Overture to The School for Scandal", "Op. 5", "1931", "orch", "", "A bright student overture.", []]
@@ -206,7 +206,7 @@ ERA("modern", [
 ["cage", "John Cage", "Cage", 1912, 1992, "American", "Composer, philosopher and provocateur of chance and silence.", [
   ["sonatas", "Sonatas and Interludes", "", "1948", "key", "e top", "For prepared piano: bolts, screws and rubber between the strings turn it into a percussion orchestra.", []],
   ["433", "4′33″", "", "1952", "key", "e top", "Four minutes and 33 seconds of the sounds that happen while a performer plays nothing.", []],
-  ["landscape", "In a Landscape", "", "1948", "key", "", "A gentle, hypnotic piece for piano or harp.", []]
+  ["landscape", "In a Landscape", "", "1948", "key", "e top", "A gentle, hypnotic piece for piano or harp.", []]
 ]],
 ["nancarrow", "Conlon Nancarrow", "Nancarrow", 1912, 1997, "American-Mexican", "Punched his music by hand into player-piano rolls in Mexico City.", [
   ["studies", "Studies for Player Piano", "", "1948–92", "key", "e top fugue", "Many are canons whose voices run at different, even irrational, speeds.", []]
@@ -214,10 +214,10 @@ ERA("modern", [
 ["britten", "Benjamin Britten", "Britten", 1913, 1976, "English", "The greatest English opera composer since Purcell.", [
   ["warrequiem", "War Requiem", "Op. 66", "1962", "chor", "e top sacred lament", "The Latin Mass for the dead interleaved with Wilfred Owen's war poems, for the new Coventry Cathedral.", ["Benjamin Britten (1963)"]],
   ["grimes", "Peter Grimes", "Op. 33", "1945", "opera", "e top opera", "A fisherman hounded by his village; the opera that launched modern British opera.", ["Benjamin Britten · Peter Pears (1958)", "Colin Davis · Jon Vickers"]],
-  ["interludes", "Four Sea Interludes", "Op. 33a", "1945", "orch", "opera programme nature", "Dawn, Sunday morning, moonlight and storm from Peter Grimes.", []],
+  ["interludes", "Four Sea Interludes", "Op. 33a", "1945", "orch", "e top opera programme nature", "Dawn, Sunday morning, moonlight and storm from Peter Grimes.", []],
   ["guide", "The Young Person's Guide to the Orchestra", "Op. 34", "1946", "orch", "e top fugue variations", "Variations on a Purcell theme introducing each instrument, ending in a fugue on the same tune.", ["Benjamin Britten · London Symphony"]],
   ["bridgevar", "Variations on a Theme of Frank Bridge", "Op. 10", "1937", "orch", "fugue variations", "A tribute to his teacher, full of parody and ending with a fugue.", []],
-  ["serenade", "Serenade for Tenor, Horn and Strings", "Op. 31", "1943", "song", "nature", "Night poems framed by a horn playing natural harmonics.", ["Peter Pears · Dennis Brain"]],
+  ["serenade", "Serenade for Tenor, Horn and Strings", "Op. 31", "1943", "song", "e top nature", "Night poems framed by a horn playing natural harmonics.", ["Peter Pears · Dennis Brain"]],
   ["ceremony", "A Ceremony of Carols", "Op. 28", "1942", "chor", "sacred", "Medieval carols for trebles and harp, written at sea.", []],
   ["simple", "Simple Symphony", "Op. 4", "1934", "orch", "", "Built from tunes he wrote as a boy.", []],
   ["cellosuites", "Cello Suites", "", "1964–71", "inst", "", "Three suites for Rostropovich, in Bach's footsteps.", ["Mstislav Rostropovich"]],
@@ -238,11 +238,11 @@ ERA("modern", [
 ["bernstein", "Leonard Bernstein", "Bernstein", 1918, 1990, "American", "Conductor, teacher, Broadway composer and the great communicator of American music.", [
   ["wss", "West Side Story", "", "1957", "opera", "e top fugue", "Romeo and Juliet on Manhattan's West Side; the ‘Cool’ number is a jazz fugue.", ["Leonard Bernstein · Kiri Te Kanawa · José Carreras (1984)"]],
   ["dances", "Symphonic Dances from West Side Story", "", "1961", "orch", "latin", "The musical as a concert suite.", []],
-  ["candide", "Candide: Overture", "", "1956", "orch", "opera", "Four minutes of Voltairean fizz.", []],
+  ["candide", "Candide: Overture", "", "1956", "orch", "e top opera", "Four minutes of Voltairean fizz.", []],
   ["chichester", "Chichester Psalms", "", "1965", "chor", "e top sacred", "Psalms in Hebrew, with a boy treble singing Psalm 23.", []],
   ["riffs", "Prelude, Fugue and Riffs", "", "1949", "cham", "fugue", "Written for Woody Herman's band and premiered by Benny Goodman.", []],
-  ["anxiety", "Symphony No. 2 (“The Age of Anxiety”)", "", "1949", "conc", "programme", "After Auden's poem, with solo piano.", []],
-  ["serenade", "Serenade after Plato's Symposium", "", "1954", "conc", "programme", "A violin concerto about love, speech by speech.", []]
+  ["anxiety", "Symphony No. 2 (“The Age of Anxiety”)", "", "1949", "conc", "e top programme", "After Auden's poem, with solo piano.", []],
+  ["serenade", "Serenade after Plato's Symposium", "", "1954", "conc", "e top programme", "A violin concerto about love, speech by speech.", []]
 ]],
 ["weinberg", "Mieczysław Weinberg", "Weinberg", 1919, 1996, "Polish-Soviet", "Shostakovich's friend, who fled the Nazis and survived Stalin's purges.", [
   ["sym21", "Symphony No. 21 (“Kaddish”)", "Op. 152", "1991", "orch", "e top sacred lament", "A requiem for the Warsaw Ghetto.", ["Mirga Gražinytė-Tyla · CBSO"]],
@@ -267,9 +267,9 @@ ERA("modern", [
 ["piazzolla", "Astor Piazzolla", "Piazzolla", 1921, 1992, "Argentine", "A Nadia Boulanger pupil who reinvented the tango.", [
   ["nonino", "Adiós Nonino", "", "1959", "cham", "e top tango lament", "Written on hearing of his father's death.", ["Astor Piazzolla Quintet"]],
   ["libertango", "Libertango", "", "1974", "cham", "e top tango", "A driving tango that became a global hit.", []],
-  ["estaciones", "Las cuatro estaciones porteñas", "", "1965–70", "cham", "tango programme nature", "The Four Seasons of Buenos Aires.", ["Gidon Kremer"]],
-  ["oblivion", "Oblivion", "", "1982", "cham", "tango", "A slow, aching milonga.", []],
-  ["fuga", "Fuga y misterio", "", "1968", "cham", "fugue tango", "A tango fugue from the operita María de Buenos Aires.", []]
+  ["estaciones", "Las cuatro estaciones porteñas", "", "1965–70", "cham", "e top tango programme nature", "The Four Seasons of Buenos Aires.", ["Gidon Kremer"]],
+  ["oblivion", "Oblivion", "", "1982", "cham", "e top tango", "A slow, aching milonga.", []],
+  ["fuga", "Fuga y misterio", "", "1968", "cham", "e top fugue tango", "A tango fugue from the operita María de Buenos Aires.", []]
 ]],
 ["xenakis", "Iannis Xenakis", "Xenakis", 1922, 2001, "Greek-French", "Architect, resistance fighter and composer of music from mathematics.", [
   ["metastaseis", "Metastaseis", "", "1954", "orch", "e top", "Massed string glissandi whose shapes became the Philips Pavilion.", []],
@@ -282,7 +282,7 @@ ERA("modern", [
 ["ligeti", "György Ligeti", "Ligeti", 1923, 2006, "Hungarian-Austrian", "Escaped Hungary in 1956 and invented a music of shimmering clouds and impossible rhythms.", [
   ["atmospheres", "Atmosphères", "", "1961", "orch", "e top screen", "Sound clouds with no melody, harmony or rhythm in the usual sense; heard in 2001: A Space Odyssey.", []],
   ["lux", "Lux aeterna", "", "1966", "chor", "e top fugue sacred screen", "Sixteen voices in dense canon blur into shimmering clusters.", []],
-  ["requiem", "Requiem", "", "1965", "chor", "fugue sacred lament screen", "The Kyrie is a vast micropolyphonic fugue of twenty parts.", []],
+  ["requiem", "Requiem", "", "1965", "chor", "e top fugue sacred lament screen", "The Kyrie is a vast micropolyphonic fugue of twenty parts.", []],
   ["etudes", "Études for piano", "", "1985–2001", "key", "e top virtuoso", "Eighteen studies of polyrhythm and illusion.", ["Pierre-Laurent Aimard"]],
   ["ricercata", "Musica ricercata", "", "1953", "key", "e top fugue", "Eleven pieces using ever more pitches, from two to all twelve; the last is a fugue in homage to Frescobaldi.", []],
   ["lontano", "Lontano", "", "1967", "orch", "screen", "Distant, slowly shifting harmonies; used in The Shining.", []],

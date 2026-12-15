@@ -4,9 +4,9 @@ ERA("baroque", [
   ["vespers", "Vespro della Beata Vergine (Vespers of 1610)", "SV 206", "1610", "chor", "e top sacred", "Psalms, motets and a Magnificat that fuse old polyphony with the new solo style.", ["John Eliot Gardiner · Monteverdi Choir (1989)", "Andrew Parrott · Taverner Consort"], "Vespro della Beata Vergine"],
   ["poppea", "L'incoronazione di Poppea", "SV 308", "1643", "opera", "e top opera", "A late opera in which ambition and lust triumph, ending with the sensuous duet ‘Pur ti miro’.", ["René Jacobs"]],
   ["ulisse", "Il ritorno d'Ulisse in patria", "SV 325", "1640", "opera", "opera", "Odysseus's homecoming, his second surviving opera.", []],
-  ["ninfa", "Lamento della ninfa", "", "1638", "song", "lament variations", "A lament sung over a repeating four-note descending bass.", []],
+  ["ninfa", "Lamento della ninfa", "", "1638", "song", "e top lament variations", "A lament sung over a repeating four-note descending bass.", []],
   ["combattimento", "Il combattimento di Tancredi e Clorinda", "SV 153", "1624", "opera", "opera programme", "A dramatic madrigal that introduced string tremolo and pizzicato to depict a duel.", []],
-  ["book8", "Madrigals, Book VIII (Madrigali guerrieri et amorosi)", "", "1638", "song", "", "Madrigals of war and love, the culmination of his secular music.", []],
+  ["book8", "Madrigals, Book VIII (Madrigali guerrieri et amorosi)", "", "1638", "song", "e top", "Madrigals of war and love, the culmination of his secular music.", []],
   ["zefiro", "Zefiro torna", "SV 251", "1632", "song", "variations nature", "Two tenors dance over a chaconne bass.", []]
 ]],
 ["frescobaldi", "Girolamo Frescobaldi", "Frescobaldi", 1583, 1643, "Italian", "Organist of St Peter's whose toccatas and ricercars shaped keyboard music for a century.", [
@@ -16,9 +16,9 @@ ERA("baroque", [
 ]],
 ["schutz", "Heinrich Schütz", "Schütz", 1585, 1672, "German", "The greatest German composer before Bach, who brought the Venetian style north.", [
   ["exequien", "Musikalische Exequien", "SWV 279–281", "1636", "chor", "e top sacred lament", "A German Requiem in all but name, written for a prince's funeral.", []],
-  ["saul", "Saul, Saul, was verfolgst du mich", "SWV 415", "1650", "chor", "sacred", "Christ's voice to Saul echoes between choirs and instruments.", []],
-  ["psalmen", "Psalmen Davids", "SWV 22–47", "1619", "chor", "sacred", "Polychoral psalms bringing Gabrieli's Venetian splendour to Dresden.", []],
-  ["matthaus", "Matthäus-Passion", "SWV 479", "1666", "chor", "sacred", "An austere, unaccompanied Passion written in his eighties.", []]
+  ["saul", "Saul, Saul, was verfolgst du mich", "SWV 415", "1650", "chor", "e top sacred", "Christ's voice to Saul echoes between choirs and instruments.", []],
+  ["psalmen", "Psalmen Davids", "SWV 22–47", "1619", "chor", "e top sacred", "Polychoral psalms bringing Gabrieli's Venetian splendour to Dresden.", []],
+  ["matthaus", "Matthäus-Passion", "SWV 479", "1666", "chor", "e top sacred", "An austere, unaccompanied Passion written in his eighties.", []]
 ]],
 ["strozzi", "Barbara Strozzi", "Strozzi", 1619, 1677, "Italian", "Venetian singer-composer, the most prolific composer of published secular vocal music of her day.", [
   ["lagrime", "Lagrime mie", "Op. 7", "1659", "song", "e top lament", "A lament cantata that bends harmony to breaking point.", []],
@@ -48,9 +48,9 @@ ERA("baroque", [
 ["buxtehude", "Dieterich Buxtehude", "Buxtehude", "c.1637", 1707, "Danish-German", "Organist at Lübeck; the young Bach walked about 400 km to hear him play.", [
   ["membra", "Membra Jesu nostri", "BuxWV 75", "1680", "chor", "e top sacred", "Seven cantatas addressing the wounded limbs of Christ on the cross.", []],
   ["praeludium149", "Praeludium in G minor", "BuxWV 149", "c. 1680s", "key", "e top fugue", "Organ music in the ‘fantastic style’: free toccata sections framing fugues.", ["Ton Koopman"]],
-  ["passacaglia", "Passacaglia in D minor", "BuxWV 161", "c. 1690", "key", "variations", "Twenty-eight statements of a short ground, moving through three keys and back.", []],
-  ["ciaccona", "Ciaccona in E minor", "BuxWV 160", "c. 1690", "key", "variations", "A brooding organ chaconne.", []],
-  ["prelude137", "Prelude in C", "BuxWV 137", "c. 1690", "key", "fugue variations", "Opens with a pedal solo, continues with a fugue and ends with a chaconne.", []]
+  ["passacaglia", "Passacaglia in D minor", "BuxWV 161", "c. 1690", "key", "e top variations", "Twenty-eight statements of a short ground, moving through three keys and back.", []],
+  ["ciaccona", "Ciaccona in E minor", "BuxWV 160", "c. 1690", "key", "e top variations", "A brooding organ chaconne.", []],
+  ["prelude137", "Prelude in C", "BuxWV 137", "c. 1690", "key", "e top fugue variations", "Opens with a pedal solo, continues with a fugue and ends with a chaconne.", []]
 ]],
 ["biber", "Heinrich Ignaz Franz Biber", "Biber", 1644, 1704, "Bohemian-Austrian", "The great violin virtuoso of the 17th century.", [
   ["rosary", "Mystery (Rosary) Sonatas", "", "c. 1676", "cham", "e top sacred variations", "Fifteen sonatas with the violin retuned for each mystery, ending with a passacaglia for violin alone.", ["Rachel Podger", "Andrew Manze"]],
@@ -70,9 +70,9 @@ ERA("baroque", [
 ["purcell", "Henry Purcell", "Purcell", 1659, 1695, "English", "The ‘Orpheus Britannicus’, the greatest English composer before Elgar.", [
   ["dido", "Dido and Aeneas", "Z. 626", "c. 1689", "opera", "e top opera variations lament", "A compact tragic opera; Dido's lament ‘When I am laid in earth’ unfolds over a chromatic ground bass.", ["Janet Baker · Anthony Lewis (1961)", "Emma Kirkby · Andrew Parrott"]],
   ["mary", "Music for the Funeral of Queen Mary", "Z. 860", "1695", "chor", "e top sacred lament screen", "A slow march for slide trumpets and anthems, heard again in A Clockwork Orange.", []],
-  ["arthur", "King Arthur", "Z. 628", "1691", "opera", "opera", "A semi-opera containing the shivering ‘Cold Song’.", []],
-  ["fairy", "The Fairy Queen", "Z. 629", "1692", "opera", "opera", "Masques for an adaptation of A Midsummer Night's Dream.", []],
-  ["fantazias", "Fantazias for viols", "Z. 732–747", "1680", "cham", "fugue", "Dense contrapuntal consorts written at 21, a late flowering of an old English form.", ["Fretwork", "Hespèrion XX · Jordi Savall"]],
+  ["arthur", "King Arthur", "Z. 628", "1691", "opera", "e top opera", "A semi-opera containing the shivering ‘Cold Song’.", []],
+  ["fairy", "The Fairy Queen", "Z. 629", "1692", "opera", "e top opera", "Masques for an adaptation of A Midsummer Night's Dream.", []],
+  ["fantazias", "Fantazias for viols", "Z. 732–747", "1680", "cham", "e top fugue", "Dense contrapuntal consorts written at 21, a late flowering of an old English form.", ["Fretwork", "Hespèrion XX · Jordi Savall"]],
   ["hear", "Hear my prayer, O Lord", "Z. 15", "c. 1682", "chor", "sacred", "Eight voices build a slow crescendo of dissonance in under three minutes.", []],
   ["abdelazer", "Abdelazer: Rondeau", "Z. 570", "1695", "orch", "", "The tune Britten used for The Young Person's Guide to the Orchestra.", []],
   ["chacony", "Chacony in G minor", "Z. 730", "c. 1680", "cham", "variations", "Variations for strings over an eight-bar ground.", []]
@@ -85,7 +85,7 @@ ERA("baroque", [
   ["omicidio", "Il primo omicidio", "", "1707", "chor", "e top sacred", "An oratorio on Cain and Abel.", ["René Jacobs (1998)"]]
 ], "Alessandro Scarlatti"],
 ["fux", "Johann Joseph Fux", "Fux", 1660, 1741, "Austrian", "Author of Gradus ad Parnassum (1725), the counterpoint textbook studied by Haydn, Mozart and Beethoven.", [
-  ["canonica", "Missa canonica", "K. 7", "", "chor", "e top fugue sacred", "A Mass written entirely in canon, by the man who codified counterpoint.", []],
+  ["canonica", "Missa canonica", "K. 7", "1718", "chor", "e top fugue sacred", "A Mass written entirely in canon, by the man who codified counterpoint.", []],
   ["concentus", "Concentus musico-instrumentalis", "", "1701", "orch", "baroquedance", "Seven partitas for instrumental ensemble.", []]
 ]],
 ["fischer", "Johann Caspar Ferdinand Fischer", "J.K.F. Fischer", "c.1656", 1746, "German", "Court composer in Baden whose keyboard fugues prefigure Bach's.", [
@@ -93,7 +93,7 @@ ERA("baroque", [
   ["parnassus", "Musikalischer Parnassus", "", "1738", "key", "baroquedance", "Nine harpsichord suites named after the Muses.", []]
 ], "Johann Caspar Ferdinand Fischer"],
 ["lotti", "Antonio Lotti", "Lotti", 1667, 1740, "Italian", "Organist and maestro di cappella at St Mark's, Venice.", [
-  ["crucifixus", "Crucifixus a 8", "", "", "chor", "e top sacred", "Eight voices enter one by one, stacking suspensions into a cloud of dissonance.", []]
+  ["crucifixus", "Crucifixus a 8", "", "c. 1717", "chor", "e top sacred", "Eight voices enter one by one, stacking suspensions into a cloud of dissonance.", []]
 ]],
 ["couperin", "François Couperin", "Couperin", 1668, 1733, "French", "‘Couperin le Grand’, poet of the harpsichord.", [
   ["clavecin", "Pièces de clavecin", "", "1713–30", "key", "e top baroquedance", "27 suites of character pieces with titles such as ‘Les Barricades mystérieuses’ and ‘Le Tic-Toc-Choc’.", ["Kenneth Gilbert", "Alexandre Tharaud (piano)"]],

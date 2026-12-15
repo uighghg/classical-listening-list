@@ -1,8 +1,8 @@
 ERA("romantic", [
 ["bellini", "Vincenzo Bellini", "Bellini", 1801, 1835, "Italian", "Master of the long, aching bel canto melody, admired by Chopin and Wagner.", [
   ["norma", "Norma", "", "1831", "opera", "e top opera", "A Druid priestess torn between duty and love; contains ‘Casta diva’.", ["Maria Callas · Tullio Serafin", "Joan Sutherland · Richard Bonynge"]],
-  ["sonnambula", "La sonnambula", "", "1831", "opera", "opera", "A sleepwalking heroine and some of his longest melodies.", []],
-  ["puritani", "I puritani", "", "1835", "opera", "opera", "His last opera, premiered months before his death at 33.", []]
+  ["sonnambula", "La sonnambula", "", "1831", "opera", "e top opera", "A sleepwalking heroine and some of his longest melodies.", []],
+  ["puritani", "I puritani", "", "1835", "opera", "e top opera", "His last opera, premiered months before his death at 33.", []]
 ]],
 ["wagner", "Richard Wagner", "Wagner", 1813, 1883, "German", "Reinvented opera as music drama and pushed tonal harmony to its breaking point.", [
   ["tristan", "Tristan und Isolde", "", "1859", "opera", "e top opera", "Its opening ‘Tristan chord’ is the most analysed chord in music; the Liebestod resolves it at last.", ["Wilhelm Furtwängler (1952)", "Carlos Kleiber (1982)", "Karl Böhm (Bayreuth, 1966)"]],
@@ -13,7 +13,7 @@ ERA("romantic", [
   ["lohengrin", "Lohengrin", "", "1850", "opera", "opera", "The swan knight, the shimmering Act 1 prelude and the Bridal Chorus.", ["Rudolf Kempe (1963)"]],
   ["tannhauser", "Tannhäuser", "", "1845", "opera", "opera", "Sacred and profane love, with the Pilgrims' Chorus.", []],
   ["hollander", "Der fliegende Holländer", "", "1843", "opera", "opera nature", "A ghost ship and a storm-tossed overture.", []],
-  ["idyll", "Siegfried Idyll", "", "1870", "orch", "", "A birthday serenade for Cosima, first played on the staircase of their home.", []],
+  ["idyll", "Siegfried Idyll", "", "1870", "orch", "e top", "A birthday serenade for Cosima, first played on the staircase of their home.", []],
   ["wesendonck", "Wesendonck Lieder", "", "1858", "song", "", "Five songs, two of them studies for Tristan.", ["Jessye Norman · Colin Davis"]]
 ]],
 ["verdi", "Giuseppe Verdi", "Verdi", 1813, 1901, "Italian", "The voice of Italian opera for half a century.", [
@@ -35,21 +35,21 @@ ERA("romantic", [
 ]],
 ["gounod", "Charles Gounod", "Gounod", 1818, 1893, "French", "Composer of Faust, the most performed French opera of the 19th century.", [
   ["faust", "Faust", "", "1859", "opera", "e top opera", "Includes the Jewel Song and the Soldiers' Chorus.", ["André Cluytens (1958)"]],
-  ["avemaria", "Ave Maria (on Bach's Prelude in C)", "", "1859", "song", "sacred", "A melody laid over the first prelude of Bach's Well-Tempered Clavier.", []],
-  ["romeo", "Roméo et Juliette", "", "1867", "opera", "opera", "Four love duets and Juliet's waltz song.", []],
-  ["marionette", "Funeral March of a Marionette", "", "1872", "orch", "programme screen", "Alfred Hitchcock's television theme.", []]
+  ["avemaria", "Ave Maria (on Bach's Prelude in C)", "", "1859", "song", "e top sacred", "A melody laid over the first prelude of Bach's Well-Tempered Clavier.", []],
+  ["romeo", "Roméo et Juliette", "", "1867", "opera", "e top opera", "Four love duets and Juliet's waltz song.", []],
+  ["marionette", "Funeral March of a Marionette", "", "1872", "orch", "e top programme screen", "Alfred Hitchcock's television theme.", []]
 ]],
 ["offenbach", "Jacques Offenbach", "Offenbach", 1819, 1880, "German-French", "Inventor of the operetta and Paris's satirist-in-chief.", [
   ["hoffmann", "Les contes d'Hoffmann", "", "1881", "opera", "e top opera", "Three tales of the poet's loves; contains the Barcarolle.", []],
-  ["orphee", "Orphée aux enfers", "", "1858", "opera", "opera", "A send-up of Greek myth whose ‘Galop infernal’ is the can-can.", []]
+  ["orphee", "Orphée aux enfers", "", "1858", "opera", "e top opera", "A send-up of Greek myth whose ‘Galop infernal’ is the can-can.", []]
 ]],
 ["franck", "César Franck", "Franck", 1822, 1890, "Belgian-French", "Organist of Sainte-Clotilde whose cyclic forms shaped a generation of French composers.", [
   ["sonata", "Violin Sonata in A", "", "1886", "cham", "e top fugue", "A wedding present for Eugène Ysaÿe; the finale is a canon between violin and piano.", ["David Oistrakh · Sviatoslav Richter", "Itzhak Perlman · Vladimir Ashkenazy", "Kaja Danczowska · Krystian Zimerman"]],
   ["pcf", "Prélude, Choral et Fugue", "FWV 21", "1884", "key", "e top fugue", "Bach's forms in late-Romantic harmony, ending as the chorale and fugue subject combine.", ["Alfred Cortot", "Murray Perahia"]],
   ["op18", "Prélude, Fugue et Variation", "Op. 18", "1862", "key", "fugue variations", "A gentle organ triptych, often played on piano.", []],
   ["symphony", "Symphony in D minor", "", "1888", "orch", "e top", "A cyclic symphony whose themes return transformed in the finale.", ["Pierre Monteux · Chicago Symphony (1961)"]],
-  ["variations", "Variations symphoniques", "", "1885", "conc", "variations", "A compact work for piano and orchestra.", []],
-  ["quintet", "Piano Quintet in F minor", "", "1879", "cham", "", "Passionate to the point of scandal at its premiere.", []],
+  ["variations", "Variations symphoniques", "", "1885", "conc", "e top variations", "A compact work for piano and orchestra.", []],
+  ["quintet", "Piano Quintet in F minor", "", "1879", "cham", "e top", "Passionate to the point of scandal at its premiere.", []],
   ["chorals", "Three Chorales for organ", "", "1890", "key", "", "His last works, written in his final months.", []],
   ["panis", "Panis angelicus", "", "1872", "song", "sacred", "A sacred song sung at countless weddings.", []]
 ]],
@@ -58,12 +58,12 @@ ERA("romantic", [
 ]],
 ["smetana", "Bedřich Smetana", "Smetana", 1824, 1884, "Czech", "Founder of Czech national music, who wrote much of it after going deaf.", [
   ["vlast", "Má vlast (incl. Vltava)", "", "1874–79", "orch", "e top programme nature folk", "Six tone poems on Bohemia; ‘Vltava’ follows the river from its sources to Prague.", ["Rafael Kubelík · Czech Philharmonic (1990)"], "Ma vlast"],
-  ["bride", "The Bartered Bride", "", "1866", "opera", "opera folk", "A village comedy with a sparkling overture.", []],
-  ["quartet1", "String Quartet No. 1 (“From My Life”)", "", "1876", "cham", "programme", "Autobiographical; a high, held E in the finale depicts the tinnitus that preceded his deafness.", []]
+  ["bride", "The Bartered Bride", "", "1866", "opera", "e top opera folk", "A village comedy with a sparkling overture.", []],
+  ["quartet1", "String Quartet No. 1 (“From My Life”)", "", "1876", "cham", "e top programme", "Autobiographical; a high, held E in the finale depicts the tinnitus that preceded his deafness.", []]
 ]],
 ["bruckner", "Anton Bruckner", "Bruckner", 1824, 1896, "Austrian", "An organist from Upper Austria whose symphonies are cathedrals of sound.", [
   ["sym4", "Symphony No. 4 in E♭ (“Romantic”)", "WAB 104", "1874/1880", "orch", "e top nature", "Horn calls through forest murmur, his most approachable symphony.", ["Karl Böhm · Vienna Philharmonic (1973)", "Günter Wand"]],
-  ["sym5", "Symphony No. 5 in B♭", "WAB 105", "1876", "orch", "e fugue", "Its finale fuses a double fugue with a brass chorale, his contrapuntal masterpiece.", ["Eugen Jochum (1964)", "Günter Wand"]],
+  ["sym5", "Symphony No. 5 in B♭", "WAB 105", "1876", "orch", "e top fugue", "Its finale fuses a double fugue with a brass chorale, his contrapuntal masterpiece.", ["Eugen Jochum (1964)", "Günter Wand"]],
   ["sym7", "Symphony No. 7 in E", "WAB 107", "1883", "orch", "e top lament", "The Adagio, with Wagner tubas, became his elegy for Wagner.", ["Herbert von Karajan · Vienna Philharmonic (1989)"]],
   ["sym8", "Symphony No. 8 in C minor", "WAB 108", "1890", "orch", "e top", "His largest completed symphony, with a vast Adagio.", ["Herbert von Karajan · Vienna Philharmonic (1988)", "Sergiu Celibidache · Munich Philharmonic (1993)"]],
   ["sym9", "Symphony No. 9 in D minor", "WAB 109", "1896", "orch", "e top", "Left with three movements at his death, ending in a searing Adagio.", ["Carlo Maria Giulini · Vienna Philharmonic (1988)"]],
@@ -76,9 +76,9 @@ ERA("romantic", [
 ["strauss2", "Johann Strauss II", "Johann Strauss II", 1825, 1899, "Austrian", "The ‘Waltz King’, admired by Brahms and Wagner alike.", [
   ["danube", "The Blue Danube", "Op. 314", "1867", "orch", "e top waltz screen", "The waltz of waltzes, also orbiting in 2001: A Space Odyssey.", ["Carlos Kleiber · Vienna Philharmonic (1989)", "Herbert von Karajan"], "Blue Danube"],
   ["fledermaus", "Die Fledermaus", "", "1874", "opera", "e top opera", "Champagne, disguises and a prison: the operetta of operettas.", ["Carlos Kleiber (1975)"]],
-  ["emperor", "Emperor Waltz", "Op. 437", "1889", "orch", "waltz", "Grand and nostalgic, opening with a march.", []],
-  ["woods", "Tales from the Vienna Woods", "Op. 325", "1868", "orch", "waltz", "A long waltz with a solo zither.", []],
-  ["tritsch", "Tritsch-Tratsch-Polka", "Op. 214", "1858", "orch", "polka", "A breathless polka about gossip.", []]
+  ["emperor", "Emperor Waltz", "Op. 437", "1889", "orch", "e top waltz", "Grand and nostalgic, opening with a march.", []],
+  ["woods", "Tales from the Vienna Woods", "Op. 325", "1868", "orch", "e top waltz", "A long waltz with a solo zither.", []],
+  ["tritsch", "Tritsch-Tratsch-Polka", "Op. 214", "1858", "orch", "e top polka", "A breathless polka about gossip.", []]
 ]],
 ["brahms", "Johannes Brahms", "Brahms", 1833, 1897, "German", "A Romantic in classical forms, heir to Beethoven and to Bach's counterpoint.", [
   ["sym1", "Symphony No. 1 in C minor", "Op. 68", "1876", "orch", "e top", "Twenty years in the making; Hans von Bülow called it ‘Beethoven's Tenth’.", ["Wilhelm Furtwängler", "Karl Böhm · Berlin Philharmonic (1959)"]],
@@ -118,9 +118,9 @@ ERA("romantic", [
 ]],
 ["borodin", "Alexander Borodin", "Borodin", 1833, 1887, "Russian", "A chemist who composed on Sundays and wrote some of Russia's best-loved tunes.", [
   ["polovtsian", "Polovtsian Dances (Prince Igor)", "", "1869–87", "opera", "e top opera dance", "Exotic, whirling dances from his unfinished opera.", []],
-  ["quartet2", "String Quartet No. 2 in D", "", "1881", "cham", "", "Its Nocturne became the song ‘And This Is My Beloved’.", ["Borodin Quartet"]],
-  ["steppes", "In the Steppes of Central Asia", "", "1880", "orch", "programme nature", "A caravan crosses the desert as Russian and Eastern tunes combine.", []],
-  ["sym2", "Symphony No. 2 in B minor", "", "1876", "orch", "", "Bold, epic and heroic.", []]
+  ["quartet2", "String Quartet No. 2 in D", "", "1881", "cham", "e top", "Its Nocturne became the song ‘And This Is My Beloved’.", ["Borodin Quartet"]],
+  ["steppes", "In the Steppes of Central Asia", "", "1880", "orch", "e top programme nature", "A caravan crosses the desert as Russian and Eastern tunes combine.", []],
+  ["sym2", "Symphony No. 2 in B minor", "", "1876", "orch", "e top", "Bold, epic and heroic.", []]
 ]],
 ["ponchielli", "Amilcare Ponchielli", "Ponchielli", 1834, 1886, "Italian", "Puccini's teacher.", [
   ["gioconda", "La Gioconda (Dance of the Hours)", "", "1876", "opera", "e top opera ballet screen", "Grand opera in Venice; its ballet appears in Disney's Fantasia.", []]
@@ -131,13 +131,13 @@ ERA("romantic", [
 ["saintsaens", "Camille Saint-Saëns", "Saint-Saëns", 1835, 1921, "French", "Prodigy, polymath and the fluent master of every form.", [
   ["organ", "Symphony No. 3 in C minor (“Organ”)", "Op. 78", "1886", "orch", "e top", "The organ enters quietly in the slow movement and blazes out in the finale.", ["Charles Munch · Boston Symphony (1959)"]],
   ["carnival", "The Carnival of the Animals", "", "1886", "cham", "e top programme nature", "A zoological fantasy he banned from publication in his lifetime, except for ‘The Swan’.", []],
-  ["macabre", "Danse macabre", "Op. 40", "1874", "orch", "programme waltz", "Death tunes his fiddle at midnight; xylophone skeletons dance.", []],
+  ["macabre", "Danse macabre", "Op. 40", "1874", "orch", "e top programme waltz", "Death tunes his fiddle at midnight; xylophone skeletons dance.", []],
   ["pc2", "Piano Concerto No. 2 in G minor", "Op. 22", "1868", "conc", "e top", "It was said to begin like Bach and end like Offenbach.", ["Arthur Rubinstein"]],
   ["pc5", "Piano Concerto No. 5 in F (“Egyptian”)", "Op. 103", "1896", "conc", "", "Written on holiday in Luxor, with Nubian song and Javanese gamelan colour.", ["Stephen Hough"]],
   ["cello1", "Cello Concerto No. 1 in A minor", "Op. 33", "1872", "conc", "", "A compact, single-span concerto beloved of cellists.", []],
   ["rondo", "Introduction and Rondo capriccioso", "Op. 28", "1863", "conc", "virtuoso", "Written for Sarasate: languid, then dazzling.", []],
   ["vc3", "Violin Concerto No. 3 in B minor", "Op. 61", "1880", "conc", "", "Also for Sarasate, with a barcarolle at its heart.", []],
-  ["samson", "Samson et Dalila", "", "1877", "opera", "opera", "Contains ‘Mon cœur s'ouvre à ta voix’ and the Bacchanale.", []],
+  ["samson", "Samson et Dalila", "", "1877", "opera", "e top opera", "Contains ‘Mon cœur s'ouvre à ta voix’ and the Bacchanale.", []],
   ["clarinet", "Clarinet Sonata", "Op. 167", "1921", "cham", "", "One of three wind sonatas written in his last year.", []]
 ]],
 ["delibes", "Léo Delibes", "Delibes", 1836, 1891, "French", "Ballet and opera composer admired by Tchaikovsky.", [
@@ -154,18 +154,18 @@ ERA("romantic", [
 ]],
 ["bizet", "Georges Bizet", "Bizet", 1838, 1875, "French", "Died at 36, three months after Carmen's lukewarm premiere.", [
   ["carmen", "Carmen", "", "1875", "opera", "e top opera", "The most popular opera in the world: the Habanera, the Toreador Song and a murder.", ["Thomas Beecham · Victoria de los Ángeles (1959)", "Claudio Abbado · Teresa Berganza (1977)", "Herbert von Karajan · Leontyne Price (1963)"]],
-  ["pecheurs", "Les pêcheurs de perles", "", "1863", "opera", "opera", "Contains the duet ‘Au fond du temple saint’.", ["Jussi Björling · Robert Merrill (1951)"]],
-  ["arlesienne", "L'Arlésienne Suites", "", "1872", "orch", "folk", "Incidental music for a Provençal tragedy, including the Farandole.", []],
-  ["symphony", "Symphony in C", "", "1855", "orch", "", "Written at 17 and lost until 1933.", []],
-  ["jeux", "Jeux d'enfants", "Op. 22", "1871", "key", "", "Twelve children's games for piano duet.", []]
+  ["pecheurs", "Les pêcheurs de perles", "", "1863", "opera", "e top opera", "Contains the duet ‘Au fond du temple saint’.", ["Jussi Björling · Robert Merrill (1951)"]],
+  ["arlesienne", "L'Arlésienne Suites", "", "1872", "orch", "e top folk", "Incidental music for a Provençal tragedy, including the Farandole.", []],
+  ["symphony", "Symphony in C", "", "1855", "orch", "e top", "Written at 17 and lost until 1933.", []],
+  ["jeux", "Jeux d'enfants", "Op. 22", "1871", "key", "e top", "Twelve children's games for piano duet.", []]
 ]],
 ["mussorgsky", "Modest Mussorgsky", "Mussorgsky", 1839, 1881, "Russian", "Self-taught, uncompromising and the most original of ‘The Five’.", [
   ["pictures", "Pictures at an Exhibition", "", "1874", "key", "e top programme", "A walk through a memorial exhibition of his friend Hartmann's drawings, ending at the Great Gate of Kiev.", ["Sviatoslav Richter (Sofia, 1958)", "Vladimir Horowitz (1951)"]],
   ["picturesravel", "Pictures at an Exhibition (orch. Ravel)", "", "1922", "orch", "e programme", "Ravel's orchestration made the piano suite world famous.", ["Fritz Reiner · Chicago Symphony", "Sergiu Celibidache"], "Pictures at an Exhibition Ravel"],
-  ["baldmountain", "Night on Bald Mountain", "", "1867", "orch", "programme screen", "A witches' sabbath, best known in Rimsky-Korsakov's version and Disney's Fantasia.", []],
+  ["baldmountain", "Night on Bald Mountain", "", "1867", "orch", "e top programme screen", "A witches' sabbath, best known in Rimsky-Korsakov's version and Disney's Fantasia.", []],
   ["boris", "Boris Godunov", "", "1869/1872", "opera", "e top opera", "A guilty tsar, a pretender and the Russian people as protagonist.", ["Boris Christoff", "Valery Gergiev"]],
-  ["khovanshchina", "Khovanshchina", "", "1880", "opera", "opera", "Left unfinished; opens with ‘Dawn on the Moscow River’.", []],
-  ["songsdeath", "Songs and Dances of Death", "", "1877", "song", "", "Death appears as lullaby-singer, serenader, dancer and field marshal.", []]
+  ["khovanshchina", "Khovanshchina", "", "1880", "opera", "e top opera", "Left unfinished; opens with ‘Dawn on the Moscow River’.", []],
+  ["songsdeath", "Songs and Dances of Death", "", "1877", "song", "e top", "Death appears as lullaby-singer, serenader, dancer and field marshal.", []]
 ]],
 ["tchaikovsky", "Pyotr Ilyich Tchaikovsky", "Tchaikovsky", 1840, 1893, "Russian", "Russia's great melodist, master of symphony, ballet and opera.", [
   ["sym6", "Symphony No. 6 in B minor (“Pathétique”)", "Op. 74", "1893", "orch", "e top lament", "His last symphony, premiered nine days before his death, ending in a slow lament.", ["Yevgeny Mravinsky · Leningrad Philharmonic (1960)", "Herbert von Karajan"]],
@@ -176,7 +176,7 @@ ERA("romantic", [
   ["vc", "Violin Concerto in D", "Op. 35", "1878", "conc", "e top", "Called unplayable at first; now one of the most played.", ["Jascha Heifetz · Fritz Reiner (1957)", "David Oistrakh", "Nathan Milstein · Claudio Abbado"]],
   ["rococo", "Variations on a Rococo Theme", "Op. 33", "1877", "conc", "variations", "Elegant variations for cello and orchestra in homage to Mozart.", ["Mstislav Rostropovich · Herbert von Karajan"]],
   ["swan", "Swan Lake", "Op. 20", "1877", "orch", "e top ballet", "The ballet of the swan queen and her rival, the black swan.", ["André Previn · London Symphony"]],
-  ["nutcracker", "The Nutcracker", "Op. 71", "1892", "orch", "e top ballet", "A Christmas ballet with the celesta's Sugar Plum Fairy.", []],
+  ["nutcracker", "The Nutcracker", "Op. 71", "1892", "orch", "e top ballet", "A Christmas ballet with the celesta's Sugar Plum Fairy.", ["Valery Gergiev · Kirov Orchestra (1998)"]],
   ["sleeping", "The Sleeping Beauty", "Op. 66", "1890", "orch", "ballet", "His grandest ballet score.", []],
   ["romeo", "Romeo and Juliet (Fantasy-Overture)", "", "1880", "orch", "e programme", "The love theme is one of the most famous in music.", []],
   ["1812", "1812 Overture", "Op. 49", "1880", "orch", "programme", "Napoleon's retreat, with church bells and cannon.", []],
@@ -195,11 +195,11 @@ ERA("romantic", [
 ]],
 ["dvorak", "Antonín Dvořák", "Dvořák", 1841, 1904, "Czech", "Brahms's protégé, who brought Bohemian song into the concert hall and spent three years in America.", [
   ["sym9", "Symphony No. 9 in E minor (“From the New World”)", "Op. 95", "1893", "orch", "e top folk screen", "Written in New York; the Largo's cor anglais theme became a spiritual.", ["István Kertész · Vienna Philharmonic (1961)", "George Szell · Cleveland Orchestra", "Rafael Kubelík · Berlin Philharmonic"]],
-  ["sym8", "Symphony No. 8 in G", "Op. 88", "1889", "orch", "e top folk nature", "Pastoral, birdsong-filled and full of Bohemian dance.", []],
+  ["sym8", "Symphony No. 8 in G", "Op. 88", "1889", "orch", "e top folk nature", "Pastoral, birdsong-filled and full of Bohemian dance.", ["Rafael Kubelík · Berlin Philharmonic (1966)"]],
   ["sym7", "Symphony No. 7 in D minor", "Op. 70", "1885", "orch", "", "His darkest and most Brahmsian symphony.", []],
   ["cello", "Cello Concerto in B minor", "Op. 104", "1895", "conc", "e top", "Brahms said that had he known a cello concerto could be written like this, he would have written one long ago.", ["Mstislav Rostropovich · Herbert von Karajan (1968)", "Jacqueline du Pré · Daniel Barenboim (1970)", "Pierre Fournier · George Szell"]],
   ["vc", "Violin Concerto in A minor", "Op. 53", "1880", "conc", "folk", "Written for Joachim, with a furiant finale.", []],
-  ["american", "String Quartet No. 12 in F (“American”)", "Op. 96", "1893", "cham", "e top folk", "Written in a summer in Spillville, Iowa.", []],
+  ["american", "String Quartet No. 12 in F (“American”)", "Op. 96", "1893", "cham", "e top folk", "Written in a summer in Spillville, Iowa.", ["Pavel Haas Quartet (2010)"]],
   ["quintet2", "Piano Quintet No. 2 in A", "Op. 81", "1887", "cham", "e folk", "Its slow movement is a dumka; the scherzo a furiant.", []],
   ["dumky", "Piano Trio No. 4 (“Dumky”)", "Op. 90", "1891", "cham", "folk hungarian", "Six dumky, Slavic laments that swing into wild dances.", []],
   ["serenade", "Serenade for Strings in E", "Op. 22", "1875", "orch", "", "Written in under two weeks, gentle and lyrical.", []],
@@ -210,7 +210,7 @@ ERA("romantic", [
   ["humoresque", "Humoresque in G♭", "Op. 101 No. 7", "1894", "key", "", "A lilting piano miniature that became a worldwide hit.", []]
 ]],
 ["massenet", "Jules Massenet", "Massenet", 1842, 1912, "French", "The most popular French opera composer of the late 19th century.", [
-  ["thais", "Thaïs: Méditation", "", "1894", "opera", "opera", "The violin interlude depicting a courtesan's conversion.", []],
+  ["thais", "Thaïs: Méditation", "", "1894", "opera", "e top opera", "The violin interlude depicting a courtesan's conversion.", []],
   ["werther", "Werther", "", "1892", "opera", "e top opera", "After Goethe; contains ‘Pourquoi me réveiller’.", []],
   ["manon", "Manon", "", "1884", "opera", "e top opera", "A young woman who wants love and luxury both.", []]
 ]],
@@ -221,20 +221,20 @@ ERA("romantic", [
 ["grieg", "Edvard Grieg", "Grieg", 1843, 1907, "Norwegian", "Norway's national voice, a miniaturist of genius.", [
   ["pc", "Piano Concerto in A minor", "Op. 16", "1868", "conc", "e top", "Opens with a timpani roll and a cascade of piano octaves.", ["Dinu Lipatti (1947)", "Radu Lupu · André Previn", "Leif Ove Andsnes"]],
   ["peergynt", "Peer Gynt Suites", "Opp. 46 & 55", "1888/1891", "orch", "e top programme nature", "‘Morning Mood’, ‘In the Hall of the Mountain King’ and ‘Solveig's Song’.", ["Thomas Beecham"]],
-  ["holberg", "Holberg Suite", "Op. 40", "1884", "orch", "baroquedance", "A Baroque-style suite for strings.", []],
+  ["holberg", "Holberg Suite", "Op. 40", "1884", "orch", "e top baroquedance", "A Baroque-style suite for strings.", []],
   ["lyric", "Lyric Pieces", "", "1867–1901", "key", "e top", "Sixty-six piano miniatures in ten books.", ["Emil Gilels (1974)", "Leif Ove Andsnes"]],
   ["ballade", "Ballade in G minor", "Op. 24", "1876", "key", "variations folk", "Variations on a Norwegian folk song, written after his parents' deaths.", []],
-  ["vsonata3", "Violin Sonata No. 3 in C minor", "Op. 45", "1887", "cham", "", "Dramatic and passionate.", []]
+  ["vsonata3", "Violin Sonata No. 3 in C minor", "Op. 45", "1887", "cham", "e top", "Dramatic and passionate.", []]
 ]],
 ["widor", "Charles-Marie Widor", "Widor", 1844, 1937, "French", "Organist of Saint-Sulpice for 64 years.", [
   ["toccata", "Organ Symphony No. 5 (Toccata)", "Op. 42 No. 1", "1879", "key", "e top", "Its Toccata is the most famous wedding recessional.", ["Charles-Marie Widor (1932)"]]
 ]],
 ["rimsky", "Nikolai Rimsky-Korsakov", "Rimsky-Korsakov", 1844, 1908, "Russian", "Naval officer turned master orchestrator and teacher of Stravinsky.", [
   ["scheherazade", "Scheherazade", "Op. 35", "1888", "orch", "e top programme", "A solo violin plays the storyteller of the Arabian Nights.", ["Fritz Reiner · Chicago Symphony (1960)", "Thomas Beecham · Royal Philharmonic", "Kirill Kondrashin · Concertgebouw Orchestra (1979)"]],
-  ["capriccio", "Capriccio espagnol", "Op. 34", "1887", "orch", "spanish", "A dazzling showcase of Spanish colour.", []],
-  ["easter", "Russian Easter Festival Overture", "Op. 36", "1888", "orch", "sacred", "Orthodox chant and pagan celebration.", []],
-  ["bumblebee", "Flight of the Bumblebee", "", "1900", "orch", "opera virtuoso nature", "An interlude from The Tale of Tsar Saltan.", []],
-  ["cockerel", "The Golden Cockerel", "", "1907", "opera", "opera", "A satirical fairy-tale opera banned by the censors.", []]
+  ["capriccio", "Capriccio espagnol", "Op. 34", "1887", "orch", "e top spanish", "A dazzling showcase of Spanish colour.", []],
+  ["easter", "Russian Easter Festival Overture", "Op. 36", "1888", "orch", "e top sacred", "Orthodox chant and pagan celebration.", []],
+  ["bumblebee", "Flight of the Bumblebee", "", "1900", "orch", "e top opera virtuoso nature", "An interlude from The Tale of Tsar Saltan.", []],
+  ["cockerel", "The Golden Cockerel", "", "1907", "opera", "e top opera", "A satirical fairy-tale opera banned by the censors.", []]
 ]],
 ["sarasate", "Pablo de Sarasate", "Sarasate", 1844, 1908, "Spanish", "The violin virtuoso for whom Bruch, Lalo and Saint-Saëns wrote.", [
   ["zigeuner", "Zigeunerweisen", "Op. 20", "1878", "conc", "e top virtuoso folk hungarian", "Gypsy airs: a lament then a dazzling csárdás.", ["Jascha Heifetz", "Itzhak Perlman"]],

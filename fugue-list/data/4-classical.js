@@ -1,19 +1,19 @@
 ERA("classical", [
 ["cpebach", "Carl Philipp Emanuel Bach", "C.P.E. Bach", 1714, 1788, "German", "The most famous Bach of his day and master of the emotional, surprising ‘sensitive style’.", [
-  ["wq67", "Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”)", "Wq 67", "1787", "key", "", "A late, wildly unpredictable fantasia he subtitled ‘C.P.E. Bach's feelings’.", []],
-  ["wq23", "Harpsichord Concerto in D minor", "Wq 23", "1748", "conc", "", "A storm-and-stress concerto decades before the term existed.", []],
-  ["magnificat", "Magnificat", "Wq 215", "1749", "chor", "fugue sacred", "Written in Leipzig in his father's last year; it ends with a big fugue.", []],
+  ["wq67", "Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”)", "Wq 67", "1787", "key", "e top", "A late, wildly unpredictable fantasia he subtitled ‘C.P.E. Bach's feelings’.", []],
+  ["wq23", "Harpsichord Concerto in D minor", "Wq 23", "1748", "conc", "e top", "A storm-and-stress concerto decades before the term existed.", []],
+  ["magnificat", "Magnificat", "Wq 215", "1749", "chor", "e top fugue sacred", "Written in Leipzig in his father's last year; it ends with a big fugue.", []],
   ["hamburg", "Hamburg Symphonies", "Wq 182", "1773", "orch", "e top", "Six string symphonies full of abrupt silences and harmonic shocks.", ["The English Concert · Trevor Pinnock"]],
-  ["kenner", "Sonatas for Connoisseurs and Amateurs", "Wq 55–61", "1779–87", "key", "", "Six collections of sonatas, rondos and fantasias.", []],
+  ["kenner", "Sonatas for Connoisseurs and Amateurs", "Wq 55–61", "1779–87", "key", "e top", "Six collections of sonatas, rondos and fantasias.", []],
   ["solfeggietto", "Solfeggietto in C minor", "H. 220", "1766", "key", "", "A short toccata-like study known to every piano student.", []]
 ]],
 ["gluck", "Christoph Willibald Gluck", "Gluck", 1714, 1787, "German", "Reformed opera so that the music served the drama rather than the singers.", [
   ["orfeo", "Orfeo ed Euridice", "", "1762", "opera", "e top opera", "His reform opera, with ‘Che farò senza Euridice’ and the ‘Dance of the Blessed Spirits’.", ["Janet Baker · Raymond Leppard (1982)", "Kathleen Ferrier"]],
-  ["iphigenie", "Iphigénie en Tauride", "", "1779", "opera", "opera", "His Paris masterpiece, opening with a storm that flows straight into the drama.", []]
+  ["iphigenie", "Iphigénie en Tauride", "", "1779", "opera", "e top opera", "His Paris masterpiece, opening with a storm that flows straight into the drama.", []]
 ]],
 ["haydn", "Joseph Haydn", "Haydn", 1732, 1809, "Austrian", "‘Father of the symphony and the string quartet’, for decades in the service of the Esterházy princes.", [
   ["sym104", "Symphony No. 104 in D (“London”)", "Hob. I:104", "1795", "orch", "e top", "His last symphony, written for Salomon's London concerts.", ["Colin Davis · Concertgebouw Orchestra", "Eugen Jochum · London Philharmonic"]],
-  ["sym94", "Symphony No. 94 in G (“Surprise”)", "Hob. I:94", "1791", "orch", "e top", "The ‘surprise’ is a fortissimo chord in the quiet slow movement.", []],
+  ["sym94", "Symphony No. 94 in G (“Surprise”)", "Hob. I:94", "1791", "orch", "e top", "The ‘surprise’ is a fortissimo chord in the quiet slow movement.", ["Antal Doráti · Philharmonia Hungarica"]],
   ["sym45", "Symphony No. 45 in F♯ minor (“Farewell”)", "Hob. I:45", "1772", "orch", "e", "In the finale the players leave one by one, a hint to the prince that his musicians wanted to go home.", []],
   ["sym101", "Symphony No. 101 in D (“The Clock”)", "Hob. I:101", "1794", "orch", "", "Named after the ticking accompaniment of its slow movement.", []],
   ["sym100", "Symphony No. 100 in G (“Military”)", "Hob. I:100", "1794", "orch", "", "Triangle, cymbals and bass drum bring Turkish military music into the symphony.", []],
@@ -122,7 +122,7 @@ ERA("classical", [
   ["sym6", "Symphony No. 6 in F (“Pastoral”)", "Op. 68", "1808", "orch", "e programme nature", "Feelings on arriving in the country, a brook, birds, a storm and a shepherd's song.", ["Karl Böhm · Vienna Philharmonic (1971)", "Bruno Walter · Columbia Symphony"]],
   ["sym7", "Symphony No. 7 in A", "Op. 92", "1812", "orch", "e screen", "Wagner's ‘apotheosis of the dance’; the Allegretto was encored at the premiere.", ["Carlos Kleiber · Vienna Philharmonic (1976)"]],
   ["sym8", "Symphony No. 8 in F", "Op. 93", "1812", "orch", "", "Short, witty and explosive.", []],
-  ["sym9", "Symphony No. 9 in D minor (“Choral”)", "Op. 125", "1824", "orch", "e top fugue screen", "The first symphony with voices; the finale sets Schiller's Ode to Joy and builds to a double fugue.", ["Wilhelm Furtwängler · Bayreuth (1951)", "Herbert von Karajan · Berlin Philharmonic (1963)", "John Eliot Gardiner"]],
+  ["sym9", "Symphony No. 9 in D minor (“Choral”)", "Op. 125", "1824", "orch", "e top fugue screen", "The symphony that brought voices into the genre for good; the finale sets Schiller's Ode to Joy and builds to a double fugue.", ["Wilhelm Furtwängler · Bayreuth (1951)", "Herbert von Karajan · Berlin Philharmonic (1963)", "John Eliot Gardiner"]],
   ["pc3", "Piano Concerto No. 3 in C minor", "Op. 37", "1803", "conc", "", "Mozart's C minor concerto reimagined with Beethoven's drama.", []],
   ["pc4", "Piano Concerto No. 4 in G", "Op. 58", "1806", "conc", "e", "Begins with the piano alone; the slow movement is a dialogue between soloist and stern strings.", ["Wilhelm Kempff · Ferdinand Leitner", "Emil Gilels · George Szell", "Krystian Zimerman · Leonard Bernstein"]],
   ["pc5", "Piano Concerto No. 5 in E♭ (“Emperor”)", "Op. 73", "1809", "conc", "e", "His grandest concerto, written as Napoleon's army shelled Vienna.", ["Arturo Benedetti Michelangeli · Carlo Maria Giulini (1979)", "Wilhelm Kempff · Ferdinand Leitner", "Leon Fleisher · George Szell"]],

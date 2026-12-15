@@ -1,28 +1,28 @@
 ERA("baroque", [
 ["vivaldi", "Antonio Vivaldi", "Vivaldi", 1678, 1741, "Italian", "The ‘Red Priest’ of Venice, who fixed the three-movement concerto form.", [
   ["seasons", "The Four Seasons", "Op. 8", "1725", "conc", "e top programme nature", "Four violin concertos with sonnets describing birdsong, a summer storm, a drunken harvest and ice.", ["Il Giardino Armonico (1994)", "Europa Galante · Fabio Biondi (1991)", "I Musici · Felix Ayo (1959)", "Nigel Kennedy (1989)"]],
-  ["estro", "L'estro armonico", "Op. 3", "1711", "conc", "e top", "Twelve concertos that took Europe by storm; Bach transcribed six of them.", []],
-  ["gloria", "Gloria", "RV 589", "c. 1715", "chor", "e top sacred", "Joyful choral writing with trumpet and oboe, the best known of his sacred works.", []],
-  ["stabat", "Stabat Mater", "RV 621", "1712", "chor", "sacred lament", "A dark, compact setting for alto and strings.", ["Andreas Scholl", "Sara Mingardo · Concerto Italiano"]],
+  ["estro", "L'estro armonico", "Op. 3", "1711", "conc", "e top", "Twelve concertos that took Europe by storm; Bach transcribed six of them.", ["Europa Galante · Fabio Biondi (1998)"]],
+  ["gloria", "Gloria", "RV 589", "c. 1715", "chor", "e top sacred", "Joyful choral writing with trumpet and oboe, the best known of his sacred works.", ["The English Concert · Trevor Pinnock"]],
+  ["stabat", "Stabat Mater", "RV 621", "1712", "chor", "e top sacred lament", "A dark, compact setting for alto and strings.", ["Andreas Scholl", "Sara Mingardo · Concerto Italiano"]],
   ["nisi", "Nisi Dominus", "RV 608", "c. 1715", "chor", "sacred", "A psalm setting whose slow ‘Cum dederit’ is one of his most haunting arias.", []],
-  ["folia", "La Folia (Trio Sonata in D minor)", "Op. 1 No. 12, RV 63", "1705", "cham", "variations", "Twenty variations on the Folia theme for two violins and continuo.", ["Il Giardino Armonico"]],
+  ["folia", "La Folia (Trio Sonata in D minor)", "Op. 1 No. 12, RV 63", "1705", "cham", "e top variations", "Twenty variations on the Folia theme for two violins and continuo.", ["Il Giardino Armonico"]],
   ["lute", "Lute Concerto in D", "RV 93", "c. 1730", "conc", "", "A guitarists' favourite; the Largo is a gem.", []],
   ["juditha", "Juditha triumphans", "RV 644", "1716", "chor", "sacred", "His only surviving oratorio, written for the women musicians of the Ospedale della Pietà.", []]
 ]],
 ["telemann", "Georg Philipp Telemann", "Telemann", 1681, 1767, "German", "The most prolific major composer in history and, in his day, more famous than Bach.", [
   ["tafel", "Tafelmusik (Musique de table)", "TWV 55", "1733", "cham", "e top baroquedance", "Three ‘productions’ of dinner music: suites, concertos, quartets and trios.", ["Musica Antiqua Köln · Reinhard Goebel"]],
-  ["viola", "Viola Concerto in G", "TWV 51:G9", "c. 1720", "conc", "", "Possibly the first concerto ever written for viola.", []],
-  ["fantasias", "Twelve Fantasias for solo flute", "TWV 40:2–13", "1733", "inst", "", "Solo flute music that implies harmony, and even fugue, in a single line.", []],
-  ["paris", "Paris Quartets", "", "1730/1738", "cham", "", "Quartets for flute, violin, viola da gamba and continuo that were a hit in Paris.", []],
-  ["wasser", "Wassermusik (Hamburger Ebb' und Flut)", "TWV 55:C3", "1723", "orch", "baroquedance programme nature", "A water suite for the Hamburg admiralty, with movements for Neptune, the tides and the winds.", []]
+  ["viola", "Viola Concerto in G", "TWV 51:G9", "c. 1720", "conc", "e top", "Possibly the first concerto ever written for viola.", []],
+  ["fantasias", "Twelve Fantasias for solo flute", "TWV 40:2–13", "1733", "inst", "e top", "Solo flute music that implies harmony, and even fugue, in a single line.", []],
+  ["paris", "Paris Quartets", "", "1730/1738", "cham", "e top", "Quartets for flute, violin, viola da gamba and continuo that were a hit in Paris.", []],
+  ["wasser", "Wassermusik (Hamburger Ebb' und Flut)", "TWV 55:C3", "1723", "orch", "e top baroquedance programme nature", "A water suite for the Hamburg admiralty, with movements for Neptune, the tides and the winds.", []]
 ]],
 ["rameau", "Jean-Philippe Rameau", "Rameau", 1683, 1764, "French", "The great theorist of harmony and the boldest French opera composer of the 18th century.", [
   ["clavecin", "Pièces de clavecin", "", "1706–28", "key", "e top baroquedance", "Character pieces including ‘Le Rappel des oiseaux’, ‘Les Sauvages’, ‘La Poule’ and the ‘Gavotte et six doubles’.", ["Christophe Rousset", "Alexandre Tharaud (piano)"]],
   ["enharmonique", "L'Enharmonique", "", "1728", "key", "", "A harpsichord piece built around a startling enharmonic modulation.", []],
   ["hippolyte", "Hippolyte et Aricie", "", "1733", "opera", "e top opera", "His first opera, written at 50; its daring harmony scandalised Lully's admirers.", ["Les Musiciens du Louvre · Marc Minkowski"]],
-  ["indes", "Les Indes galantes", "", "1735", "opera", "opera ballet", "An opéra-ballet set in exotic lands, with the ‘Danse des sauvages’.", ["Les Arts Florissants · William Christie"]],
-  ["platee", "Platée", "", "1745", "opera", "opera", "A comedy about a vain marsh nymph who believes Jupiter loves her.", ["Marc Minkowski"]],
-  ["boreades", "Les Boréades", "", "1763", "opera", "opera", "His last opera, rehearsed in 1763 but not staged until 1982.", ["John Eliot Gardiner"]]
+  ["indes", "Les Indes galantes", "", "1735", "opera", "e top opera ballet", "An opéra-ballet set in exotic lands, with the ‘Danse des sauvages’.", ["Les Arts Florissants · William Christie"]],
+  ["platee", "Platée", "", "1745", "opera", "e top opera", "A comedy about a vain marsh nymph who believes Jupiter loves her.", ["Marc Minkowski"]],
+  ["boreades", "Les Boréades", "", "1763", "opera", "e top opera", "His last opera, rehearsed in 1763 but not staged until 1982.", ["John Eliot Gardiner"]]
 ]],
 ["bach", "Johann Sebastian Bach", "J.S. Bach", 1685, 1750, "German", "Cantor of Leipzig and the summit of fugue and counterpoint.", [
   ["wtc1", "The Well-Tempered Clavier, Book I", "BWV 846–869", "1722", "key", "e top fugue", "Twenty-four preludes and fugues, one pair in every major and minor key.", ["Sviatoslav Richter (1970–73)", "András Schiff (ECM, 2011)", "Glenn Gould", "Edwin Fischer (1933–36)"], "Well-Tempered Clavier Book 1"],
@@ -76,7 +76,7 @@ ERA("baroque", [
   ["messiah", "Messiah", "HWV 56", "1741", "chor", "e top fugue sacred", "Composed in about three weeks; its choruses include the ‘Hallelujah’ and a closing ‘Amen’ fugue.", ["Academy of Ancient Music · Christopher Hogwood (1980)", "Monteverdi Choir · John Eliot Gardiner (1982)", "Les Arts Florissants · William Christie", "The English Concert · Trevor Pinnock (1988)"]],
   ["water", "Water Music", "HWV 348–350", "1717", "orch", "e top baroquedance", "Three suites first played on a barge for George I on the Thames.", ["The English Concert · Trevor Pinnock", "Le Concert des Nations · Jordi Savall"]],
   ["fireworks", "Music for the Royal Fireworks", "HWV 351", "1749", "orch", "e top baroquedance", "Written for a London celebration of peace; the fireworks pavilion caught fire.", ["Le Concert Spirituel · Hervé Niquet (2002)"]],
-  ["zadok", "Zadok the Priest", "HWV 258", "1727", "chor", "e top sacred", "A coronation anthem sung at every British coronation since 1727, famous for its slowly building introduction.", []],
+  ["zadok", "Zadok the Priest", "HWV 258", "1727", "chor", "e top sacred", "A coronation anthem sung at every British coronation since 1727, famous for its slowly building introduction.", ["The Sixteen · Harry Christophers (2009)"]],
   ["dixit", "Dixit Dominus", "HWV 232", "1707", "chor", "fugue sacred", "Written in Rome at 22: fiery, virtuosic choral writing.", []],
   ["israel", "Israel in Egypt", "HWV 54", "1739", "chor", "fugue sacred programme", "A choral epic with musical plagues: buzzing flies, hailstones and darkness.", []],
   ["solomon", "Solomon", "HWV 67", "1749", "chor", "sacred", "An oratorio containing ‘The Arrival of the Queen of Sheba’.", []],
@@ -95,11 +95,11 @@ ERA("baroque", [
 ]],
 ["scarlatti", "Domenico Scarlatti", "Scarlatti", 1685, 1757, "Italian", "Spent most of his life in Spain writing 555 single-movement keyboard sonatas.", [
   ["sonatas", "Keyboard Sonatas", "K. 1–555", "1738–57", "key", "e top", "Sonatas for Queen Maria Barbara of Spain, full of guitar strums, leaps and crossed hands.", ["Vladimir Horowitz", "Mikhail Pletnev", "Scott Ross (harpsichord)", "Yevgeny Sudbin"], "Scarlatti Sonatas"],
-  ["k141", "Sonata in D minor", "K. 141", "", "key", "virtuoso", "Rapid repeated notes, like a mandolin strummed at speed.", ["Martha Argerich"]],
+  ["k141", "Sonata in D minor", "K. 141", "", "key", "e top virtuoso", "Rapid repeated notes, like a mandolin strummed at speed.", ["Martha Argerich"]],
   ["k30", "Sonata in G minor (“Cat's Fugue”)", "K. 30", "1738", "key", "fugue", "A fugue on a leaping subject said to have been walked out by his cat on the keyboard.", []],
-  ["k87", "Sonata in B minor", "K. 87", "", "key", "", "A slow, four-voice sonata of almost fugal texture.", ["Vladimir Horowitz"]],
-  ["k466", "Sonata in F minor", "K. 466", "", "key", "", "A sorrowful, intimate Andante.", []],
-  ["k380", "Sonata in E", "K. 380", "", "key", "", "A ceremonial, fanfare-like sonata and a Horowitz favourite.", ["Vladimir Horowitz"]],
+  ["k87", "Sonata in B minor", "K. 87", "", "key", "e top", "A slow, four-voice sonata of almost fugal texture.", ["Vladimir Horowitz"]],
+  ["k466", "Sonata in F minor", "K. 466", "", "key", "e top", "A sorrowful, intimate Andante.", []],
+  ["k380", "Sonata in E", "K. 380", "", "key", "e top", "A ceremonial, fanfare-like sonata and a Horowitz favourite.", ["Vladimir Horowitz"]],
   ["k9", "Sonata in D minor (“Pastorale”)", "K. 9", "1738", "key", "", "A gentle, lilting early sonata.", []]
 ]],
 ["zelenka", "Jan Dismas Zelenka", "Zelenka", 1679, 1745, "Bohemian", "Bass player at the Dresden court, whose harmonically daring sacred music Bach admired.", [

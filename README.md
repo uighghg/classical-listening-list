@@ -4,6 +4,8 @@ A personal listening list for classical music: one web page with a catalogue of 
 
 **If you are reviewing it, read [What to review](#what-to-review) first.** You don't need to run anything: the `review/` folder has short summaries of all the data.
 
+**If you are a coding agent** (Codex, Antigravity or another), [AGENTS.md](AGENTS.md) is your brief: it says how to build and use the page, where to write your remarks and in what format.
+
 ## What the page is
 
 It is a single HTML file with three tabs.
@@ -48,6 +50,8 @@ The source itself is in `fugue-list/` (the name is historical: the list began as
 
 | Path | What it holds |
 |---|---|
+| `AGENTS.md` | The brief for coding agents that review the list, with the format for their remarks. |
+| `remarks/` | Where reviewing agents write their remarks, one file each. |
 | `fugue-list/README.md` | The data formats and a full description of what the page does. |
 | `fugue-list/CLAUDE.md` | The architecture, the commands and the Lineage research rules. |
 | `fugue-list/genre.json` | The eras, forms, wording and settings of the list. |
@@ -85,7 +89,7 @@ The owner wants to make the list meaningfully better and has no fixed direction,
 - **Give a source for a correction.** A factual correction should come with where it can be checked.
 - **Say how sure you are.** Keep "this is wrong" apart from "this could be better" and from "this is my taste".
 - **Rank them.** Put the remarks that would change the list most at the top.
-- **Say what you could not check.** You are reading the source and screenshots, not using the live page.
+- **Say what you could not check.** You are reading the source and screenshots, not using the live page. An agent that can run Node can build the page and use a local preview of it: see [AGENTS.md](AGENTS.md).
 
 ### What is already decided
 

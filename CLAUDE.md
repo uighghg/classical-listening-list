@@ -19,6 +19,7 @@ The list is built on the `listening-list` skill (`~/.claude/skills/listening-lis
   - **Data:** `genre.json`, `data/` (curated era files, `complete/`, `categories.json`, `ranking.json`), `lineage/` and `legacy-links.json`.
   - **Code:** `page.html`, `build.mjs` and `tools/`.
   - **Built pages:** `classical-listening-list.html` and `classical-listening-list-friends.html`.
+- `AGENTS.md` and `remarks/` are for reviewing agents (see "GitHub repository" below): the brief they load, and where their remarks land.
 - `README.md` and `review/` are for outside reviewers (see "GitHub repository" below). `review/` holds four Markdown digests of the data, written by `node tools/digest.mjs`, and six screenshots.
 - `fugue-list-backup-before-skill.zip` is the project as it was before the move to the skill template.
 - `.claude/launch.json` holds preview servers for this list and for the sibling lists:
@@ -35,8 +36,9 @@ There is no package.json and no test suite. Everything is plain Node (ESM).
 This folder is a git repository, pushed to the **public** repository https://github.com/uighghg/classical-listening-list (made 2026-12-15). The user made it so that other assistants (ChatGPT, Gemini) can read the list and give remarks on it.
 
 - **It is public, so keep private things out.** No marks or scores, no name, no email. Commits use the account's GitHub noreply address, set in this repository's own git config.
-- **Not in the repository** (see `.gitignore`): the built pages, `fugue-list/preview/`, `fugue-list/trial/`, the backup zip, `listening-list.skill`, `.claude/` and `AGENTS.md`.
+- **Not in the repository** (see `.gitignore`): the built pages, `fugue-list/preview/`, `fugue-list/trial/`, the backup zip, `listening-list.skill` and `.claude/`.
 - **`README.md` is the brief for reviewers:** what the list is, where things are, what kind of remarks are wanted, and what was decided on purpose. Keep its "What is already decided" list in step with the State section here.
+- **`AGENTS.md` is the brief for coding agents** (Codex, Antigravity), which load it by themselves. It tells them to review, to change nothing, and to write their remarks to `remarks/<name>.md`. It is public, so it holds nothing private. Added 2026-12-17; it replaced a stale copy of this file that had been made for Codex.
 - **After changing data, run `node tools/digest.mjs`** from `fugue-list/` so that `review/*.md` match, then commit. Push only when the user asks.
 
 ## Common commands

@@ -83,6 +83,7 @@ Judge the look against what it sets out to be (see "The look" in the README): a 
 - **Density.** Where is the page too full, and where does it waste room? The opened row and the Lineage reading panel deserve a close look.
 - **The Lineage map.** Is it legible at rest, zoomed out and zoomed in? Does it invite exploring, or does it need explaining?
 - **The phone.** Is it a designed layout or the desktop one squeezed?
+- **Light and dark.** The page follows the system's colour scheme. Judge both: the highlighter idea was drawn for paper, so say whether it survives the dark theme.
 
 For your three most important design remarks, **show the change**: a mock-up as a standalone HTML file or an image in `remarks/<your-name>/`.
 

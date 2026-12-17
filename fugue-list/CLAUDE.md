@@ -26,7 +26,7 @@ node tools/tagcheck.mjs [id …]          # hints: titles that suggest a missing
 node tools/dupcheck.mjs [id …]          # hints: complete-works entries that look like a curated work
 node tools/settags.mjs <tags.json> [stars.json]  # rewrite curated tags; given stars.json, every work NOT listed loses its star
 node tools/preview.mjs [port]           # local preview: main page on :8765, friend copy on :8766 (see Local preview)
-node tools/digest.mjs                   # rewrite ../review/*.md, the Markdown digests of the data for outside reviewers
+node tools/digest.mjs                   # rewrite ../review/*.md, the Markdown digests of the data for outside reviewers (and marks.md from ../review/marks.json)
 ```
 
 The tools take composer ids as separate arguments. In zsh an unquoted `$LIST` is not word-split, so pass an array (`"${IDS[@]}"`). Otherwise the tools silently treat the whole list as one id and report nothing.

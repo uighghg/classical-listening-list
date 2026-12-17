@@ -13,7 +13,7 @@ You may know the owner from your own memory of them: their taste, their instrume
 ### Before you start
 
 1. **Read [README.md](README.md).** It says what the list is, where things are, what was decided on purpose and what is known to be weak.
-2. **Read the four summaries in `review/`.** They hold all the data in a form made for reading: the composers, the starred top works, every curated work, and the Lineage ideas and links.
+2. **Read the summaries in `review/`.** They hold all the data in a form made for reading: the composers, the starred top works, every curated work, and the Lineage ideas and links. `review/marks.md` is different: it is what the owner has heard so far and the score they gave each work.
 3. **Build the page and open it in a browser.** The usability and design parts can't be done from the source alone. It needs Node and nothing else:
 
    ```bash
@@ -24,6 +24,14 @@ You may know the owner from your own memory of them: their taste, their instrume
    ```
 
    The preview keeps marks in the browser's localStorage. Spotify is not available in it. The built pages and `fugue-list/preview/` are ignored by git.
+
+   **Load the owner's marks into the preview,** so that you see the page as they do. With the main page open, run this in the browser's console (it replaces any marks you made in the preview):
+
+   ```js
+   fetch("https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/marks.json").then(function (r) { return r.json(); }).then(function (m) { localStorage.setItem("preview-db:pieces", JSON.stringify(m.pieces)); location.reload(); });
+   ```
+
+   To see a first visit again, remove them: `localStorage.removeItem("preview-db:pieces"); location.reload();`
 4. **Go into the source in `fugue-list/`** wherever a remark needs it. `fugue-list/README.md` has the data formats; `fugue-list/CLAUDE.md` has the architecture and the Lineage research rules.
 
 A first outside review was worked in on 2026-12-15 (commit `c1bd815`). It was read from the source only, and was mostly about facts. You are reading the list as it stands after it.
@@ -40,16 +48,17 @@ Do all five. If you can't do one (no browser, no web access), say so in your hea
 - **The recordings.** Is the starter recording a good first one, and does it exist?
 - **The facts.** Check a sample against sources you open: at least 30 works across the eras and 15 Lineage links. Report how many held, and each one that did not. Dates, catalogue numbers, keys, attributions, legends told as fact.
 - **The Lineage.** Links that are wrong, overstated or thinly sourced. Important lines of influence that are missing. Ideas whose story doesn't hold together. Only 122 of the 319 composers are on the map: who should be added first?
+- **For this listener.** Read `review/marks.md`. What does it say about their taste, and what does the list do with that? Name the ten unheard works in the list they should hear next, each with the reason, and the composers or kinds of music the marks say they would love and the list is thin on. Say where their low scores point to a poor first work or a poor first recording, not to a dislike.
 - **As a course.** Could someone learn the history of this music from the list alone? What is the order to go through it in, and does the page offer one? What does a beginner need that is missing, and what does someone with years of listening still gain?
 
 ### 2. Usability
 
 Use the page as a listener would. **Carry out each of these tasks in the preview** and report what happened: how many steps it took, where you hesitated, what you expected and did not get.
 
-1. You have 40 minutes tonight and no idea what to hear. Pick a work. (Try the catalogue, What next and Surprise me.)
+1. You have 40 minutes tonight and no idea what to hear. Pick a work. (Try the catalogue, What next and Surprise me.) Do it once with no marks, as a first visit, and once with the owner's marks loaded.
 2. Find every fugue from the Baroque era, then only the keyboard ones you have not heard yet.
 3. Open a work by Beethoven, read its guide, start a recording, mark it heard and give it a score.
-4. Score a dozen works by several composers, then find out from the Ratings tab what you like and what that suggests you hear next.
+4. With the owner's marks loaded, find out from the Ratings tab what they like, and judge What to hear next: are the suggestions the ones a good teacher would make to this listener, and are the reasons given true?
 5. In Lineage, find who shaped Brahms and what he passed on. Then follow one idea from its first step to its last, and pick a work from it to hear.
 6. You heard something last week and forgot its name. Find it again.
 7. Look up a composer outside the top 100, and one inside it with a complete-works list. Find a late work that is not among the curated ones.
@@ -57,7 +66,7 @@ Use the page as a listener would. **Carry out each of these tasks in the preview
 
 Also check:
 
-- **First visit.** Does the page explain itself to someone who opens it cold? What does the empty Ratings tab say?
+- **First visit.** With the marks removed: does the page explain itself to someone who opens it cold? What does the empty Ratings tab say?
 - **Keyboard and screen reader.** Can everything be reached and worked with the keyboard, is the focus visible, do the controls have names?
 - **Speed.** The page is one 1.9 MB file with 14,000 complete-works entries. How long before it can be used, and does anything stutter: scrolling, filtering, opening a row, moving the map?
 - **Wording.** Labels, button names and empty states that are unclear or inconsistent.
@@ -66,7 +75,7 @@ Also check:
 
 Judge the look against what it sets out to be (see "The look" in the README): a printed catalogue marked with a highlighter.
 
-- **Take screenshots** of each tab at 1440 px and 390 px wide, with some works marked, and of anything you criticise. Save them in `remarks/<your-name>/`.
+- **Take screenshots** of each tab at 1440 px and 390 px wide, with the owner's marks loaded, and of anything you criticise. Save them in `remarks/<your-name>/`.
 - **Hierarchy.** On each screen, is the most important thing the most visible? What competes with it?
 - **Type and spacing.** Sizes, line lengths, line heights, alignment, rhythm. Where does a row, a panel or a guide get hard to read?
 - **Colour.** Is yellow really kept for the owner's marks? Is there enough contrast? Does colour carry meaning anywhere that nothing else carries?
@@ -97,7 +106,7 @@ For your three most important design remarks, **show the change**: a mock-up as 
 - **Ids are permanent.** Never propose renaming a composer id or a curated work id: the owner's marks are stored under them.
 - **Don't report a decision as an oversight.** README.md lists what was chosen on purpose. Argue against one if you think it is a mistake, and say that is what you are doing.
 - **Don't push to `main` and don't publish anything.** If your environment opens pull requests, a pull request that adds only your remarks is welcome. Otherwise leave them in the working folder, or give the remarks as your answer in the same format.
-- **The repository is public.** What you know about the owner may shape your remarks, but keep their name, email address and other personal details out of the files.
+- **The repository is public.** What you know about the owner may shape your remarks, but keep their name, email address and other personal details out of the files. Their marks are in it because they chose to put them there.
 
 ## The remarks file
 

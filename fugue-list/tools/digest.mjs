@@ -114,3 +114,36 @@ fs.mkdirSync(out, { recursive: true });
   for (const l of links.slice().sort((a, b) => a.year - b.year)) L.push(`| ${who(l.from)} | ${who(l.to)} | ${l.year} | ${l.type} | ${l.confidence}${l.ideaStatus === "unproven" ? ", idea unproven" : ""} | ${cell(l.idea)} | ${cell(l.source && l.source.note)} |`);
   write("lineage.md", head("Lineage: how ideas travelled", L));
 }
+
+// 5. marks.md: the owner's marks, when a snapshot of them is in ../review/marks.json
+if (fs.existsSync(path.join(out, "marks.json"))) {
+  const snap = JSON.parse(fs.readFileSync(path.join(out, "marks.json"), "utf8"));
+  const legacy = json("legacy-links.json");
+  const workOf = {}; // "composer.work" -> {c, w}
+  for (const c of composers) for (const w of c.works) workOf[c.id + "." + w[0]] = { c, w };
+  const rows = Object.entries(snap.pieces).map(([id, p]) => {
+    const part = !p.cat && !legacy.link[id] && legacy.part[id];
+    const key = p.cat || legacy.link[id] || part || "";
+    const hit = workOf[key] || (byId[key.split(".")[0]] ? { c: byId[key.split(".")[0]], w: null } : null);
+    return { id, p, key, part: !!part, c: hit && hit.c, w: hit && hit.w };
+  }).sort((a, b) => b.p.rating - a.p.rating || (a.c ? a.c.short : a.p.composer).localeCompare(b.c ? b.c.short : b.p.composer) || a.p.title.localeCompare(b.p.title));
+  const mean = (list) => (list.reduce((n, r) => n + r.p.rating, 0) / list.length).toFixed(1);
+  const day = (ms) => (ms ? new Date(ms).toISOString().slice(0, 10) : "");
+  const table = (title, groups) => {
+    const lines = ["", `## ${title}`, "", "| | works | average | against the overall average |", "|---|---|---|---|"];
+    for (const [name, list] of groups) if (list.length) lines.push(`| ${cell(name)} | ${list.length} | ${mean(list)} | ${(mean(list) - mean(rows) >= 0 ? "+" : "") + (mean(list) - mean(rows)).toFixed(1)} |`);
+    return lines;
+  };
+  const L = [`A snapshot of the owner's marks on the live page, taken on ${snap.exported}: ${rows.length} works heard and scored from 1 to 10, average ${mean(rows)}, ${rows.filter((r) => r.p.fav).length} favourites. The same data, in the form the local preview can load, is in \`review/marks.json\`.`];
+  const rated = rows.map((r) => r.p.ratedAt).filter(Boolean).sort();
+  L.push("", `It shows what the owner has heard and how they liked it, so use it to judge whether the list's suggestions fit them. The scores were given between ${day(rated[0])} and ${day(rated[rated.length - 1])}, and the list began as a list of fugues, so it is not a picture of their whole taste.`);
+  L.push(...table("By era", genre.eras.map((e) => [e[1], rows.filter((r) => r.c && r.c.era === e[0])])));
+  L.push(...table("By form (curated works only)", (genre.forms || []).map((f) => [f[1], rows.filter((r) => r.w && r.w[4] === f[0])])));
+  L.push(...table("By category (curated works only)", (cats.categories || []).map((k) => [k[1], rows.filter((r) => r.w && new RegExp("(^| )" + k[0] + "( |$)").test(r.w[5] || ""))])));
+  const byComp = {};
+  for (const r of rows) (byComp[r.c ? r.c.short : r.p.composer] = byComp[r.c ? r.c.short : r.p.composer] || []).push(r);
+  L.push(...table("By composer (two works or more)", Object.entries(byComp).filter((e) => e[1].length > 1).sort((a, b) => mean(b[1]) - mean(a[1]) || b[1].length - a[1].length)));
+  L.push("", "## Every work heard", "", "“fav” is a favourite. “work” is the id of the curated work (`composer.work`); “part of” means the mark is on one movement or section of it; a blank form means the work is in the complete-works list, not among the curated ones. “heard” is blank where the mark is older than the date field.", "", "| score | fav | composer | title | work | era | form | heard |", "|---|---|---|---|---|---|---|---|");
+  for (const r of rows) L.push(`| ${r.p.rating} | ${r.p.fav ? "fav" : ""} | ${cell(r.c ? r.c.short : r.p.composer)} | ${cell(r.p.title)} | ${r.part ? "part of " : ""}${r.key} | ${r.c ? genre.eras.find((e) => e[0] === r.c.era)[1] : ""} | ${r.w ? formName[r.w[4]] || r.w[4] : ""} | ${day(r.p.heardAt)} |`);
+  write("marks.md", head("The owner's marks", L).replace("from the data files", "from `review/marks.json` and the data files"));
+}

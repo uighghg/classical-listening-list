@@ -20,7 +20,7 @@ The list is built on the `listening-list` skill (`~/.claude/skills/listening-lis
   - **Code:** `page.html`, `build.mjs` and `tools/`.
   - **Built pages:** `classical-listening-list.html` and `classical-listening-list-friends.html`.
 - `AGENTS.md` and `remarks/` are for reviewing agents (see "GitHub repository" below): the brief they load, and where their remarks land.
-- `README.md` and `review/` are for outside reviewers (see "GitHub repository" below). `review/` holds four Markdown digests of the data, written by `node tools/digest.mjs`, and six screenshots.
+- `README.md` and `review/` are for outside reviewers (see "GitHub repository" below). `review/` holds four Markdown digests of the data, written by `node tools/digest.mjs`, a snapshot of the user's marks (`marks.json`, and `marks.md` written from it by the same tool) and six screenshots.
 - `fugue-list-backup-before-skill.zip` is the project as it was before the move to the skill template.
 - `.claude/launch.json` holds preview servers for this list and for the sibling lists:
   - `classical-preview` on :8765, with the friend copy on :8766;
@@ -35,7 +35,8 @@ There is no package.json and no test suite. Everything is plain Node (ESM).
 
 This folder is a git repository, pushed to the **public** repository https://github.com/uighghg/classical-listening-list (made 2026-12-15). The user made it so that other assistants (ChatGPT, Gemini) can read the list and give remarks on it.
 
-- **It is public, so keep private things out.** No marks or scores, no name, no email. Commits use the account's GitHub noreply address, set in this repository's own git config.
+- **It is public, so keep private things out.** No name, no email. The marks are the exception: the user asked on 2026-12-17 for a snapshot of them in the repository, so that reviewers can judge the Ratings tab and the suggestions.
+- **The marks snapshot** is `review/marks.json` (the 95 works heard and scored on 2026-12-17, not the older to-hear entries), with `review/marks.md` written from it by the digest tool. To refresh it, list `pieces` with `db_list`, rewrite `review/marks.json` in the same shape, and run the digest. Refresh it only when the user asks. Commits use the account's GitHub noreply address, set in this repository's own git config.
 - **Not in the repository** (see `.gitignore`): the built pages, `fugue-list/preview/`, `fugue-list/trial/`, the backup zip, `listening-list.skill` and `.claude/`.
 - **`README.md` is the brief for reviewers:** what the list is, where things are, what kind of remarks are wanted, and what was decided on purpose. Keep its "What is already decided" list in step with the State section here.
 - **`AGENTS.md` is the brief for coding agents** (Codex, Antigravity), which load it by themselves. It tells them to review in five parts (contents, usability, design, new ideas, checks and code, with the code the smallest), to change nothing, to write their remarks to `remarks/<name>.md` with mock-ups, screenshots and scripts in `remarks/<name>/`, and to comment on the other agent's review when one is there. The user asked on 2026-12-17 that the review is not only debugging. It is public, so it holds nothing private. Added 2026-12-17; it replaced a stale copy of this file that had been made for Codex.

@@ -25,7 +25,7 @@ The ranking is Charles H. Smith's statistical top 100 of composers.
 | ![An idea followed](review/screenshots/6-lineage-idea.png) | ![The filters](review/screenshots/3-filters.png) |
 | An idea followed across the map | The Filters panel |
 
-The screenshots were taken with no works marked, so the Ratings tab is not shown: it is empty until works are scored.
+The screenshots were taken with no works marked, so the Ratings tab is not shown: it is empty until works are scored. The owner's own marks are in `review/marks.md`.
 
 ## Where things are
 
@@ -37,6 +37,7 @@ Start with the summaries. Each is one Markdown file, written from the data by `f
 | [review/top-works.md](review/top-works.md) | The starred works of every composer, with the note and the first recording. This is the list's main recommendation. |
 | [review/curated-works.md](review/curated-works.md) | All 1,447 curated works, one line each, with their categories. |
 | [review/lineage.md](review/lineage.md) | The 49 ideas step by step, then all 282 links with type, confidence and source. |
+| [review/marks.md](review/marks.md) | What the owner has heard so far, with the score from 1 to 10 they gave each work, and the averages by era, form, category and composer. A snapshot of 2026-12-17; `review/marks.json` is the same in the form the local preview can load. |
 
 If your tool reads plain text more easily than GitHub's pages, the same files are at:
 
@@ -44,6 +45,7 @@ If your tool reads plain text more easily than GitHub's pages, the same files ar
 - https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/top-works.md
 - https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/curated-works.md
 - https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/lineage.md
+- https://raw.githubusercontent.com/uighghg/classical-listening-list/main/review/marks.md
 - https://raw.githubusercontent.com/uighghg/classical-listening-list/main/fugue-list/README.md
 
 The source itself is in `fugue-list/` (the name is historical: the list began as a list of fugues).
@@ -108,4 +110,4 @@ These were chosen on purpose. Argue against one if you think it is a mistake, bu
 
 - The complete-works lists were compiled from Wikipedia's lists of compositions. The thinnest are Bellini, Piazzolla, Kodály, Lassus and Dowland.
 - The build prints about 30 warnings that are expected, mostly works that share a catalogue number.
-- The owner's own marks and scores are not in this repository, so the Ratings tab can only be judged from the code.
+- The owner's marks cover a few weeks of listening (95 works), so the Ratings tab and the suggestions have little to go on yet.

@@ -38,7 +38,7 @@ This folder is a git repository, pushed to the **public** repository https://git
 - **It is public, so keep private things out.** No marks or scores, no name, no email. Commits use the account's GitHub noreply address, set in this repository's own git config.
 - **Not in the repository** (see `.gitignore`): the built pages, `fugue-list/preview/`, `fugue-list/trial/`, the backup zip, `listening-list.skill` and `.claude/`.
 - **`README.md` is the brief for reviewers:** what the list is, where things are, what kind of remarks are wanted, and what was decided on purpose. Keep its "What is already decided" list in step with the State section here.
-- **`AGENTS.md` is the brief for coding agents** (Codex, Antigravity), which load it by themselves. It tells them to review, to change nothing, and to write their remarks to `remarks/<name>.md`. It is public, so it holds nothing private. Added 2026-12-17; it replaced a stale copy of this file that had been made for Codex.
+- **`AGENTS.md` is the brief for coding agents** (Codex, Antigravity), which load it by themselves. It tells them to review in five parts (contents, usability, design, new ideas, checks and code, with the code the smallest), to change nothing, to write their remarks to `remarks/<name>.md` with mock-ups, screenshots and scripts in `remarks/<name>/`, and to comment on the other agent's review when one is there. The user asked on 2026-12-17 that the review is not only debugging. It is public, so it holds nothing private. Added 2026-12-17; it replaced a stale copy of this file that had been made for Codex.
 - **After changing data, run `node tools/digest.mjs`** from `fugue-list/` so that `review/*.md` match, then commit. Push only when the user asks.
 
 ## Common commands

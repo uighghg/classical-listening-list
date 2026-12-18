@@ -2,7 +2,7 @@
 
 Written by `fugue-list/tools/digest.mjs` from the data files. Do not edit by hand.
 
-319 composers · 1447 curated works (666 top works, 758 highlights) · 14355 complete-works entries for 100 composers · 105 work guides · 282 Lineage links in 49 ideas.
+319 composers · 1447 curated works (666 top works, 758 highlights) · 14355 complete-works entries for 100 composers · 125 work guides · 282 Lineage links in 49 ideas.
 
 Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it); **curated** is the number of hand-picked works with a note; **top** is how many of those are starred; **complete** is the size of the complete-works list; **guides** is the number of works with a History and Listening guide; **links** is the number of Lineage links to or from the composer.
 
@@ -64,7 +64,7 @@ Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it);
 | froberger | Johann Jakob Froberger | 1616–1667 | German |  | 2 | 1 |  |  | 2 |
 | lully | Jean-Baptiste Lully | 1632–1687 | French |  | 4 | 1 |  |  |  |
 | charpentier | Marc-Antoine Charpentier | 1643–1704 | French |  | 3 | 1 |  |  |  |
-| buxtehude | Dieterich Buxtehude | c.1637–1707 | Danish-German | 100 | 5 | 5 | 62 |  | 3 |
+| buxtehude | Dieterich Buxtehude | c.1637–1707 | Danish-German | 100 | 5 | 5 | 62 | 5 | 3 |
 | biber | Heinrich Ignaz Franz Biber | 1644–1704 | Bohemian-Austrian |  | 3 | 1 |  |  |  |
 | pachelbel | Johann Pachelbel | 1653–1706 | German |  | 4 | 1 |  |  | 2 |
 | corelli | Arcangelo Corelli | 1653–1713 | Italian | 94 | 2 | 2 | 82 |  | 5 |
@@ -147,7 +147,7 @@ Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it);
 | verdi | Giuseppe Verdi | 1813–1901 | Italian | 7 | 15 | 5 | 79 | 5 | 4 |
 | gounod | Charles Gounod | 1818–1893 | French | 56 | 4 | 4 | 200 |  | 3 |
 | offenbach | Jacques Offenbach | 1819–1880 | German-French | 76 | 2 | 2 | 162 |  | 2 |
-| franck | César Franck | 1822–1890 | Belgian-French | 52 | 8 | 5 | 147 |  | 3 |
+| franck | César Franck | 1822–1890 | Belgian-French | 52 | 8 | 5 | 147 | 5 | 3 |
 | lalo | Édouard Lalo | 1823–1892 | French |  | 1 | 1 |  |  |  |
 | smetana | Bedřich Smetana | 1824–1884 | Czech | 83 | 3 | 3 | 194 |  | 2 |
 | bruckner | Anton Bruckner | 1824–1896 | Austrian | 47 | 10 | 5 | 187 |  | 5 |
@@ -176,7 +176,7 @@ Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it);
 
 | id | composer | life | nationality | rank | curated | top | complete | guides | links |
 |---|---|---|---|---|---|---|---|---|---|
-| faure | Gabriel Fauré | 1845–1924 | French | 32 | 12 | 5 | 201 |  | 4 |
+| faure | Gabriel Fauré | 1845–1924 | French | 32 | 12 | 5 | 201 | 5 | 4 |
 | parry | Hubert Parry | 1848–1918 | English |  | 3 | 1 |  |  |  |
 | duparc | Henri Duparc | 1848–1933 | French |  | 2 | 1 |  |  |  |
 | indy | Vincent d'Indy | 1851–1931 | French |  | 1 | 1 |  |  |  |
@@ -215,7 +215,7 @@ Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it);
 | scriabin | Alexander Scriabin | 1872–1915 | Russian | 60 | 8 | 5 | 204 |  | 4 |
 | alfven | Hugo Alfvén | 1872–1960 | Swedish |  | 1 | 1 |  |  |  |
 | reger | Max Reger | 1873–1916 | German | 82 | 8 | 5 | 218 |  | 2 |
-| rachmaninoff | Sergei Rachmaninoff | 1873–1943 | Russian | 24 | 18 | 5 | 223 |  | 7 |
+| rachmaninoff | Sergei Rachmaninoff | 1873–1943 | Russian | 24 | 18 | 5 | 223 | 5 | 7 |
 | suk | Josef Suk | 1874–1935 | Czech |  | 1 | 1 |  |  |  |
 | schmidt | Franz Schmidt | 1874–1939 | Austrian |  | 2 | 1 |  |  |  |
 | coleridgetaylor | Samuel Coleridge-Taylor | 1875–1912 | English |  | 2 | 1 |  |  |  |

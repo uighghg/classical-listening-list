@@ -238,11 +238,11 @@ The king of comic opera, who retired from the stage at 37.
 
 One of the greatest pianists of all time and the last great Russian Romantic.
 
-- **Piano Concerto No. 2 in C minor**, Op. 18 (1901, Concerto): Written after a depression cured by hypnotherapy, and dedicated to the doctor. *Recording: Sviatoslav Richter · Stanisław Wisłocki (1959).*
-- **Piano Concerto No. 3 in D minor**, Op. 30 (1909, Concerto): The ‘Rach 3’, a pianistic Everest. *Recording: Martha Argerich · Riccardo Chailly (1982).*
-- **Rhapsody on a Theme of Paganini**, Op. 43 (1934, Concerto): 24 variations; the 18th turns Paganini's theme upside down into a famous love melody. *Recording: Sergei Rachmaninoff · Leopold Stokowski (1934).*
-- **All-Night Vigil (Vespers)**, Op. 37 (1915, Choral): Unaccompanied Orthodox chant settings, with basses descending to a low B♭. *Recording: USSR State Academic Choir · Alexander Sveshnikov (1965).*
-- **Prelude in C♯ minor**, Op. 3 No. 2 (1892, Keyboard): The piece he was asked to play at every concert of his life. *Recording: Sergei Rachmaninoff.*
+- **Piano Concerto No. 2 in C minor**, Op. 18 (1901, Concerto) · guide: Written after a depression cured by hypnotherapy, and dedicated to the doctor. *Recording: Sviatoslav Richter · Stanisław Wisłocki (1959).*
+- **Piano Concerto No. 3 in D minor**, Op. 30 (1909, Concerto) · guide: The ‘Rach 3’, a pianistic Everest. *Recording: Martha Argerich · Riccardo Chailly (1982).*
+- **Rhapsody on a Theme of Paganini**, Op. 43 (1934, Concerto) · guide: 24 variations; the 18th turns Paganini's theme upside down into a famous love melody. *Recording: Sergei Rachmaninoff · Leopold Stokowski (1934).*
+- **All-Night Vigil (Vespers)**, Op. 37 (1915, Choral) · guide: Unaccompanied Orthodox chant settings, with basses descending to a low B♭. *Recording: USSR State Academic Choir · Alexander Sveshnikov (1965).*
+- **Prelude in C♯ minor**, Op. 3 No. 2 (1892, Keyboard) · guide: The piece he was asked to play at every concert of his life. *Recording: Sergei Rachmaninoff.*
 
 ## Béla Bartók (1881–1945) · no. 25
 
@@ -318,11 +318,11 @@ Created the sound of the American open landscape.
 
 Organist, teacher of Ravel and the most refined voice in French music between Gounod and Debussy.
 
-- **Requiem**, Op. 48 (1888/1900, Choral): A gentle Requiem that leaves out the Dies irae sequence, whose words flare up only once, in the Libera me; it ends ‘In Paradisum’. *Recording: André Cluytens (1962).*
-- **Pavane**, Op. 50 (1887, Orchestral): A slow, melancholy dance with a famous flute melody.
-- **Élégie for cello**, Op. 24 (1880, Chamber): A grieving melody that rises to a passionate climax.
-- **Piano Quartet No. 1 in C minor**, Op. 15 (1879, Chamber): Ardent outer movements around a feather-light scherzo. *Recording: Domus.*
-- **Nocturnes** (1875–1921, Keyboard): Thirteen nocturnes, darkening and deepening with age.
+- **Requiem**, Op. 48 (1888/1900, Choral) · guide: A gentle Requiem that leaves out the Dies irae sequence, whose words flare up only once, in the Libera me; it ends ‘In Paradisum’. *Recording: André Cluytens (1962).*
+- **Pavane**, Op. 50 (1887, Orchestral) · guide: A slow, melancholy dance with a famous flute melody.
+- **Élégie for cello**, Op. 24 (1880, Chamber) · guide: A grieving melody that rises to a passionate climax.
+- **Piano Quartet No. 1 in C minor**, Op. 15 (1879, Chamber) · guide: Ardent outer movements around a feather-light scherzo. *Recording: Domus.*
+- **Nocturnes** (1875–1921, Keyboard) · guide: Thirteen nocturnes, darkening and deepening with age.
 
 ## Edvard Grieg (1843–1907) · no. 33
 
@@ -513,11 +513,11 @@ Master of the long, aching bel canto melody, admired by Chopin and Wagner.
 
 Organist of Sainte-Clotilde whose cyclic forms shaped a generation of French composers.
 
-- **Violin Sonata in A** (1886, Chamber): A wedding present for Eugène Ysaÿe; the finale is a canon between violin and piano. *Recording: David Oistrakh · Sviatoslav Richter.*
-- **Prélude, Choral et Fugue**, FWV 21 (1884, Keyboard): Bach's forms in late-Romantic harmony, ending as the chorale and fugue subject combine. *Recording: Alfred Cortot.*
-- **Symphony in D minor** (1888, Orchestral): A cyclic symphony whose themes return transformed in the finale. *Recording: Pierre Monteux · Chicago Symphony (1961).*
-- **Variations symphoniques** (1885, Concerto): A compact work for piano and orchestra.
-- **Piano Quintet in F minor** (1879, Chamber): Passionate to the point of scandal at its premiere.
+- **Violin Sonata in A** (1886, Chamber) · guide: A wedding present for Eugène Ysaÿe; the finale is a canon between violin and piano. *Recording: David Oistrakh · Sviatoslav Richter.*
+- **Prélude, Choral et Fugue**, FWV 21 (1884, Keyboard) · guide: Bach's forms in late-Romantic harmony, ending as the chorale and fugue subject combine. *Recording: Alfred Cortot.*
+- **Symphony in D minor** (1888, Orchestral) · guide: A cyclic symphony whose themes return transformed in the finale. *Recording: Pierre Monteux · Chicago Symphony (1961).*
+- **Variations symphoniques** (1885, Concerto) · guide: A compact work for piano and orchestra.
+- **Piano Quintet in F minor** (1879, Chamber) · guide: Passionate to the point of scandal at its premiere.
 
 ## Claudio Monteverdi (1567–1643) · no. 53
 
@@ -935,11 +935,11 @@ King of Paris grand opera.
 
 Organist at Lübeck; the young Bach walked about 400 km to hear him play.
 
-- **Membra Jesu nostri**, BuxWV 75 (1680, Choral): Seven cantatas addressing the wounded limbs of Christ on the cross.
-- **Praeludium in G minor**, BuxWV 149 (c. 1680s, Keyboard): Organ music in the ‘fantastic style’: free toccata sections framing fugues. *Recording: Ton Koopman.*
-- **Passacaglia in D minor**, BuxWV 161 (c. 1690, Keyboard): Twenty-eight statements of a short ground, moving through three keys and back.
-- **Ciaccona in E minor**, BuxWV 160 (c. 1690, Keyboard): A brooding organ chaconne.
-- **Prelude in C**, BuxWV 137 (c. 1690, Keyboard): Opens with a pedal solo, continues with a fugue and ends with a chaconne.
+- **Membra Jesu nostri**, BuxWV 75 (1680, Choral) · guide: Seven cantatas addressing the wounded limbs of Christ on the cross.
+- **Praeludium in G minor**, BuxWV 149 (c. 1680s, Keyboard) · guide: Organ music in the ‘fantastic style’: free toccata sections framing fugues. *Recording: Ton Koopman.*
+- **Passacaglia in D minor**, BuxWV 161 (c. 1690, Keyboard) · guide: Twenty-eight statements of a short ground, moving through three keys and back.
+- **Ciaccona in E minor**, BuxWV 160 (c. 1690, Keyboard) · guide: A brooding organ chaconne.
+- **Prelude in C**, BuxWV 137 (c. 1690, Keyboard) · guide: Opens with a pedal solo, continues with a fugue and ends with a chaconne.
 
 ## Alessandro Marcello (1673–1747)
 

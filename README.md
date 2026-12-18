@@ -80,7 +80,7 @@ The owner wants to make the list meaningfully better and has no fixed direction,
 1. **The choices.** Is an important composer missing, or one included who shouldn't be? Are the starred top works the right ones for a first hearing? Is an era, a country, a form or a kind of composer under-represented?
 2. **The facts.** Wrong dates, catalogue numbers, attributions, keys or titles. Notes or guides that say something false or repeat a legend as fact. Recordings that don't exist or aren't a good place to start.
 3. **The Lineage.** Links that are wrong, overstated or poorly sourced. Important lines of influence that are missing. Ideas whose story doesn't hold together. Only 122 of the 319 composers are on the map.
-4. **The guides.** Whether the History and Listening guides help a listener hear more. Whether they name concrete things to listen for. Only the top works of the 21 highest-ranked composers have one so far.
+4. **The guides.** Whether the History and Listening guides help a listener hear more. Whether they name concrete things to listen for. Only the top works of the 21 highest-ranked composers, and of Rachmaninoff, Fauré, Franck and Buxtehude, have one so far.
 5. **The page: usability and design.** What is confusing, missing or cluttered in the three tabs, on a desktop and on a phone. Whether the look holds together and the most important thing on each screen is the most visible. What would make it better for deciding what to hear next, for learning, or for looking back on what was heard.
 6. **New ideas.** Features or kinds of content the list doesn't have and would gain from.
 7. **The code.** Bugs, fragile parts and things that will get hard to maintain in `page.html` and `build.mjs`.

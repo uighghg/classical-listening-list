@@ -188,13 +188,13 @@
 "toPiece": {
 "composer": "fux",
 "work": "canonica",
-"year": 1719
+"year": 1718
 },
 "listenFor": "In the Kyrie of the Missa Papae Marcelli six voices move mostly by step, and every dissonance is a passing note or a prepared suspension that resolves downward. Fux keeps that sound and adds a constraint: the Missa canonica is built on strict [[canon]], one voice copying another at a fixed distance.",
-"context": "Gradus ad Parnassum (1725) is a dialogue in which the master, “Aloysius” (Palestrina), teaches the pupil, “Josephus” (Fux).",
+"context": "Gradus ad Parnassum (1725) is a dialogue in which the master, “Aloysius” (Palestrina), teaches the pupil, “Josephus” (Fux). The Missa canonica is seven years older (1718): Fux was composing in this style before he wrote the method down.",
 "confidence": "documented",
 "source": {
-"note": "Fux, Gradus ad Parnassum (Vienna, 1725).",
+"note": "Fux, Gradus ad Parnassum (Vienna, 1725); the Missa canonica is dated 1718 (IMSLP; RISM: “Composta 1718”).",
 "url": "https://imslp.org/wiki/Gradus_ad_Parnassum_(Fux,_Johann_Joseph)"
 }
 },
@@ -211,7 +211,7 @@
 "fromPiece": {
 "composer": "fux",
 "work": "canonica",
-"year": 1719
+"year": 1718
 },
 "toPiece": {
 "composer": "bach",
@@ -219,7 +219,7 @@
 "movement": "Invention No. 1 in C"
 },
 "listenFor": "Fux's lines unfold against each other in long, even values, the sound his exercises train. Bach's first Invention is a complete piece in two voices from the first bar: one short motif, answered by the other hand, turned upside down ([[inversion]]) and run through sequences, all in about a minute and a half. It is the kind of model he gave pupils instead of exercises.",
-"context": "Fux's Gradus became the standard counterpoint course, and Bach esteemed Fux: C.P.E. Bach lists him first among the composers his father valued in later life. Yet C.P.E. writes that his father did not take pupils through “the dry species of counterpoint, as in Fux and others”. He started them on four-part [[figured bass]] and [[chorale]]s, then two-part fugues: teaching through real pieces, like the Inventions, whose title page promises “a strong foretaste of composition”.",
+"context": "Fux's Gradus became the standard counterpoint course, and Bach esteemed Fux: C.P.E. Bach lists him first among the composers his father valued in later life. Yet C.P.E. writes that his father did not take pupils through “the dry species of counterpoint, as in Fux and others”. He started them on four-part [[figured bass]] and [[chorale]]s, then two-part fugues: teaching through real pieces, like the Inventions, whose title page promises “a strong foretaste of composition”. The Inventions were finished in 1723, two years before the Gradus appeared, so they are no answer to the book: they show the way of teaching Bach already had.",
 "confidence": "documented",
 "source": {
 "note": "C.P.E. Bach to Forkel, 13 January 1775 (Bach-Archiv Leipzig); title page of the Inventions and Sinfonias (1723).",
@@ -240,7 +240,7 @@
 "fromPiece": {
 "composer": "fux",
 "work": "canonica",
-"year": 1719
+"year": 1718
 },
 "toPiece": {
 "composer": "mozart",
@@ -270,7 +270,7 @@
 "fromPiece": {
 "composer": "fux",
 "work": "canonica",
-"year": 1719
+"year": 1718
 },
 "toPiece": {
 "composer": "beethoven",

@@ -278,7 +278,7 @@
  "id": "debussy-falla-homenaje",
  "from": "debussy",
  "to": "falla",
- "type": "circle",
+ "type": "modelled",
  "year": 1920,
  "idea": "Debussy's imagined Spain, and his support in Paris, answered with a guitar elegy that quotes it.",
  "tags": [
@@ -294,10 +294,10 @@
   "work": "tombeaudebussy"
  },
  "listenFor": "Debussy's La soirée dans Grenade evokes Granada through a slow habanera rhythm and guitar-like strumming, though he hardly knew Spain. Falla's Homenaje, his only solo guitar piece, is a slow habanera too, and near its end it quotes La soirée dans Grenade.",
- "context": "In Paris from 1907 to 1914 Falla played La vida breve to Debussy, who gave him support and advice; Debussy, Dukas and Ravel recommended his Pièces espagnoles to Durand. After Debussy's death Falla wrote the Homenaje for the memorial issue of La Revue musicale (December 1920).",
+ "context": "Falla met Debussy in Paris in the autumn of 1907 and played him La vida breve; Debussy gave him support and advice until Falla left in 1914, and with Dukas and Ravel recommended his Pièces espagnoles to Durand. After Debussy's death in 1918 Falla wrote the Homenaje for the memorial issue of La Revue musicale (December 1920).",
  "confidence": "documented",
  "source": {
-  "note": "Homenaje: Pour le tombeau de Claude Debussy (1920); Falla in Paris, 1907–14.",
+  "note": "Homenaje: Pour le tombeau de Claude Debussy (1920); Falla in Paris, 1907–14, and “Debussy y Falla” (Archivo Manuel de Falla).",
   "url": "https://www.manueldefalla.com/en/paris-1907-1914"
  }
 },
@@ -630,7 +630,7 @@
   "work": "preludes"
  },
  "listenFor": "Schoenberg's Variations for Orchestra and Gershwin's Preludes have little in common in sound. What joined the two men was mutual respect: Gershwin studied modern scores and painted Schoenberg's portrait, and Schoenberg treated him as a fellow composer, not an entertainer.",
- "context": "In 1936–37 the two played tennis on Gershwin's court in Beverly Hills, Gershwin painted a portrait of Schoenberg, and after Gershwin's death in July 1937 Schoenberg recorded a tribute mourning a friend whose amiable personality had been very dear to him.",
+ "context": "In 1936–37 the two played tennis on Gershwin's court in Beverly Hills, Gershwin painted a portrait of Schoenberg, and after Gershwin's death in July 1937 Schoenberg recorded a tribute mourning a friend whose amiable personality had been very dear to him. Both works were written years before the two met: Schoenberg moved to California only in the autumn of 1934.",
  "confidence": "documented",
  "ideaStatus": "unproven",
  "source": {

@@ -4,7 +4,7 @@ Written by `fugue-list/tools/digest.mjs` from the data files. Do not edit by han
 
 282 links between 122 placed composers and 7 bridge figures, grouped into 49 ideas in 5 families.
 
-Confidence: documented 242, accepted 37, disputed 3. Links where the contact is real but the passing-on of the idea is not shown (`ideaStatus: unproven`): 9.
+Confidence: documented 242, accepted 37, disputed 3. Links where the contact is real but the passing-on of the idea is not shown (`ideaStatus: unproven`): 11.
 
 The full records, with what to listen for, the context and the source of each link, are in `fugue-list/lineage/links-*.json`.
 
@@ -423,7 +423,7 @@ Origin: Saint-Saëns, the Société nationale (1871) and the École Niedermeyer.
 - Fauré → Ravel (1898): Fauré teaches Ravel.
 - Debussy → Bartók (1907): Debussy becomes one of Bartók's two roots.
 - Stravinsky → Ravel (1913): Stravinsky and Ravel exchange chamber-song ideas at Clarens.
-- Debussy → Stravinsky (1920): Stravinsky writes his memorial for Debussy.
+- Debussy → Stravinsky (1910): Debussy and Stravinsky become friends in Paris; Stravinsky's memorial for him follows in 1920.
 
 ### Neoclassicism (`neoclassicism`, style)
 
@@ -631,7 +631,7 @@ Composers outside the German mainstream find their own accent, usually with help
 | Johann Adam Reincken (bridge) | J.S. Bach | 1720 | met | documented | The North German chorale fantasia, copied as a teenager and improvised for its master. | Bach's Nekrolog (1754); Weimar organ tablature, ed. Maul and Wollny (2007). |
 | J.K.F. Fischer | J.S. Bach | 1722 | studied | documented | A cycle of prelude–fugue pairs through the keys, made possible by well-tempered tuning. | C.P.E. Bach to Forkel, 13 January 1775; Terence Charlston on BWV 878 and its model (Clavichord International, 2020). |
 | Corelli | Couperin | 1724 | modelled | documented | Les goûts réunis: the Italian trio sonata brought into French music, with Corelli as its hero. | Couperin, Les Goûts-réunis (Paris, 1724). |
-| Palestrina | Fux | 1725 | studied | documented | Palestrina's style as the norm of correct counterpoint, taught in graded species. | Fux, Gradus ad Parnassum (Vienna, 1725). |
+| Palestrina | Fux | 1725 | studied | documented | Palestrina's style as the norm of correct counterpoint, taught in graded species. | Fux, Gradus ad Parnassum (Vienna, 1725); the Missa canonica is dated 1718 (IMSLP; RISM: “Composta 1718”). |
 | Fux | J.S. Bach | 1725 | reacted | documented | Respect for the strict style, but not for the species drill: Bach taught counterpoint from figured bass, chorales and two-part fugues. | C.P.E. Bach to Forkel, 13 January 1775 (Bach-Archiv Leipzig); title page of the Inventions and Sinfonias (1723). |
 | Couperin | J.S. Bach | 1725 | studied | documented | The French rondeau and clavecin manner in the Bach household. | Notebook for Anna Magdalena Bach (1725), BWV Anh. 183; C.P.E. Bach to Forkel, 13 January 1775. |
 | Zelenka | J.S. Bach | 1733 | met | documented, idea unproven | Contact only. Bach knew Zelenka personally and valued him; no specific borrowing is documented. | C.P.E. Bach to Forkel, 13 January 1775 (Bach-Archiv Leipzig); Janice Stockigt on the 1733 Missa among Dresden Mass settings. |
@@ -730,7 +730,7 @@ Composers outside the German mainstream find their own accent, usually with help
 | Schubert | Sullivan | 1867 | championed | documented | Sullivan and George Grove find Schubert's lost Rosamunde music in Vienna. | Grove and Sullivan in Vienna, 1867. |
 | Schumann | Grieg | 1868 | modelled | documented | Schumann's A minor concerto, heard as a student in Leipzig, as the model for Grieg's. | Grieg Piano Concerto in A minor, Op. 16 (1868). |
 | Rossini | Verdi | 1869 | championed | documented | Verdi's homage to Rossini grows into the Requiem. | Messa per Rossini (1869); Verdi's Libera me reused in the Requiem (1874). |
-| Liszt | Grieg | 1870 | met | documented | Liszt sight-reads Grieg's concerto in Rome and tells him to keep on. | Grieg's letter from Rome, 17 February 1870. |
+| Liszt | Grieg | 1870 | met | documented | Liszt sight-reads Grieg's concerto in Rome and tells him to keep on. | Grieg's letter to his parents from Rome, 9 April 1870 (Finck, Grieg and His Music, 1909; Boston Symphony Orchestra programme note). |
 | Offenbach | Johann Strauss II | 1871 | modelled | accepted | Offenbach's Parisian operetta, a Viennese hit, prompts the waltz king to write for the stage. | Indigo und die vierzig Räuber (1871) and Offenbach's Viennese success. |
 | Wagner | Bruckner | 1873 | met | documented | Wagner's orchestra and harmony in the symphony. | Symphony No. 3 (Bruckner), dedication; Symphony No. 7 (Bruckner), Adagio and coda. |
 | Chopin | Fauré | 1875 | studied | accepted | Chopin's nocturne and barcarolle, taken up and transformed over a lifetime. | Piano music of Gabriel Fauré (citing Morrison and Copland). |
@@ -754,15 +754,15 @@ Composers outside the German mainstream find their own accent, usually with help
 | Taneyev | Rachmaninoff | 1886 | taught | documented | Strict counterpoint as the Moscow school's foundation. | Sergei Taneyev (Britannica; Etude, 1913). |
 | Mozart | Tchaikovsky | 1887 | modelled | documented | Tchaikovsky's musical god, honoured by orchestrating four little-known Mozart pieces. | Orchestral Suite No. 4, “Mozartiana”, Op. 61 (1887). |
 | Borodin | Rimsky-Korsakov | 1887 | championed | documented | Rimsky-Korsakov and Glazunov complete Borodin's unfinished Prince Igor. | Prince Igor, completed by Rimsky-Korsakov and Glazunov (1887–90). |
-| Taneyev | Scriabin | 1888 | taught | documented | Counterpoint lessons behind Scriabin's tightly built textures. | “Modern Masters in Russia”, Etude, March 1913; Sergei Taneyev. |
+| Taneyev | Scriabin | 1888 | taught | documented, idea unproven | Counterpoint lessons behind Scriabin's tightly built textures. | Scriabin Museum, Moscow, chronicle (theory with Taneyev from 1885; Conservatory, January 1888); Sergei Taneyev (Wikipedia): Scriabin “broke away from Taneyev's influence”; “Modern Masters in Russia”, Etude, March 1913. |
 | Grieg | Delius | 1888 | circle | documented | Grieg befriends the young Delius, persuades his father to let him compose, and gives him Norway. | Grieg and Delius (Leipzig, 1887; London, 1888). |
 | Busoni | Sibelius | 1888 | circle | documented, idea unproven | The Italian virtuoso teaching in Helsinki befriends the young Sibelius and champions his music for decades. | Tammaro, “Sibelius and Busoni: a complementary friendship”. |
 | Palestrina | Verdi | 1888 | studied | accepted | Late Verdi turns to Palestrina's pure vocal polyphony. | Quattro pezzi sacri: Laudi alla Vergine Maria (1886–88); Verdi's letters to Boito. |
-| Weber | Mahler | 1888 | championed | documented | Mahler completes Weber's unfinished comic opera from his sketches. | Die drei Pintos, Leipzig, 20 January 1888. |
+| Weber | Mahler | 1888 | championed | documented | Mahler completes Weber's unfinished comic opera from his sketches. | Die drei Pintos, Leipzig, 20 January 1888; Tchaikovsky's letter to Modest of 20 January/1 February 1888 (Tchaikovsky Research). |
 | Liszt | Richard Strauss | 1888 | modelled | documented | Liszt's one-movement symphonic poem as the form for the young Strauss's orchestral dramas. | Strauss's memoirs on Ritter; Don Juan, Op. 20 (Weimar, 1889). |
 | Wagner | Debussy | 1889 | reacted | documented | Against Wagnerism: music drama without leitmotif machinery, endless orchestral commentary or bombast. | Claude Debussy (biography); Eastman School, The Prismatic Debussy. |
 | Mussorgsky | Debussy | 1889 | studied | accepted | Mussorgsky's speech-like vocal lines show Debussy how to set French in Pelléas. | Debussy and Boris Godunov; Pelléas et Mélisande (1893–1902). |
-| Johann Strauss II | Brahms | 1889 | circle | documented | Brahms's love of the Viennese waltz, and of Strauss's above all. | The Blue Danube: Brahms's inscription on the Strauss fan. |
+| Johann Strauss II | Brahms | 1889 | circle | documented, idea unproven | Brahms's love of the Viennese waltz, and of Strauss's above all. | Johannes Brahms (Wikipedia, after Lamb, “Brahms and Johann Strauss”, Musical Times, 1975): the friendship and the fan; Liebeslieder Waltzes (Wikipedia, after Brodbeck): Schubert's Ländler as the model. |
 | Bruckner | Sibelius | 1890 | met | documented, idea unproven | In Vienna Sibelius hears Bruckner's Third and calls him the greatest living composer. | Sibelius in Vienna, 1890–91; letter to Aino Järnefelt. |
 | Mascagni | Puccini | 1890 | circle | documented | Roommates in Milan, then rivals: Cavalleria rusticana sets the pace for the young Italian school. | Puccini and Mascagni as roommates at the Milan Conservatory. |
 | J.S. Bach | Busoni | 1893 | studied | documented | Bach's music re-imagined for the modern concert grand. | List of adaptations by Ferruccio Busoni. |
@@ -776,7 +776,7 @@ Composers outside the German mainstream find their own accent, usually with help
 | Fauré | Ravel | 1898 | taught | documented | Fauré's class as the cradle of Ravel's refined, modal harmony. | Jeux d'eau (Ravel), dedication; Henle commentary citing Enescu. |
 | Elgar | Vaughan Williams | 1899 | met | documented, idea unproven | Enigma shows a young English composer that a native symphonic voice is possible; Elgar is too busy to teach him. | Vaughan Williams's Elgar centenary broadcast, “The Fifteenth Variation” (1957). |
 | Wagner | Schoenberg | 1899 | studied | accepted | Tristan's chromaticism, stretched further in a string sextet. | Verklärte Nacht, Op. 4 (1899). |
-| Taneyev | Medtner | 1900 | taught | documented | Counterpoint and classical form for a self-taught composer. | Sergei Taneyev; interlude.hk, “Taneyev and his students”. |
+| Taneyev | Medtner | 1900 | taught | documented | Counterpoint and classical form for a self-taught composer. | Nikolai Medtner and Sergei Taneyev (Wikipedia); interlude.hk, “Taneyev and his students”. |
 | J.S. Bach | Reger | 1900 | studied | documented | Bach as the beginning and end of all music: the chorale fantasia and the B-A-C-H fugue revived. | Max Reger; Walter Frisch, “Reger's Bach and Historicist Modernism” (19th-Century Music, 2001). |
 | Wagner | Elgar | 1900 | studied | accepted | Parsifal's leitmotifs and spiritual tone in an English Catholic oratorio. | Wagner and The Dream of Gerontius; Meadows, Durham thesis (2008). |
 | Liszt | Ravel | 1901 | modelled | accepted | Water pictured in shimmering high-register arpeggios: Liszt's late piano style as a starting point for impressionism. | Henle edition commentary on Jeux d'eau; Jeux d'eau (Ravel). |
@@ -797,7 +797,8 @@ Composers outside the German mainstream find their own accent, usually with help
 | Delius | Grainger | 1907 | circle | documented | A close friendship and mutual advocacy between two outsiders of English music. | Delius and Grainger, from 1907; Brigg Fair (1907). |
 | Mahler | Sibelius | 1907 | met | documented | Two opposite ideas of the symphony: Mahler's “like the world” against Sibelius's “profound logic”. | Vignal, “Sibelius and Mahler”. |
 | Debussy | Kodály | 1907 | studied | documented | Kodály discovers Debussy in Paris and shares him with Bartók. | Méditation sur un motif de Claude Debussy (1907). |
-| Ravel | Vaughan Williams | 1908 | taught | documented | A little French polish: Ravel teaches the 35-year-old Englishman to orchestrate with colour rather than weight. | Vaughan Williams's lessons with Ravel, Paris, 1908. |
+| Ravel | Vaughan Williams | 1908 | taught | documented | A little French polish: Ravel teaches the 35-year-old Englishman to orchestrate with colour rather than weight. | Vaughan Williams's lessons with Ravel, Paris, winter 1907–08 (Royal College of Music; Ralph Vaughan Williams and Rapsodie espagnole, Wikipedia). |
+| Debussy | Stravinsky | 1910 | circle | documented, idea unproven | Friendship and a farewell: blocks of sound instead of development. | First meeting, 25 June 1910: Lesure, Claude Debussy: A Critical Biography. Dedication and the Revue musicale commission: Symphonies d'instruments à vent (IRCAM). |
 | Tallis | Vaughan Williams | 1910 | modelled | documented | A Tudor psalm tune in the Phrygian mode becomes the seed of a modern English string sound. | Fantasia on a Theme by Thomas Tallis (1910); Tunes for Archbishop Parker's Psalter (1567). |
 | Debussy | Puccini | 1910 | studied | accepted | Debussy's harmony, whole-tone colour and open chords, enter Puccini's orchestra. | Puccini and Debussy: Cambridge, Puccini in Context, “Musical influences, parallels and borrowings”. |
 | Liszt | Bartók | 1911 | studied | documented | Liszt's late, bold harmony as a forerunner of 20th-century music. | Bartók, “Liszt Problems” (1936); István Thomán. |
@@ -818,9 +819,8 @@ Composers outside the German mainstream find their own accent, usually with help
 | Satie | Poulenc | 1918 | circle | documented | Satie as the patron saint of Les Six: short, plain, witty music against Romantic and Impressionist excess. | Les Six and Satie (Britannica). |
 | Debussy | Messiaen | 1918 | studied | documented | The score of Pelléas, given to a boy in Grenoble, as “probably the most decisive influence” on Messiaen. | Messiaen on Pelléas (Messiaen's recollection). |
 | Reger | Hindemith | 1920 | studied | accepted | Late-Romantic counterpoint as a living craft: fugue, variation and chorale. | Max Reger (Britannica: his work influenced Hindemith). |
-| Debussy | Stravinsky | 1920 | circle | documented, idea unproven | Friendship and a farewell: blocks of sound instead of development. | Symphonies of Wind Instruments. |
 | Satie | Milhaud | 1920 | circle | documented | Furniture music: music meant not to be listened to, performed by Satie and Milhaud together. | Furniture music (1917–20); Potter, Revue de musicologie (2015). |
-| Debussy | Falla | 1920 | circle | documented | Debussy's imagined Spain, and his support in Paris, answered with a guitar elegy that quotes it. | Homenaje: Pour le tombeau de Claude Debussy (1920); Falla in Paris, 1907–14. |
+| Debussy | Falla | 1920 | modelled | documented | Debussy's imagined Spain, and his support in Paris, answered with a guitar elegy that quotes it. | Homenaje: Pour le tombeau de Claude Debussy (1920); Falla in Paris, 1907–14, and “Debussy y Falla” (Archivo Manuel de Falla). |
 | Johann Strauss II | Ravel | 1920 | modelled | documented | A homage to Johann Strauss that becomes an apotheosis, and destruction, of the Viennese waltz. | La valse (1919–20), conceived as Wien in 1906. |
 | Scarlatti | Bartók | 1921 | championed | documented | Baroque keyboard music as a model for percussive, clear piano writing. | Bartók's instructive editions (Documenta Bartókiana); Rozsnyai edition of ten Scarlatti sonatas (IMSLP). |
 | Byrd | Vaughan Williams | 1921 | modelled | accepted | A Latin Mass for unaccompanied voices in the Tudor manner, written for the Westminster Cathedral revival of Byrd. | Mass in G minor (1920–21) and the Westminster Cathedral polyphony revival. |

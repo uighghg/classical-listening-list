@@ -562,18 +562,18 @@
 ],
 "fromPiece": {
 "composer": "taneyev",
-"work": "op29"
+"work": "damascus"
 },
 "toPiece": {
 "composer": "scriabin",
 "work": "sonata5"
 },
-"listenFor": "Scriabin's one-movement Fifth Sonata sounds improvised, but its few motifs are combined and recombined in several layers at once, the craft of a Taneyev pupil turned to ecstatic ends.",
-"context": "Taneyev taught Scriabin counterpoint privately and at the Moscow Conservatory.",
+"listenFor": "Taneyev's cantata John of Damascus, his first published work, is steeped in strict counterpoint. Scriabin's one-movement Fifth Sonata sounds improvised, but its few motifs are combined and recombined in several layers at once, the craft of a Taneyev pupil turned to ecstatic ends.",
+"context": "Taneyev taught Scriabin theory privately from 1885 and counterpoint at the Moscow Conservatory, which Scriabin entered in January 1888. John of Damascus (1884) shows the strict counterpoint Taneyev stood for in those years. Scriabin later broke away from his teacher's influence, so how much of the Fifth Sonata's layering goes back to the lessons is open.",
 "confidence": "documented",
-"ideaStatus": "accepted",
+"ideaStatus": "unproven",
 "source": {
-"note": "“Modern Masters in Russia”, Etude, March 1913; Sergei Taneyev.",
+"note": "Scriabin Museum, Moscow, chronicle (theory with Taneyev from 1885; Conservatory, January 1888); Sergei Taneyev (Wikipedia): Scriabin “broke away from Taneyev's influence”; “Modern Masters in Russia”, Etude, March 1913.",
 "url": "https://en.wikipedia.org/wiki/Sergei_Taneyev"
 }
 },
@@ -590,18 +590,18 @@
 ],
 "fromPiece": {
 "composer": "taneyev",
-"work": "quintet"
+"work": "damascus"
 },
 "toPiece": {
 "composer": "medtner",
 "work": "op22"
 },
-"listenFor": "Medtner's G minor Sonata is one continuous movement in which a handful of themes are developed contrapuntally and constantly recombined: the polyphonic density Taneyev's pupils share.",
-"context": "Medtner had no formal composition training apart from private consultations with Taneyev.",
+"listenFor": "Taneyev's cantata John of Damascus is steeped in strict counterpoint. Medtner's G minor Sonata is one continuous movement in which a handful of themes are developed contrapuntally and constantly recombined: the polyphonic density Taneyev's pupils share.",
+"context": "Medtner trained as a pianist at the Moscow Conservatory, graduating in 1900, and attended Taneyev's class only irregularly. It was with Taneyev's support that he gave up a performer's career for composition. John of Damascus (1884) stands for the strict counterpoint Taneyev taught.",
 "confidence": "documented",
 "ideaStatus": "accepted",
 "source": {
-"note": "Sergei Taneyev; interlude.hk, “Taneyev and his students”.",
+"note": "Nikolai Medtner and Sergei Taneyev (Wikipedia); interlude.hk, “Taneyev and his students”.",
 "url": "https://interlude.hk/sergei-taneyev-died-on-june-19-1915-and-his-students-teaching-craft-not-style/"
 }
 },
@@ -854,7 +854,7 @@
 "from": "debussy",
 "to": "stravinsky",
 "type": "circle",
-"year": 1920,
+"year": 1910,
 "idea": "Friendship and a farewell: blocks of sound instead of development.",
 "tags": [
 "french-modern"
@@ -870,12 +870,12 @@
 "q": "Stravinsky Symphonies of Wind Instruments"
 },
 "listenFor": "Debussy's Jeux is a mosaic of short, constantly changing fragments. Stravinsky's memorial for him is built from stark blocks for wind instruments alone, set side by side without transition, ending in a slow chorale.",
-"context": "Stravinsky's piece began as his contribution to the 1920 Tombeau de Claude Debussy issue of La revue musicale and is dedicated to Debussy's memory.",
+"context": "The two met at the premiere of The Firebird in Paris on 25 June 1910 and were friends until Debussy's death in 1918; in June 1912 they played The Rite of Spring through together at one piano. When La Revue musicale asked composers for a memorial supplement, Tombeau de Claude Debussy (December 1920), Stravinsky sent the closing chorale of the Symphonies, and he dedicated the whole work to Debussy's memory.",
 "confidence": "documented",
 "ideaStatus": "unproven",
 "source": {
-"note": "Symphonies of Wind Instruments.",
-"url": "https://en.wikipedia.org/wiki/Symphonies_of_Wind_Instruments"
+"note": "First meeting, 25 June 1910: Lesure, Claude Debussy: A Critical Biography. Dedication and the Revue musicale commission: Symphonies d'instruments à vent (IRCAM).",
+"url": "https://ressources.ircam.fr/en/work/symphonies-d%27instruments-a-vent-1952-01-01"
 }
 },
 {

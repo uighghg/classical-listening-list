@@ -142,18 +142,18 @@
  ],
  "fromPiece": {
   "composer": "ravel",
-  "work": "valses"
+  "work": "rapsodie"
  },
  "toPiece": {
   "composer": "vaughanwilliams",
   "work": "tallis"
  },
  "listenFor": "Ravel's orchestra is light and exact, each colour placed with care. In the Tallis Fantasia, written two years after his Paris lessons, Vaughan Williams thinks in spaced, transparent layers of string sound rather than the thick doubled textures of his earlier training.",
- "context": "Feeling “lumpy and stodgy” after his German-style training with Stanford and Parry, Vaughan Williams spent several months of 1908 in Paris studying orchestration with Ravel, three years his junior. He resisted Ravel's exercises at first, but credited the lessons, and the two became friends.",
+ "context": "Feeling “lumpy and stodgy” after his German-style training with Stanford and Parry, Vaughan Williams spent three months in Paris in the winter of 1907–08 studying with Ravel, three years his junior, four or five times a week. That same winter Ravel was orchestrating his Rapsodie espagnole, finished in February 1908. He resisted Ravel's exercises at first, but credited the lessons, and the two became friends.",
  "confidence": "documented",
  "ideaStatus": "accepted",
  "source": {
-  "note": "Vaughan Williams's lessons with Ravel, Paris, 1908.",
+  "note": "Vaughan Williams's lessons with Ravel, Paris, winter 1907–08 (Royal College of Music; Ralph Vaughan Williams and Rapsodie espagnole, Wikipedia).",
   "url": "https://www.rcm.ac.uk/upbeat/articles/vaughanwilliamsanotherperspective.aspx"
  }
 },
@@ -310,12 +310,12 @@
   "work": "pc"
  },
  "listenFor": "The concerto's finale is a Norwegian halling dance; its lyrical second theme, first played by the flute, returns at the end transformed into a broad, triumphant major-key apotheosis. Liszt played the whole score, orchestra and piano together, at sight from the manuscript.",
- "context": "In Rome in February 1870 Liszt played through Grieg's violin sonata and then the whole concerto from the manuscript, solo and orchestral parts at once, with growing enthusiasm. Grieg described the scene in a letter home of 17 February 1870, quoting Liszt: “Keep on, I tell you.”",
+ "context": "Grieg visited Liszt twice in Rome in 1870. In mid-February Liszt played through his second violin sonata. At the second visit, in April, he played the whole concerto from the manuscript, solo and orchestral parts at once, with growing enthusiasm. Grieg described the scene in a letter to his parents of 9 April 1870, quoting Liszt: “Keep on, I tell you.” The concerto was two years old by then (1868).",
  "confidence": "documented",
  "ideaStatus": "accepted",
  "source": {
-  "note": "Grieg's letter from Rome, 17 February 1870.",
-  "url": "https://wpr.org/culture/grieg-plays-liszt"
+  "note": "Grieg's letter to his parents from Rome, 9 April 1870 (Finck, Grieg and His Music, 1909; Boston Symphony Orchestra programme note).",
+  "url": "https://www.bso.org/works/grieg-piano-concerto"
  }
 },
 

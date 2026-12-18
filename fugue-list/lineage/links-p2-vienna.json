@@ -629,12 +629,12 @@
   "work": "op52"
  },
  "listenFor": "The Blue Danube's waltzes are for dancing. Brahms's Liebeslieder waltzes keep the swing and the Viennese lilt but are written for singers and piano duet at home, with Brahms's dense, contrapuntal inner parts.",
- "context": "On a fan belonging to the Strauss family Brahms wrote the opening bars of the Blue Danube and the words “Leider nicht von Johannes Brahms” (unfortunately not by Johannes Brahms). The two became close friends in Brahms's last years, from around 1889.",
+ "context": "On a fan belonging to the Strauss family Brahms wrote the opening bars of the Blue Danube and the words “Leider nicht von Johannes Brahms” (unfortunately not by Johannes Brahms). The two were acquainted from the 1870s and became close friends in Brahms's last years, from around 1889. The Liebeslieder waltzes are twenty years older than that friendship (1868–69), and their documented model is Schubert's Ländler: they show the love of the Viennese waltz that Brahms brought to it, not something Strauss gave him.",
  "confidence": "documented",
- "ideaStatus": "accepted",
+ "ideaStatus": "unproven",
  "source": {
-  "note": "The Blue Danube: Brahms's inscription on the Strauss fan.",
-  "url": "https://en.wikipedia.org/wiki/The_Blue_Danube"
+  "note": "Johannes Brahms (Wikipedia, after Lamb, “Brahms and Johann Strauss”, Musical Times, 1975): the friendship and the fan; Liebeslieder Waltzes (Wikipedia, after Brodbeck): Schubert's Ländler as the model.",
+  "url": "https://en.wikipedia.org/wiki/Johannes_Brahms"
  }
 },
 

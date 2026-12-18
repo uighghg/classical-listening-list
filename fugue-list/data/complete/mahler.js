@@ -81,7 +81,7 @@ COMPLETE("mahler", [
     ["selbstgefuehl", "Selbstgefühl (from “Lieder und Gesänge”, Vol. III)", "", "1887–90", "", "folk"]
   ]],
   ["Operas", "opera", "opera", [
-    ["pintos", "Die drei Pintos (completion of Weber's unfinished opera)", "", "1886–87"],
+    ["pintos", "Die drei Pintos (completion of Weber's unfinished opera)", "", "1887"],
     ["rubezahl", "Rübezahl (music lost)", "", "1879–83"],
     ["argonauten", "Die Argonauten (lost)", "", "1878–80"],
     ["herzogernst", "Herzog Ernst von Schwaben (lost)", "", "1875–78"]

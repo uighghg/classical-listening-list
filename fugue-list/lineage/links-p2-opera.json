@@ -540,10 +540,10 @@
   "work": "pintos"
  },
  "listenFor": "Listen for two hands in one score: Weber's sketched melodies and numbers, filled out with pieces from his lesser-known works, and Mahler's orchestration and linking music, already recognisably his own in places.",
- "context": "Weber left Die drei Pintos unfinished at his death in 1826. Mahler completed it in 1886–87 and conducted the premiere in Leipzig on 20 January 1888; Richard Strauss and Tchaikovsky were in the audience.",
+ "context": "Weber left Die drei Pintos unfinished at his death in 1826. Mahler completed it in 1887 and conducted the premiere in Leipzig on 20 January 1888. Tchaikovsky, in Leipzig that month, heard one of the first performances and wrote home that the music was very nice and the plot stupid.",
  "confidence": "documented",
  "source": {
-  "note": "Die drei Pintos, Leipzig, 20 January 1888.",
+  "note": "Die drei Pintos, Leipzig, 20 January 1888; Tchaikovsky's letter to Modest of 20 January/1 February 1888 (Tchaikovsky Research).",
   "url": "https://en.wikipedia.org/wiki/Die_drei_Pintos"
  }
 },

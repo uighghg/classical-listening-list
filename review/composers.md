@@ -2,7 +2,7 @@
 
 Written by `fugue-list/tools/digest.mjs` from the data files. Do not edit by hand.
 
-319 composers · 1447 curated works (666 top works, 758 highlights) · 14242 complete-works entries for 100 composers · 105 work guides · 282 Lineage links in 49 ideas.
+319 composers · 1447 curated works (666 top works, 758 highlights) · 14355 complete-works entries for 100 composers · 105 work guides · 282 Lineage links in 49 ideas.
 
 Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it); **curated** is the number of hand-picked works with a note; **top** is how many of those are starred; **complete** is the size of the complete-works list; **guides** is the number of works with a History and Listening guide; **links** is the number of Lineage links to or from the composer.
 
@@ -122,7 +122,7 @@ Columns: **rank** is the place in Charles H. Smith's top 100 (blank outside it);
 | paganini | Niccolò Paganini | 1782–1840 | Italian | 69 | 3 | 3 | 193 |  | 6 |
 | spohr | Louis Spohr | 1784–1859 | German |  | 1 | 1 |  |  |  |
 | field | John Field | 1782–1837 | Irish |  | 1 | 1 |  |  | 2 |
-| weber | Carl Maria von Weber | 1786–1826 | German | 42 | 3 | 3 | 50 |  | 4 |
+| weber | Carl Maria von Weber | 1786–1826 | German | 42 | 3 | 3 | 163 |  | 4 |
 | czerny | Carl Czerny | 1791–1857 | Austrian |  | 1 | 1 |  |  | 3 |
 | meyerbeer | Giacomo Meyerbeer | 1791–1864 | German | 99 | 1 | 1 | 115 |  | 4 |
 | rossini | Gioachino Rossini | 1792–1868 | Italian | 23 | 7 | 5 | 199 |  | 4 |

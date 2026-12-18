@@ -102,7 +102,7 @@ const compById = {};
 const tagCount = {};
 const bump = (t) => (tagCount[t] = (tagCount[t] || 0) + 1);
 let works = 0, essentials = 0, tops = 0, withRecs = 0, completeWorks = 0;
-const year = (v) => (v == null ? NaN : typeof v === "number" ? v : parseInt(String(v).replace(/[^0-9]/g, ""), 10));
+const year = (v) => (v == null ? NaN : typeof v === "number" ? v : parseInt((String(v).match(/\d{3,4}/) || [""])[0], 10));
 const normCat = (s) => String(s || "").toLowerCase().replace(/[\s.,]/g, "").replace(/^(op|opus)/, "op");
 const normTitle = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
 

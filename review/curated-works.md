@@ -2466,7 +2466,7 @@ sym13 | Symphony No. 13 (“Babi Yar”) | Op. 113 | 1962 | chor | lament
 sym14 | Symphony No. 14 | Op. 135 | 1969 | song | 
 sym15 | Symphony No. 15 in A | Op. 141 | 1971 | orch | 
 sym4 | Symphony No. 4 in C minor | Op. 43 | 1936 | orch | fugue
-op87 | 24 Preludes and Fugues | Op. 87 | 1951 | key | e top fugue
+op87 | 24 Preludes and Fugues | Op. 87 | 1950–51 | key | e top fugue
 quartet8 | String Quartet No. 8 in C minor | Op. 110 | 1960 | cham | e top fugue lament
 quartets | String Quartets Nos. 1–15 |  | 1938–74 | cham | e
 quintet | Piano Quintet in G minor | Op. 57 | 1940 | cham | e fugue

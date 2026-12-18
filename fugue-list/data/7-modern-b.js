@@ -154,7 +154,7 @@ ERA("modern", [
   ["sym14", "Symphony No. 14", "Op. 135", "1969", "song", "", "Eleven poems about death for soprano, bass and chamber orchestra.", []],
   ["sym15", "Symphony No. 15 in A", "Op. 141", "1971", "orch", "", "His last, quoting Rossini's William Tell and Wagner's fate motif.", []],
   ["sym4", "Symphony No. 4 in C minor", "Op. 43", "1936", "orch", "fugue", "Withdrawn in 1936 and unheard until 1961; the first movement contains a frantic string fugato.", []],
-  ["op87", "24 Preludes and Fugues", "Op. 87", "1951", "key", "e top fugue", "Inspired by the Bach bicentenary competition in Leipzig and written for Tatiana Nikolayeva.", ["Tatiana Nikolayeva", "Keith Jarrett (1992)", "Igor Levit (2021)"]],
+  ["op87", "24 Preludes and Fugues", "Op. 87", "1950–51", "key", "e top fugue", "Inspired by the Bach bicentenary competition in Leipzig and written for Tatiana Nikolayeva.", ["Tatiana Nikolayeva", "Keith Jarrett (1992)", "Igor Levit (2021)"]],
   ["quartet8", "String Quartet No. 8 in C minor", "Op. 110", "1960", "cham", "e top fugue lament", "Written in three days in Dresden, built on D-S-C-H and opening with fugal entries.", ["Borodin Quartet", "Emerson String Quartet"]],
   ["quartets", "String Quartets Nos. 1–15", "", "1938–74", "cham", "e", "His private diary, from playful to desolate; No. 15 is six slow movements.", ["Borodin Quartet", "Emerson String Quartet", "Fitzwilliam Quartet"]],
   ["quintet", "Piano Quintet in G minor", "Op. 57", "1940", "cham", "e fugue", "A Stalin Prize winner whose second movement is a solemn fugue.", []],

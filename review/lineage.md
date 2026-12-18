@@ -4,7 +4,7 @@ Written by `fugue-list/tools/digest.mjs` from the data files. Do not edit by han
 
 282 links between 122 placed composers and 7 bridge figures, grouped into 49 ideas in 5 families.
 
-Confidence: documented 242, accepted 37, disputed 3. Links where the contact is real but the passing-on of the idea is not shown (`ideaStatus: unproven`): 8.
+Confidence: documented 242, accepted 37, disputed 3. Links where the contact is real but the passing-on of the idea is not shown (`ideaStatus: unproven`): 9.
 
 The full records, with what to listen for, the context and the source of each link, are in `fugue-list/lineage/links-*.json`.
 
@@ -656,7 +656,7 @@ Composers outside the German mainstream find their own accent, usually with help
 | Handel | Mozart | 1789 | studied | documented | Handel's choral style absorbed through arranging him for van Swieten, then used for Mozart's own Requiem. | Mozart's Handel arrangements K. 566, 572, 591, 592; Musical Borrowing database on the Requiem and HWV 264. |
 | Handel | Haydn | 1791 | studied | documented | The large-scale Handel oratorio, with its tone-painting choruses, heard in London and remade in Vienna. | Handel Commemoration (1791); The Creation (genesis and Handel's influence). |
 | Fux | Beethoven | 1793 | treatise | documented | Species counterpoint as the core of Beethoven's training in Vienna. | Beethoven-Haus Bonn, on the Gradus and Beethoven's counterpoint studies. |
-| Haydn | Beethoven | 1793 | taught | documented | Counterpoint lessons from Haydn, and Haydn's sonata as the starting point for Beethoven's. | Beethoven-Haus Bonn on the counterpoint studies; Waldstein's album entry (1792). |
+| Haydn | Beethoven | 1793 | taught | documented | Counterpoint lessons from Haydn, and Haydn's sonata as the starting point for Beethoven's. | Beethoven-Archiv Bonn, catalogue of works, on the composition studies with Haydn (December 1792 to January 1794; exercises in strict counterpoint after Fux's Gradus). Waldstein's album entry (1792) is quoted at https://en.wikipedia.org/wiki/Beethoven_and_Mozart. |
 | Mozart | Beethoven | 1799 | studied | accepted | The tragic, minor-key piano concerto. | Piano Concerto No. 3 (Beethoven), citing Rosen and Lockwood; Beethoven and Mozart. |
 | Beethoven | Czerny | 1801 | taught | documented | Beethoven's playing and teaching, passed on by the pupil who became the great piano pedagogue. | Carl Czerny (biography); Czerny, Erinnerungen an Beethoven. |
 | C.P.E. Bach | Czerny | 1801 | treatise | documented | C.P.E. Bach's Essay on the True Art of Playing Keyboard Instruments as the textbook for a new piano school. | Czerny's account of his lessons with Beethoven. |
@@ -864,7 +864,7 @@ Composers outside the German mainstream find their own accent, usually with help
 | Purcell | Britten | 1945 | modelled | documented | Purcell's ground-bass chacony as the finale of a modern string quartet. | String Quartet No. 2 in C, Op. 36 (1945). |
 | Beethoven | Richard Strauss | 1945 | modelled | documented | A lament for German culture that ends by quoting the Eroica's funeral march. | Metamorphosen (1945). |
 | Purcell | Britten | 1946 | modelled | documented | A Purcell rondeau as the theme for a tour of the orchestra, ending in a fugue. | The Young Person's Guide to the Orchestra, Op. 34 (1946). |
-| Copland | Ginastera | 1946 | taught | documented | Copland brings the Argentine composer to Tanglewood: a shared idea of an art music of the Americas. | Latin American students at Tanglewood (Boston Symphony Orchestra archives). |
+| Copland | Ginastera | 1946 | taught | documented, idea unproven | Copland brings the Argentine composer to Tanglewood: a shared idea of an art music of the Americas. | Latin American students at Tanglewood (Boston Symphony Orchestra archives). |
 | Satie | Cage | 1948 | championed | documented | Cage defends Satie and stages his music as a forerunner of a music built on time and repetition. | Cage's Satie festival (Black Mountain, 1948) and Vexations (New York, 1963). |
 | J.S. Bach | Shostakovich | 1950 | modelled | documented | The WTC answered in Soviet Russia: 24 preludes and fugues in every key. | 24 Preludes and Fugues (Shostakovich). |
 | Dowland | Britten | 1950 | modelled | documented | Variations that circle a Dowland song and reveal it only at the end. | Lachrymae: Reflections on a song of John Dowland, Op. 48 (1950). |

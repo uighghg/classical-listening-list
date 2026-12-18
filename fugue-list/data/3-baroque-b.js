@@ -125,7 +125,7 @@ ERA("baroque", [
 ["wfbach", "Wilhelm Friedemann Bach", "W.F. Bach", 1710, 1784, "German", "J.S. Bach's eldest son: a brilliant, wayward organist and improviser.", [
   ["fugues", "Eight Fugues", "F. 31", "1778", "key", "e top fugue", "Keyboard fugues dedicated to Princess Anna Amalia of Prussia.", []],
   ["f19", "Fantasia in D minor", "F. 19", "", "key", "", "A stormy fantasia in his father's improvisatory manner.", []],
-  ["f23", "Fantasia in A minor", "F. 23", "", "key", "", "", []],
+  ["f23", "Fantasia in A minor", "F. 23", "", "key", "", "A few minutes of abrupt, seemingly chaotic turns; it is undated, and the catalogue of his works lists it as unfinished.", []],
   ["f65", "Adagio and Fugue in D minor", "F. 65", "", "orch", "fugue", "A mournful Adagio for flutes and strings followed by a strict fugue.", []],
   ["polonaises", "Twelve Polonaises", "F. 12", "c. 1765", "key", "polonaise", "Expressive keyboard polonaises, among his most original music.", []]
 ], "Wilhelm Friedemann Bach"],

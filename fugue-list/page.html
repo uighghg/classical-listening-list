@@ -13,7 +13,7 @@
   --paper: #f4f5f2; --surface: #ffffff; --wash: #eaece7;
   --ink: #15171a; --soft: #595e62; --rule: #d7d9d3; --rule-strong: #b4b8b1;
   --hl: #ffd92e; --hl-ink: #15171a; --hl-edge: rgba(21, 23, 26, 0.42);
-  --danger: #b3261e; --flash: #fff3c4;
+  --danger: #b3261e; --flash: #fff3c4; --nh: #868b88;
   /* Older names, kept for the Lineage styles. They follow the tokens above in both themes. */
   --muted: var(--soft); --accent: var(--ink); --accent-soft: var(--wash); --gold: var(--ink); --gold-soft: var(--wash);
   --heard: var(--ink); --heard-soft: var(--wash); --yt: var(--ink); --sp: var(--ink);
@@ -30,13 +30,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #16181a; --surface: #1e2023; --wash: #25282b; --ink: #edebe5; --soft: #a3a7a9; --rule: #33373b; --rule-strong: #50555a;
-    --hl: #f4cb1f; --hl-edge: transparent; --danger: #f08a82; --flash: #3a3420;
+    --hl: #f4cb1f; --hl-edge: transparent; --danger: #f08a82; --flash: #3a3420; --nh: #70767b;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --paper: #16181a; --surface: #1e2023; --wash: #25282b; --ink: #edebe5; --soft: #a3a7a9; --rule: #33373b; --rule-strong: #50555a;
-  --hl: #f4cb1f; --hl-edge: transparent; --danger: #f08a82; --flash: #3a3420;
+  --hl: #f4cb1f; --hl-edge: transparent; --danger: #f08a82; --flash: #3a3420; --nh: #70767b;
   color-scheme: dark;
 }
 
@@ -51,6 +51,9 @@ button:disabled { cursor: default; }
 a { color: inherit; }
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 svg.i { width: 1.1rem; height: 1.1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.skip { position: absolute; left: 0.5rem; top: -4rem; z-index: 200; padding: 0.55rem 0.9rem; border-radius: 6px; background: var(--ink); color: var(--paper); font: 500 0.9rem var(--font-ui); text-decoration: none; }
+.skip:focus { top: 0.5rem; }
+.composer:focus { outline: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---- top line: name, tabs, your progress ---- */
@@ -118,6 +121,11 @@ svg.i { width: 1.1rem; height: 1.1rem; flex: none; fill: none; stroke: currentCo
 .eras { display: flex; gap: 0.15rem; flex: none; }
 .eras button { border: 0; background: none; height: 1.85rem; padding: 0 0.6rem; border-radius: 6px; font: 500 0.875rem var(--font-ui); color: var(--soft); white-space: nowrap; }
 .eras button:hover { color: var(--ink); }
+@media (min-width: 900px) {
+  .strip { flex-wrap: wrap; row-gap: 0.35rem; overflow-x: visible; }
+  .strip .sep { display: none; }
+  .strip.more-r { -webkit-mask-image: none; mask-image: none; }
+}
 .eras button[aria-pressed="true"] { color: var(--ink); background: var(--wash); box-shadow: inset 0 -2px 0 var(--ink); border-radius: 6px 6px 0 0; }
 
 .pop { position: absolute; right: 0; top: calc(100% + 0.4rem); width: min(23rem, 100%); max-height: calc(100dvh - var(--bar-h) - var(--safe-t) - 1.5rem); overflow: auto; overscroll-behavior: contain; background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 10px; padding: 1rem 1.1rem 1.1rem; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.16); z-index: 10; }
@@ -182,7 +190,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 /* The notehead in front of a row: hollow until heard, then filled with the highlighter. */
 .nh { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.9rem; border: 0; background: none; border-radius: 6px; margin-left: -0.5rem; }
 .nh svg { width: 1.45rem; height: 1.2rem; overflow: visible; }
-.nh ellipse { fill: none; stroke: var(--rule-strong); stroke-width: 1.7; }
+.nh ellipse { fill: none; stroke: var(--nh); stroke-width: 1.7; }
 .nh:hover:not(:disabled) ellipse { stroke: var(--ink); }
 .nh:disabled { opacity: 0.6; }
 .is-heard > .work-line .nh ellipse { fill: var(--hl); stroke: var(--ink); }
@@ -202,7 +210,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 .play:hover { background: var(--ink); color: var(--paper); }
 .play svg { width: 1rem; height: 1rem; fill: currentColor; }
 .piece.flash > .work-line { animation: flash 1.6s ease-out; }
-@keyframes flash { from { background: var(--hl); } to { background: transparent; } }
+@keyframes flash { from { background: var(--wash); box-shadow: inset 3px 0 0 var(--ink); } to { background: transparent; box-shadow: inset 3px 0 0 transparent; } }
 
 .work-more { display: grid; grid-template-rows: 0fr; }
 .is-open > .work-more { grid-template-rows: 1fr; }
@@ -294,8 +302,13 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 .waiting p { margin: 0; }
 .waiting ul { list-style: none; margin: 0.6rem 0 0; padding: 0; }
 .brow { padding: 0.6rem 0; border-top: 1px solid var(--rule); }
-.brow .t { display: block; margin-bottom: 0.4rem; font: 500 1rem/1.3 var(--font-display); text-decoration: none; overflow-wrap: anywhere; }
-.brow a.t:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.brow-t { margin-bottom: 0.4rem; }
+.brow .t { font: 500 1rem/1.3 var(--font-display); text-decoration: none; overflow-wrap: anywhere; }
+.brow .t:hover, .rk button.t:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+button.t { border: 0; background: none; padding: 0; color: var(--ink); text-align: left; cursor: pointer; }
+.t-yt { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; margin: 0 0.1rem 0 0.3rem; border-radius: 50%; color: var(--soft); vertical-align: -0.35rem; }
+.t-yt svg { width: 0.72rem; height: 0.72rem; fill: currentColor; }
+.t-yt:hover { background: var(--ink); color: var(--paper); }
 .brow .who { margin-left: 0.45rem; font: 400 0.85rem var(--font-ui); color: var(--soft); }
 .brow .rate { margin: 0; }
 .brow .rate .lab { display: none; }
@@ -361,7 +374,10 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
   .btn.has-lbl { width: 2.5rem; padding: 0; position: relative; }
   .btn.has-lbl .n { position: absolute; top: -0.4rem; right: -0.4rem; }
   .help-btn, .xl { display: none; }
-  .yr, .work-title .cat { display: none; }
+  .yr, .work-title .cat:not(.gd) { display: none; }
+  .work-title .cat.gd { margin-left: 0.45rem; }
+  .scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; max-width: none; }
+  .scale button { height: 2.75rem; font-size: 1rem; }
   .work-title { display: block; }
   .work-title svg.i { display: inline-block; vertical-align: -0.05em; margin-left: 0.45rem; }
   .comp-name { font-size: 1.4rem; }
@@ -381,7 +397,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
   .mode, .btn, .chip, .act { transition: background-color 0.15s, color 0.15s, border-color 0.15s; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .piece.flash > .work-line { animation: none; background: var(--flash); }
+  .piece.flash > .work-line { animation: none; background: var(--wash); box-shadow: inset 3px 0 0 var(--ink); }
 }
 </style>
 
@@ -399,6 +415,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 .lin { padding: 0.7rem var(--gutter-r) 1rem var(--gutter-l); max-width: 100rem; margin: 0 auto; }
 .lin-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; padding-block: 0 0.6rem; }
 .lin-bar .select-wrap { flex: 0 1 19rem; }
+.lin-bar .lin-cpw { flex: 0 1 12rem; }
 .lin-zoom { display: inline-flex; align-items: stretch; border: 1px solid var(--rule-strong); border-radius: 8px; background: var(--surface); overflow: hidden; flex: none; }
 .lin-zoom button { border: 0; background: none; color: var(--ink); font: 500 0.85rem/1 var(--font-ui); padding: 0.45rem 0.65rem; min-height: calc(2.3rem - 2px); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
 .lin-zoom button + button { border-left: 1px solid var(--rule-strong); }
@@ -463,7 +480,8 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 .lin-svg.heard-layer .life:not(.heard) { stroke: var(--bar-weak); stroke-width: 1.1; }
 .life.bridge, .lin-svg.heard-layer .life.bridge { stroke: var(--bar-weak); stroke-width: 1.1; stroke-dasharray: 3 3; }
 .nd { cursor: pointer; outline: none; }
-.nd rect.hit { fill: transparent; }
+.nd rect.hit, rect.ndl { fill: transparent; }
+rect.ndl { cursor: pointer; }
 .nd circle.dot { fill: var(--bar); stroke: var(--bar); stroke-width: 1.6; }
 .nd text.nm { fill: var(--ink); font-size: 11px; font-weight: 600; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
 .lin-svg.heard-layer .nd:not(.heard) circle.dot { fill: var(--surface); stroke: var(--bar-weak); }
@@ -718,6 +736,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 }
 </style>
 
+<a class="skip" href="#" id="skip">Skip to the content</a>
 <header class="top" id="top">
   <div class="top-in">
     <h1 class="brand" id="heading">%%brand%%</h1>
@@ -731,7 +750,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 </header>
 
 <!-- Catalogue: the index of %%artists%% beside the list -->
-<section class="shell" id="catalogueView" hidden>
+<section class="shell" id="catalogueView" role="tabpanel" aria-labelledby="mode-catalogue" hidden>
   <nav class="rail" id="rail" aria-label="%%Artists%%">
     <h2>%%Artists%%</h2>
     <ul class="index" id="railList"></ul>
@@ -800,6 +819,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
         <p><span class="swatch"></span> Yellow always means a mark of yours: heard, scored or favourite.</p>
         <p>What next lists %%works%% you have not heard that follow from the ones you scored highest, with the reason for each.</p>
         <p>%%intro%%</p>
+        <p><button class="linkish" type="button" data-closepop>Close this note</button></p>
       </div>
     </div>
     <div class="active" id="active"><span id="resultCount" aria-live="polite"></span></div>
@@ -807,7 +827,7 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
   </div>
 </section>
 
-<section class="page" id="ratingsView" hidden>
+<section class="page" id="ratingsView" role="tabpanel" aria-labelledby="mode-ratings" hidden>
   <div id="ratingsBody"></div>
   <div class="csvbox" id="csvBox" hidden>
     <p>Copying to the clipboard isn't allowed in this view. Select everything in the box and copy it.</p>
@@ -816,10 +836,14 @@ ul.pieces { list-style: none; margin: 0; padding: 0; }
 </section>
 
 <!-- Lineage view: how ideas travelled between %%artists%% -->
-<section class="lin" id="lineageView" hidden aria-label="Lineage">
+<section class="lin" id="lineageView" role="tabpanel" aria-labelledby="mode-lineage" hidden>
   <div class="lin-bar">
     <div class="select-wrap">
       <select id="linIdea" aria-label="Follow an idea"></select>
+      <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="select-wrap lin-cpw">
+      <select id="linComp" aria-label="Find one of the %%artists%% on the map"></select>
       <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </div>
     <button class="chip toggle" type="button" id="linHeard" aria-pressed="true" title="%%Artists%% you have heard at least one %%work%% by are drawn solid"><span class="dot"></span>Heard layer</button>
@@ -1253,7 +1277,7 @@ __LINEAGE__
     if (F.era !== "all" && w.comp.era !== F.era) return false;
     if (F.form !== "all" && w.form !== F.form) return false;
     if (F.cat && !catMatch(w, F.cat)) return false;
-    if (F.unheard && workHeard(w)) return false;
+    if (F.unheard && mineMatch(w, "heard")) return false;
     if (F.mine && !mineMatch(w, F.mine)) return false;
     if (F.q) {
       var toks = F.qTokens;
@@ -1341,7 +1365,7 @@ __LINEAGE__
         '<button class="work-title" type="button" data-act="open" aria-expanded="' + isOpen + '"><span class="t"' + (w.top ? ' title="' + esc(topLabel(w.comp)) + '"' : '') + '>' + t + '</span>' +
           (w.cat ? '<span class="cat">' + esc(w.cat) + '</span>' : '') +
           (nParts ? '<span class="cat">' + nParts + (nParts === 1 ? ' saved part' : ' saved parts') + '</span>' : '') +
-          (hasGuide(w, p) ? '<span class="cat">guide</span>' : '') + ICON.chevI + '</button>' +
+          (hasGuide(w, p) ? '<span class="cat gd">guide</span>' : '') + ICON.chevI + '</button>' +
         (fav ? '<span class="favmark" role="img" aria-label="Favourite" title="Favourite">' + ICON.fav + '</span>' : '') +
         '<span class="yr">' + esc(w.year || "") + '</span>' +
         '<span class="score-slot">' + (heard && isRated(p) ? '<span class="score" role="img" aria-label="Your score: ' + p.rating + ' out of 10" title="Your score">' + p.rating + '</span>' : '') + '</span>' +
@@ -1736,14 +1760,22 @@ __LINEAGE__
         ' scores, ' + fmt1(Math.abs(c.d)) + (c.d > 0 ? " above" : " below") + ' your overall ' + fmt1(avg) + '.</span></span></li>';
     }).join("") + '</ul><p class="r-note">Only groups with three or more scores count here. More scores make these steadier.</p>';
   }
+  /* The title of one of your %%pieces%% in a list on the Ratings tab. Where the %%piece%% is a %%work%% in the catalogue, or part of one,
+     the title opens it there and the triangle beside it searches for a %%recording%%. Otherwise the title is that search. */
+  function pieceTitle(p) {
+    var w = pieceWork(p) || piecePartOf(p), t = esc(p.title || "Untitled"), yt = esc(pieceYtUrl(p));
+    if (!w) return '<a class="t" href="' + yt + '" target="_blank" rel="noopener">' + t + '</a>';
+    return '<button class="t" type="button" data-act="nextopen" data-wid="' + esc(w.id) + '" title="Open in the catalogue">' + t + '</button>' +
+      '<a class="t-yt" href="' + yt + '" target="_blank" rel="noopener" aria-label="Search YouTube for ' + t + '" title="Search YouTube">' + ICON.play + '</a>';
+  }
   function backlogRow(p) {
-    return '<li class="brow" data-id="' + esc(p.id) + '"><a class="t" href="' + esc(pieceYtUrl(p)) + '" target="_blank" rel="noopener">' + esc(p.title || "Untitled") +
-      '<span class="who">' + esc(p.composer || "") + '</span></a>' + rateHtml(p.rating, !canWrite()) + '</li>';
+    return '<li class="brow" data-id="' + esc(p.id) + '"><div class="brow-t">' + pieceTitle(p) +
+      '<span class="who">' + esc(p.composer || "") + '</span></div>' + rateHtml(p.rating, !canWrite()) + '</li>';
   }
   function rankList(rows) {
     return '<ul class="rk">' + rows.map(function (x) {
       return '<li><span class="score" role="img" aria-label="Scored ' + x.r + ' out of 10">' + x.r + '</span><div class="rk-main">' +
-        '<a class="t" href="' + esc(pieceYtUrl(x.p)) + '" target="_blank" rel="noopener">' + esc(x.p.title || "Untitled") + '</a><span class="who">' + esc(x.p.composer || "") + '</span></div></li>';
+        pieceTitle(x.p) + '<span class="who">' + esc(x.p.composer || "") + '</span></div></li>';
     }).join("") + '</ul>';
   }
   /* ---------- what next ---------- */
@@ -1765,21 +1797,44 @@ __LINEAGE__
       if (!liked[w.id] || liked[w.id].r < x.r) liked[w.id] = { r: x.r, w: w };
       if (!likedBy[w.comp.id] || likedBy[w.comp.id].r < x.r) likedBy[w.comp.id] = { r: x.r, w: w };
     });
-    var add = function (w, pts, sk, why, idea, lk, lid) {
+    var add = function (w, pts, sk, sc, why, idea, lk, lid) {
       if (!w || workHeard(w)) return;
       if (w.top) pts += 1;
-      if (!cand[w.id] || cand[w.id].pts < pts) cand[w.id] = { w: w, pts: pts, sk: sk, why: why, idea: idea || "", lk: lk || "", lid: lid || "" };
+      if (!cand[w.id] || cand[w.id].pts < pts) cand[w.id] = { w: w, pts: pts, sk: sk, sc: sc, why: why, idea: idea || "", lk: lk || "", lid: lid || "" };
+    };
+    /* What a link records, said as it is: the kind of contact by its type, and whether the idea's passing-on is proven. */
+    var said = function (L, A, B) {
+      var a = esc(A.short), b = esc(B.short), t = L.type;
+      return (t === "taught" ? b + ' studied with ' + a :
+        t === "treatise" ? b + ' learned from what ' + a + ' wrote' :
+        t === "studied" ? b + ' studied the music of ' + a :
+        t === "modelled" ? b + ' took ' + a + ' as a model' :
+        t === "reacted" ? b + ' reacted against ' + a :
+        t === "championed" ? a + ' and ' + b + ': one championed the other' :
+        t === "family" ? a + ' and ' + b + ' were family' :
+        a + ' and ' + b + ' knew each other') +
+        (L.ideaStatus === "unproven" ? ' (the contact is on record; that the idea passed on is not)' : L.confidence === "disputed" ? ' (disputed)' : '') + ':';
+    };
+    /* A match through the %%artist%% only: the link is on another of their %%works%%, or on none, and the reason says so. */
+    var via = function (s, own, X) {
+      return gave(s) + (own && own !== s.w ? 'Lineage has a link on another %%work%% by ' + esc(X.short) + ', <b>' + esc(own.title) + '</b>. ' : 'Lineage links ' + esc(X.short) + ' to this. ');
     };
     var gave = function (s) { return 'You gave <b>' + esc(s.w.title) + '</b> by ' + esc(s.w.comp.short) + ' a ' + s.r + '. '; };
     if ((LIN.links || []).length) {
       if (!linBuilt) { linBuildData(); linFillIdeaSelect(); }
       LLINKS.forEach(function (L) {
         var a = L.fp && L.fp.w, b = L.tp && L.tp.w, A = LNODE[L.from], B = LNODE[L.to], s;
-        var took = esc(B.short) + (L.type === "reacted" ? ' reacted to ' : ' took this from ') + esc(A.short) + ':', idea = plainIdea(L.idea);
-        if (a && b && (s = liked[a.id])) add(b, s.r * 10 + 8, s.w.id, gave(s) + took, idea, "link", L.id);
-        if (a && b && (s = liked[b.id])) add(a, s.r * 10 + 7, s.w.id, gave(s) + took, idea, "link", L.id);
-        if ((s = likedBy[L.from])) { if (b && b !== s.w) add(b, s.r * 10 + 3, s.w.id, gave(s) + took, idea, "link", L.id); if (a && a !== s.w) add(a, s.r * 10 + 1, s.w.id, gave(s) + took, idea, "link", L.id); }
-        if ((s = likedBy[L.to])) { if (a && a !== s.w) add(a, s.r * 10 + 2, s.w.id, gave(s) + took, idea, "link", L.id); if (b && b !== s.w) add(b, s.r * 10 + 1, s.w.id, gave(s) + took, idea, "link", L.id); }
+        var how = said(L, A, B), idea = plainIdea(L.idea);
+        if (a && b && (s = liked[a.id])) add(b, s.r * 10 + 8, s.w.id, L.from, gave(s) + how, idea, "link", L.id);
+        if (a && b && (s = liked[b.id])) add(a, s.r * 10 + 7, s.w.id, L.to, gave(s) + how, idea, "link", L.id);
+        if ((s = likedBy[L.from])) {
+          if (b && b !== s.w) add(b, s.r * 10 + 3, s.w.id, L.from, via(s, a, A) + how, idea, "link", L.id);
+          if (a && a !== s.w) add(a, s.r * 10 + 1, s.w.id, L.from, gave(s) + 'Another %%work%% by ' + esc(A.short) + ', on a link in Lineage. ' + how, idea, "link", L.id);
+        }
+        if ((s = likedBy[L.to])) {
+          if (a && a !== s.w) add(a, s.r * 10 + 2, s.w.id, L.to, via(s, b, B) + how, idea, "link", L.id);
+          if (b && b !== s.w) add(b, s.r * 10 + 1, s.w.id, L.to, gave(s) + 'Another %%work%% by ' + esc(B.short) + ', on a link in Lineage. ' + how, idea, "link", L.id);
+        }
       });
       LIDEAS.forEach(function (I) {
         /* From the %%work%% on the path you scored highest: the first unheard %%work%% after it, or else the last one before it. */
@@ -1789,21 +1844,21 @@ __LINEAGE__
         if (!best) return;
         for (k = at + 1; k < ws.length && !nx; k++) if (!workHeard(ws[k].w)) nx = ws[k].w;
         for (k = at - 1; k >= 0 && !nx; k--) if (!workHeard(ws[k].w)) nx = ws[k].w;
-        add(nx, best.r * 10 + 5, best.w.id, gave(best) + 'Next on the path <b>' + esc(I.name) + '</b>, where you have heard ' + pr.h + ' of ' + pr.n + ':', plainIdea(I.summary), "idea", I.id);
+        add(nx, best.r * 10 + 5, best.w.id, best.w.comp.id, gave(best) + 'Next on the path <b>' + esc(I.name) + '</b>, where you have heard ' + pr.h + ' of ' + pr.n + ':', plainIdea(I.summary), "idea", I.id);
       });
     }
     Object.keys(byComp).forEach(function (cid) {
       var g = byComp[cid], m = meanOf(g.rs), n = g.rs.length;
       if (m < hi) return;
       var why = (n > 1 ? 'Your ' + n + ' scores for ' + esc(g.c.short) + ' average ' + fmt1(m) + '.' : 'Your one score for ' + esc(g.c.short) + ' is a ' + g.rs[0] + '.') + ' A top %%work%% by ' + esc(g.c.short) + ' that you have not heard.';
-      g.c.works.forEach(function (w) { if (w.top) add(w, Math.round(m * 10) - 16, "c:" + cid, why, "", "", ""); });
+      g.c.works.forEach(function (w) { if (w.top) add(w, Math.round(m * 10) - 16, "c:" + cid, cid, why, "", "", ""); });
     });
     var list = Object.keys(cand).map(function (k) { return cand[k]; }).sort(function (x, y) { return y.pts - x.pts || (x.w.id < y.w.id ? -1 : 1); });
-    /* Variety first: at most two picks from one source and two by one %%artist%%, then the rest. */
+    /* Variety first: at most two picks that follow from one %%artist%% you scored, and two by one %%artist%%, then the rest. */
     var perS = {}, perC = {}, first = [], rest = [];
     list.forEach(function (c) {
       var k = c.w.comp.id;
-      if ((perS[c.sk] || 0) < 2 && (perC[k] || 0) < 2) { perS[c.sk] = (perS[c.sk] || 0) + 1; perC[k] = (perC[k] || 0) + 1; first.push(c); } else rest.push(c);
+      if ((perS[c.sc] || 0) < 2 && (perC[k] || 0) < 2) { perS[c.sc] = (perS[c.sc] || 0) + 1; perC[k] = (perC[k] || 0) + 1; first.push(c); } else rest.push(c);
     });
     return first.concat(rest);
   }
@@ -1868,7 +1923,7 @@ __LINEAGE__
         list += '<li class="day">' + esc(dt.toLocaleDateString("en-GB", dt.getFullYear() === yNow ? { weekday: "long", day: "numeric", month: "long" } : { day: "numeric", month: "long", year: "numeric" })) + '</li>';
       }
       list += '<li>' + (isRated(p) ? '<span class="score" role="img" aria-label="Scored ' + p.rating + ' out of 10">' + p.rating + '</span>' : '<span class="score none" role="img" aria-label="Not scored yet">–</span>') +
-        '<div class="rk-main"><a class="t" href="' + esc(pieceYtUrl(p)) + '" target="_blank" rel="noopener">' + esc(p.title || "Untitled") + '</a><span class="who">' + esc(p.composer || "") + '</span></div></li>';
+        '<div class="rk-main">' + pieceTitle(p) + '<span class="who">' + esc(p.composer || "") + '</span></div></li>';
     });
     var undated = heardP.length - rows.length;
     return '<section><h2 class="r-h">Listening log</h2>' +
@@ -1901,7 +1956,7 @@ __LINEAGE__
       '<div class="export"><button class="btn" type="button" data-act="copyclaude">Copy for a Claude chat</button><button class="btn" type="button" data-act="copycsv">Copy as CSV</button></div></section>';
     if (!n) {
       ratingsBody.innerHTML = '<div class="r-grid"><section><div class="empty" style="padding-top:0.4rem"><strong>No scores yet</strong>' + (backlog.length ? "Score the %%pieces%% below" : "Mark %%works%% as heard in the catalogue, then score them") +
-        ' from 1 to 10. Your averages by %%artist%%, era, %%form%% and category, and what stands out in them, appear here as you go.</div>' + wait + '</section>' + logHtml() + exportHtml + '</div>';
+        ' from 1 to 10. Your averages by %%artist%%, era, %%form%% and category, and what stands out in them, appear here as you go.</div>' + wait + '</section>' + logHtml() + (pieces.some(function (p) { return p.heard; }) ? exportHtml : '') + '</div>';
       return;
     }
     var eras = groupBy(rows, function (x) { return x.m.era; }, function (x, k) { return ERA_INFO[k][0]; }, ERA_ORDER);
@@ -2115,7 +2170,7 @@ __LINEAGE__
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-pop]");
     if (b) { togglePop(b.getAttribute("data-pop")); return; }
-    if (!ev.target.closest(".pop")) closePops();
+    if (ev.target.closest("[data-closepop]") || !ev.target.closest(".pop")) closePops();
   });
   document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") closePops(); });
   window.addEventListener("scroll", function () { if (!spyT) spyT = setTimeout(spy, 80); }, { passive: true });
@@ -2127,8 +2182,19 @@ __LINEAGE__
     var a = ev.target.closest("a[data-cid]"); if (!a) return;
     ev.preventDefault(); closePops();
     var el = $("c-" + a.getAttribute("data-cid"));
-    if (el) el.scrollIntoView({ block: "start" });
+    if (el) {
+      el.scrollIntoView({ block: "start" });
+      /* Keyboard focus goes along, so that Tab carries on from this %%artist%% and not from the index. */
+      if (!el.hasAttribute("tabindex")) el.setAttribute("tabindex", "-1");
+      el.focus({ preventScroll: true });
+    }
   }
+  $("skip").addEventListener("click", function (ev) {
+    ev.preventDefault();
+    var t = !$("catalogueView").hidden ? qInput : !ratingsEl.hidden ? ratingsEl : linChart;
+    if (!t.hasAttribute("tabindex") && t !== qInput) t.setAttribute("tabindex", "-1");
+    t.focus();
+  });
   railList.addEventListener("click", railClick);
   railPop.addEventListener("click", railClick);
   activeEl.addEventListener("click", function (ev) {
@@ -2452,7 +2518,7 @@ __LINEAGE__
      Reads the LINEAGE data block (composers' places, bridge figures, links, ideas, glossary)
      and the catalogue (COMP, WORK). It only reads your marks (pieces); it never writes. */
   var LIN = (typeof LINEAGE === "object" && LINEAGE && LINEAGE.links) ? LINEAGE : { regions: [], places: {}, bridges: [], links: [], ideas: [], glossary: [] };
-  var linEl = $("lineageView"), linGrid = $("linGrid"), linChart = $("linChart"), linPanel = $("linPanel"), linTip = $("linTip"), glPop = $("glPop"), linIdeaSel = $("linIdea");
+  var linEl = $("lineageView"), linGrid = $("linGrid"), linChart = $("linChart"), linPanel = $("linPanel"), linTip = $("linTip"), glPop = $("glPop"), linIdeaSel = $("linIdea"), linCompSel = $("linComp");
   var linDirty = true, linBuilt = false, linNarrow = null;
   var LS = { kind: "", id: "", heardLayer: GENRE.friends ? load("fll-lin-heard") === "1" : load("fll-lin-heard") !== "0", zoom: 1 };
   var ZMIN = 0.3, ZMAX = 2, ZSTEPS = [0.3, 0.4, 0.5, 0.6, 0.75, 0.9, 1, 1.25, 1.5, 2];
@@ -2788,13 +2854,18 @@ __LINEAGE__
         '<title>' + esc(LNODE[L.from].short + " → " + LNODE[L.to].short + " (" + (LTYPE[L.type] || {}).label + ", " + L.year + ")" + (L.via ? ", " + L.via : "")) + '</title></g>';
     });
     s += '</g><g class="nodes">';
+    /* The lifelines' targets come first, so that no lifeline lies over another dot or name and takes its click. */
     LNODES.forEach(function (n) {
       if (n === LF) return;
-      var top = Y(n.born), bot = Y(n.died), py = Y(n.peak), nl = n.inc.length + n.out.length;
+      var top = Y(n.born), bot = Y(n.died), py = Y(n.peak);
       if (LTREE) { top = py - 8; bot = py + 8; }
+      s += '<rect class="ndl" data-nd="' + n.id + '" x="' + (n.cx - 6) + '" y="' + top + '" width="12" height="' + (bot - top) + '"/>';
+    });
+    LNODES.forEach(function (n) {
+      if (n === LF) return;
+      var py = Y(n.peak), nl = n.inc.length + n.out.length;
       s += '<g class="nd' + (n.bridge ? " bridge" : "") + (LGROUP_N[n.group] && !LFOCUS ? " g" + LGROUP_N[n.group] : "") + (LPLACE_N[n.region] ? " p" + LPLACE_N[n.region] : "") + '" data-nd="' + n.id + '" tabindex="0" role="button" aria-label="' +
         esc(n.name + ", " + n.dates + (n.group && linGroupName(n.group) ? ", " + linGroupName(n.group) : "") + (n.bridge ? ", " + LBRIDGE_LC : "") + ", " + nl + (nl === 1 ? " link" : " links")) + '">' +
-        '<rect class="hit" x="' + (n.cx - 6) + '" y="' + top + '" width="12" height="' + (bot - top) + '"/>' +
         /* The dot and its name sit in one group at the dot's centre; linSizeNodes sizes and scales it. */
         '<g class="nd-m" transform="translate(' + n.cx + ' ' + py.toFixed(1) + ')">' +
         '<rect class="hit lb" x="' + (n.side > 0 ? -6 : -10 - n.lw) + '" y="-9" width="' + (n.lw + 16) + '" height="18"/>' +
@@ -3118,6 +3189,7 @@ __LINEAGE__
     $("linSteps").innerHTML = st;
     $("linClear").hidden = !has;
     linIdeaSel.value = LS.kind === "idea" ? LS.id : "";
+    linCompSel.value = LS.kind === "node" ? LS.id : "";
     var fb = document.querySelectorAll("#linLegend [data-fam]");
     for (var q = 0; q < fb.length; q++) {
       var pr = LS.kind === "fam" && LS.id === fb[q].getAttribute("data-fam"), row = fb[q].parentNode;
@@ -3342,8 +3414,8 @@ __LINEAGE__
           return esc(s.note || "") + (su ? ' <a href="' + esc(su) + '" target="_blank" rel="noopener">Open source</a>' : '');
         }).join("; ") + '</p>';
       }
-      h += '<h3>' + lt("inbound", "Shaped by") + ' <span class="n">' + n.inc.length + '</span></h3>' + (n.inc.length ? n.inc.map(function (L) { return linCard(L, seen); }).join("") : '<p class="lp-muted">' + lt("noInbound", "No earlier influence is documented well enough for this pilot.") + '</p>');
-      h += '<h3>' + lt("outbound", "Shaped") + ' <span class="n">' + n.out.length + '</span></h3>' + (n.out.length ? n.out.map(function (L) { return linCard(L, seen); }).join("") : '<p class="lp-muted">' + lt("noOutbound", "No later influence is documented well enough for this pilot.") + '</p>');
+      h += '<h3>' + lt("inbound", "Shaped by") + ' <span class="n">' + n.inc.length + '</span></h3>' + (n.inc.length ? n.inc.map(function (L) { return linCard(L, seen); }).join("") : '<p class="lp-muted">' + lt("noInbound", "No earlier influence is on the map yet.") + '</p>');
+      h += '<h3>' + lt("outbound", "Shaped") + ' <span class="n">' + n.out.length + '</span></h3>' + (n.out.length ? n.out.map(function (L) { return linCard(L, seen); }).join("") : '<p class="lp-muted">' + lt("noOutbound", "No later influence is on the map yet.") + '</p>');
     } else if (LS.kind === "link" && LLINK[LS.id]) {
       h += '<div class="lp-head"><div><p class="lp-kicker">Link</p><h2>' + esc(LNODE[LLINK[LS.id].from].short + " → " + LNODE[LLINK[LS.id].to].short) + '</h2></div>' + close + '</div>' + linCard(LLINK[LS.id], {});
     } else if (LS.kind === "idea" && LIDEA[LS.id]) {
@@ -3456,7 +3528,10 @@ __LINEAGE__
     seq.forEach(function (it) {
       var pc = it.pc, comp = pc.w ? pc.w.comp.short + ": " : "", heard = pc.w && workHeard(pc.w);
       var url = pc.ext ? ytUrl(pc.q || pc.title) : (pc.mv ? ytUrl(withName(pc.w.comp.sq, coreTitle(pc.w.title) + " " + pc.mv)) : ytUrl(workYtQuery(pc.w, pc.w.recs[0])));
-      h += '<li><a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(comp + pc.title) + '</a>' + (pc.mv ? ' <span class="lp-muted">(' + esc(pc.mv) + ')</span>' : '') +
+      h += '<li>' + (pc.w && !pc.ext ?
+          '<button class="linkish" type="button" data-act="open" data-wid="' + esc(pc.w.id) + '" title="Open in the catalogue">' + esc(comp + pc.title) + '</button>' +
+          '<a class="t-yt" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="Search YouTube for ' + esc(comp + pc.title) + '" title="Search YouTube">' + ICON.play + '</a>' :
+          '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(comp + pc.title) + '</a>') + (pc.mv ? ' <span class="lp-muted">(' + esc(pc.mv) + ')</span>' : '') +
         '<span class="lp-muted">, ' + esc(it.y) + '</span>' + (heard ? ' <span class="pc-heard">✓</span>' : '') + (pc.ext ? '<span class="pc-ext">, not in the catalogue</span>' : '') + '</li>';
     });
     return h + '</ol>';
@@ -3512,7 +3587,17 @@ __LINEAGE__
 
   /* ---------- render entry points ---------- */
   var linIdeaOpts = "";
+  /* The finder: every node on the map, A to Z. Filled once. */
+  function linFillCompSelect() {
+    if (linCompSel.options.length) return;
+    var o = '<option value="">Find on the map…</option>';
+    var key = function (n) { return COMP[n.id] ? surname(COMP[n.id]) : norm(n.short); };
+    LNODES.slice().sort(function (a, b) { return key(a).localeCompare(key(b)); })
+      .forEach(function (n) { o += '<option value="' + esc(n.id) + '">' + esc(n.short) + (n.dates ? ' (' + esc(n.dates) + ')' : '') + '</option>'; });
+    linCompSel.innerHTML = o;
+  }
   function linFillIdeaSelect() {
+    linFillCompSelect();
     /* Ideas in time order: by the year of their first link, then by name. */
     var start = function (i) { return Math.min.apply(null, i.links.map(function (L) { return L.year; })); };
     var o = '<option value="">Follow an idea…</option>';
@@ -3550,11 +3635,18 @@ __LINEAGE__
   }
 
   /* ---------- events ---------- */
+  /* The node under a pointer event: its own group, or the group of the lifeline target that was hit. */
+  function linNdOf(t) {
+    var e = t.closest(".nd, .ndl"), n;
+    if (!e || !e.classList.contains("ndl")) return e;
+    n = LNODE[e.getAttribute("data-nd")];
+    return n && n.el ? n.el.g : null;
+  }
   linGrid.addEventListener("click", function (ev) {
     var sw = ev.target.closest(".lsw"); if (sw) { linSelect("work", sw.getAttribute("data-work")); return; }
     var sp = ev.target.closest(".lsp"); if (sp) { linSelect("post", sp.getAttribute("data-post")); return; }
     if (ev.target.closest("[data-focus]") && LF) { linSelect("node", LF.id); return; }
-    var nd = ev.target.closest(".nd");
+    var nd = linNdOf(ev.target);
     if (nd) { linSelect("node", nd.getAttribute("data-nd")); return; }
     var lk = ev.target.closest(".lk");
     if (lk) linSelect("link", lk.getAttribute("data-lk"));
@@ -3569,7 +3661,7 @@ __LINEAGE__
     }
   });
   linGrid.addEventListener("mousemove", function (ev) {
-    var nd = ev.target.closest(".nd");
+    var nd = linNdOf(ev.target);
     if (nd) { linShowTip(nd, ev.clientY); linHover(nd.getAttribute("data-nd")); }
     else { linHover(""); var se = LFOCUS && ev.target.closest(".lsw, .lsp"); if (se) linShowSpineTip(se, ev.clientY); else linTip.hidden = true; }
   });
@@ -3601,6 +3693,12 @@ __LINEAGE__
   linPanel.addEventListener("focusout", function (ev) { if (ev.target.closest(".gl")) linHideGloss(); });
   linPanel.addEventListener("scroll", linHideGloss, { passive: true });
   linIdeaSel.addEventListener("change", function () { linSelect(linIdeaSel.value ? "idea" : "", linIdeaSel.value); });
+  linCompSel.addEventListener("change", function () {
+    var v = linCompSel.value;
+    if (!v) { if (LS.kind === "node") linSelect("", ""); }
+    else if (LS.kind === "node" && LS.id === v) linReveal();
+    else linSelect("node", v);
+  });
   $("linHeard").addEventListener("click", function () { LS.heardLayer = !LS.heardLayer; store("fll-lin-heard", LS.heardLayer ? "1" : "0"); linApply(); });
   $("linClear").addEventListener("click", function () { linSelect("", ""); });
   $("linZoomIn").addEventListener("click", function () { linZoomStep(1); });

@@ -1,6 +1,6 @@
 ERA("late", [
 ["faure", "Gabriel Fauré", "Fauré", 1845, 1924, "French", "Organist, teacher of Ravel and the most refined voice in French music between Gounod and Debussy.", [
-  ["requiem", "Requiem", "Op. 48", "1888/1900", "chor", "e top sacred lament", "A gentle Requiem without a Dies irae, ending ‘In Paradisum’.", ["André Cluytens (1962)", "Philippe Herreweghe"]],
+  ["requiem", "Requiem", "Op. 48", "1888/1900", "chor", "e top sacred lament", "A gentle Requiem that leaves out the Dies irae sequence, whose words flare up only once, in the Libera me; it ends ‘In Paradisum’.", ["André Cluytens (1962)", "Philippe Herreweghe"]],
   ["pavane", "Pavane", "Op. 50", "1887", "orch", "e top renaissancedance", "A slow, melancholy dance with a famous flute melody.", []],
   ["elegie", "Élégie for cello", "Op. 24", "1880", "cham", "e top lament", "A grieving melody that rises to a passionate climax.", []],
   ["reve", "Après un rêve", "Op. 7 No. 1", "c. 1877", "song", "", "A dream of love, transcribed for every instrument imaginable.", []],

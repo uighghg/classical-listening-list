@@ -270,7 +270,7 @@ The great symphonist of the Soviet era, writing between official praise and terr
 
 - **Symphony No. 5 in D minor**, Op. 47 (1937, Orchestral): His rehabilitation after Pravda's attack, with an ambiguous triumph at the end. *Recording: Leonard Bernstein · New York Philharmonic.*
 - **Symphony No. 10 in E minor**, Op. 93 (1953, Orchestral): Written after Stalin's death; the composer's monogram D-S-C-H takes over. *Recording: Herbert von Karajan · Berlin Philharmonic.*
-- **24 Preludes and Fugues**, Op. 87 (1951, Keyboard): Inspired by the Bach bicentenary competition in Leipzig and written for Tatiana Nikolayeva. *Recording: Tatiana Nikolayeva.*
+- **24 Preludes and Fugues**, Op. 87 (1950–51, Keyboard): Inspired by the Bach bicentenary competition in Leipzig and written for Tatiana Nikolayeva. *Recording: Tatiana Nikolayeva.*
 - **String Quartet No. 8 in C minor**, Op. 110 (1960, Chamber): Written in three days in Dresden, built on D-S-C-H and opening with fugal entries. *Recording: Borodin Quartet.*
 - **Cello Concerto No. 1 in E♭**, Op. 107 (1959, Concerto): Written for Rostropovich, who learned it in four days. *Recording: Mstislav Rostropovich · Eugene Ormandy (1959).*
 
@@ -318,7 +318,7 @@ Created the sound of the American open landscape.
 
 Organist, teacher of Ravel and the most refined voice in French music between Gounod and Debussy.
 
-- **Requiem**, Op. 48 (1888/1900, Choral): A gentle Requiem without a Dies irae, ending ‘In Paradisum’. *Recording: André Cluytens (1962).*
+- **Requiem**, Op. 48 (1888/1900, Choral): A gentle Requiem that leaves out the Dies irae sequence, whose words flare up only once, in the Libera me; it ends ‘In Paradisum’. *Recording: André Cluytens (1962).*
 - **Pavane**, Op. 50 (1887, Orchestral): A slow, melancholy dance with a famous flute melody.
 - **Élégie for cello**, Op. 24 (1880, Chamber): A grieving melody that rises to a passionate climax.
 - **Piano Quartet No. 1 in C minor**, Op. 15 (1879, Chamber): Ardent outer movements around a feather-light scherzo. *Recording: Domus.*
@@ -597,7 +597,7 @@ The most famous Bach of his day and master of the emotional, surprising ‘sensi
 
 - **Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”)**, Wq 67 (1787, Keyboard): A late, wildly unpredictable fantasia he subtitled ‘C.P.E. Bach's feelings’.
 - **Harpsichord Concerto in D minor**, Wq 23 (1748, Concerto): A storm-and-stress concerto decades before the term existed.
-- **Magnificat**, Wq 215 (1749, Choral): Written in Leipzig in his father's last year; it ends with a big fugue.
+- **Magnificat**, Wq 215 (1749, Choral): Written in Potsdam in his father's last year, probably as his audition piece for the post in Leipzig; it ends with a big fugue.
 - **Hamburg Symphonies**, Wq 182 (1773, Orchestral): Six string symphonies full of abrupt silences and harmonic shocks. *Recording: The English Concert · Trevor Pinnock.*
 - **Sonatas for Connoisseurs and Amateurs**, Wq 55–61 (1779–87, Keyboard): Six collections of sonatas, rondos and fantasias.
 

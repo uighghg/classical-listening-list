@@ -2,7 +2,7 @@ ERA("classical", [
 ["cpebach", "Carl Philipp Emanuel Bach", "C.P.E. Bach", 1714, 1788, "German", "The most famous Bach of his day and master of the emotional, surprising ‘sensitive style’.", [
   ["wq67", "Fantasia in F♯ minor (“C.P.E. Bachs Empfindungen”)", "Wq 67", "1787", "key", "e top", "A late, wildly unpredictable fantasia he subtitled ‘C.P.E. Bach's feelings’.", []],
   ["wq23", "Harpsichord Concerto in D minor", "Wq 23", "1748", "conc", "e top", "A storm-and-stress concerto decades before the term existed.", []],
-  ["magnificat", "Magnificat", "Wq 215", "1749", "chor", "e top fugue sacred", "Written in Leipzig in his father's last year; it ends with a big fugue.", []],
+  ["magnificat", "Magnificat", "Wq 215", "1749", "chor", "e top fugue sacred", "Written in Potsdam in his father's last year, probably as his audition piece for the post in Leipzig; it ends with a big fugue.", []],
   ["hamburg", "Hamburg Symphonies", "Wq 182", "1773", "orch", "e top", "Six string symphonies full of abrupt silences and harmonic shocks.", ["The English Concert · Trevor Pinnock"]],
   ["kenner", "Sonatas for Connoisseurs and Amateurs", "Wq 55–61", "1779–87", "key", "e top", "Six collections of sonatas, rondos and fantasias.", []],
   ["solfeggietto", "Solfeggietto in C minor", "H. 220", "1766", "key", "", "A short toccata-like study known to every piano student.", []]
